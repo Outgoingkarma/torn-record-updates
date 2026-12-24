@@ -1,0 +1,882 @@
+{
+ "format": 1,
+ "button": 1,
+ "version": 1,
+ "date": "2026-12-24",
+ "package": {
+  "path": "versions/torn-record-1.zip",
+  "size": 4040829,
+  "sha256": "d2c99be6e5b45799084af70b3f3d9f0232d11d59e438e522834231d405738471"
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "news": [
+    "The first version with the update button. The game itself is the same as before."
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "config/ftbquests/quests/chapter_groups.snbt",
+   "size": 128,
+   "sha256": "7d7cd8d49cb0b30fdb0469dcf228bb68aac99f9aa69f069ab95ce4afc735c830"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/gear_apotheosis.snbt",
+   "size": 10222,
+   "sha256": "80406055ffea96d6ecf60a782ce9a8340b6ea43ed81896efb9e3f83b871028a7"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/guide_evolution.snbt",
+   "size": 10959,
+   "sha256": "772fdaf333959b34a04b0ca55d7b8a483b4c681731343493c0e7b5dd68e9beab"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/guide_power.snbt",
+   "size": 9852,
+   "sha256": "f9f6607223c589120a6dce7601b89d16aa6cbf159ea875e2754f3a9f5a5912a6"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/guide_start.snbt",
+   "size": 9438,
+   "sha256": "4cd7223a1a9575c2e6b33e3e292d9a614b067942c3923c8280cfee527f718413"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/professions.snbt",
+   "size": 11352,
+   "sha256": "fb67b5dc3d1ad4c13287e7932ed427a4e31fc3edbb56ad3f9004ba13382a8878"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/storage_ae2_5.snbt",
+   "size": 12879,
+   "sha256": "bf06f8e6ed98c574522c234d94e10fa2b9c452bf08eae300f5f64c3009403086"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/storage_ae2_6.snbt",
+   "size": 11271,
+   "sha256": "ef921c57469022d6d2cfad4abe77c1b74a3cc92ccf624aab26361fe90b9f7221"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/storage_early.snbt",
+   "size": 12746,
+   "sha256": "4dab35e7f28e8ee745e98adfe3710cde8844fb09e09107c01cb088f7e1dae4ee"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/story_01.snbt",
+   "size": 17058,
+   "sha256": "e20e0d08797960a72ea92701b53f4ab4b50c32bf0d180b7c241bafc0bc177e61"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/story_02.snbt",
+   "size": 12311,
+   "sha256": "40fd367d5b1b832065b405a2f83127a714c87a6bdd56117cca8c120422b77626"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/story_03.snbt",
+   "size": 8274,
+   "sha256": "12fbb6aa4c5445e7a0d764eb7f5e0df336df043fd321fe71b7e10625ea785ae0"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/story_04.snbt",
+   "size": 8384,
+   "sha256": "36cad886175f8eefda1414cbd38e64b19242182289d096aef7f356043eb41bc3"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/story_05.snbt",
+   "size": 8561,
+   "sha256": "98e6c710f2a5d19178fa8f2c89f2a41db2a5a53996506bd33c1fe0af6224758c"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/story_06.snbt",
+   "size": 6528,
+   "sha256": "03d1e46c8315387b1f62169bc85f9c5426853adce3b2120819d9b56b3332d989"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/story_07.snbt",
+   "size": 8761,
+   "sha256": "afb6529d6f615f8bca2f1b1d168b84f71a462d96bb0a7851e56bbb09f487b2db"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/story_08.snbt",
+   "size": 7872,
+   "sha256": "c6f66f1bbc3e951cfd60c839f459ac7a22e54d89ea531fecf1b00809dc36b9c4"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/story_09.snbt",
+   "size": 7703,
+   "sha256": "1070a085ef01d6055bee69e892515992cea47a77e5eee771bbcfabc2e9e50c9e"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/tech_1_create.snbt",
+   "size": 15557,
+   "sha256": "bd569a6e55f7e6646eb698795a1d54b8623794c0b462c74fbd29ed39eb1a2a21"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/tech_2_first_machines.snbt",
+   "size": 13910,
+   "sha256": "7febb8e278dea441b0fe28a57a72f552efaf1cbcc4bd43498abecc08ed0e0211"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/tech_3_steel.snbt",
+   "size": 11654,
+   "sha256": "252bff080ffc58c7003bcba28409d83c3e5afd53bd1a3baa0f2d9485c747a678"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/tech_4_factories.snbt",
+   "size": 12552,
+   "sha256": "546ef0c97188e0ca3d1799bb380dbd93ce13d585b247c94e3107c53eff13618a"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/tech_5_turbines.snbt",
+   "size": 14848,
+   "sha256": "5b9801187e5a401c7a2d8f72c4a08b850255ccdc42b837155bf800efab50379a"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/tech_6_fission.snbt",
+   "size": 15471,
+   "sha256": "563a435171ed6b051aee5a27c6f7da33e10fec7336db8f721f9d2ec0625e6dad"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/tech_7_fusion.snbt",
+   "size": 13913,
+   "sha256": "95df31550150bcc50ba2e46c748966df8bbec81df3b04f517145900b58dcbbaa"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/world_threat.snbt",
+   "size": 8534,
+   "sha256": "575c0337490c7c07fcb64ec7643bee9529cba55c356ef646d84b85672fff8717"
+  },
+  {
+   "path": "config/ftbquests/quests/data.snbt",
+   "size": 437,
+   "sha256": "c732488db375edd1fe63fe1832c1ccd5957aacb64e76a83a438e071865ede35d"
+  },
+  {
+   "path": "config/ftbquests/quests/lang/en_us.snbt",
+   "size": 347913,
+   "sha256": "8a5c5f3eec47a3da5f7a24b5fea3eb0914ad45849e4252c6f3274c4b42efd850"
+  },
+  {
+   "path": "kubejs/client_scripts/torn_jei.js",
+   "size": 418,
+   "sha256": "1979897bc7bd8778c881ecc1a01f8dc96fbb11fa64b9472308acf2f35d018863"
+  },
+  {
+   "path": "kubejs/data/apotheosis/apothic_elites/overworld/craig.json",
+   "size": 1872,
+   "sha256": "6cffe38bffd457d66b3ed153dfa589411fef16580250e1630231c4b6b1f82c33"
+  },
+  {
+   "path": "kubejs/data/apotheosis/apothic_elites/overworld/honeyed_archer.json",
+   "size": 2145,
+   "sha256": "5e150a91def827046f04143faa7466b40c5fece72b633a6da1ceb52004d5e3a6"
+  },
+  {
+   "path": "kubejs/data/apotheosis/apothic_elites/overworld/undead_knight.json",
+   "size": 2398,
+   "sha256": "18bacd10fcf2b3f09ebe5fc5044d2ae6a782550cb5e56cb94cf20a1f880ef624"
+  },
+  {
+   "path": "kubejs/data/apotheosis/apothic_elites/the_nether/withering_archer.json",
+   "size": 2344,
+   "sha256": "d221ae72575e0564a30cc337cda43d91ca1a05228e1d7a4ded0262c471daf75d"
+  },
+  {
+   "path": "kubejs/data/apotheosis/data_maps/dimension_type/invader_spawn_rules.json",
+   "size": 708,
+   "sha256": "7997ee68bb8524da2fda7ad7850401ce4e9aeab16a6f5b9dea13c1ca3e820e15"
+  },
+  {
+   "path": "kubejs/data/apotheosis/loot_modifiers/affix_conversion.json",
+   "size": 267,
+   "sha256": "acd2462cc2a9dc5d164a2f23bd24acadbdff931840961e2ab5072ea1a685449a"
+  },
+  {
+   "path": "kubejs/data/apotheosis/loot_modifiers/affix_loot_injection.json",
+   "size": 432,
+   "sha256": "777878802c35ac7755435a483fa84d9173162cab161233b7ffa61a2e1c0c771e"
+  },
+  {
+   "path": "kubejs/data/tensura_guild/neoforge/biome_modifier/laplace_spawn.json",
+   "size": 26,
+   "sha256": "45d1aba2f2f185cfb7337f8972f3240fbb1b908ebf140c7d38f50c95a64767a7"
+  },
+  {
+   "path": "kubejs/data/tornrecord/tags/item/belt_material.json",
+   "size": 87,
+   "sha256": "ac5a31c36f879262cb14e04727133d876459c4bdcb057cfe4583ae963983b02d"
+  },
+  {
+   "path": "kubejs/server_scripts/torn_items.js",
+   "size": 14887,
+   "sha256": "49d59f45c58a0cd80b252e28674f9a56c291d4611283fe27959ea6694d9036ac"
+  },
+  {
+   "path": "kubejs/server_scripts/torn_recipes.js",
+   "size": 2258,
+   "sha256": "dea5bc19aabf5a354151857e8b7a661c013585d9d81773999a5e8aa62fd4727e"
+  },
+  {
+   "path": "kubejs/server_scripts/torn_world.js",
+   "size": 1035,
+   "sha256": "19bab063e3fa809f5c87ab92b933ea36a7d480629da21de9dc68a988ff30e259"
+  },
+  {
+   "path": "kubejs/startup_scripts/torn_lists.js",
+   "size": 2567,
+   "sha256": "0371839c419870dba5dd1ca8ce68a8bd2ba46393bddd506d893610ae2999912b"
+  },
+  {
+   "path": "kubejs/torn/lists.json",
+   "size": 6002,
+   "sha256": "ce8ea22da92ff077b8d1b206f3987a298d1521afbf14f1e7bab2d7f2db1f21b9"
+  },
+  {
+   "path": "mods/tornrecord-1.21.1-0.1.0.jar",
+   "size": 10256457,
+   "sha256": "f03417c7eaa4c19d05cb0f3948b986abc93a838777acfe4f6e9a64728e154a0f"
+  }
+ ],
+ "mods": [
+  {
+   "name": "Create",
+   "version": "6.0.10",
+   "file": "create-1.21.1-6.0.10.jar",
+   "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar",
+   "page": "https://modrinth.com/mod/create/version/UjX6dr61",
+   "size": 19123767,
+   "sha512": "11cc8fc049d2f67f6548c7abfada6b82a3adb5c7ca410a742de04bbca76e03862c518721b88d806f6e6d768a4d68531fdb903a85859b25d1484d550cc7bafd4b"
+  },
+  {
+   "name": "KubeJS Create",
+   "version": "2101.3.1-build.18",
+   "file": "kubejs-create-neoforge-2101.3.1-build.18.jar",
+   "url": "https://cdn.modrinth.com/data/T38eAZQC/versions/1qmcLagN/kubejs-create-neoforge-2101.3.1-build.18.jar",
+   "page": "https://modrinth.com/mod/kubejs-create/version/1qmcLagN",
+   "size": 38629,
+   "sha512": "b2c3064a06f7a06aa479c38daa72fcf88e31e753cb16c53435690b2472f71acea49fe3fcab09a1e5d6fed88b289941f9ecf3f71ba9a7b8b84397cab2b8d9801d"
+  },
+  {
+   "name": "Mekanism",
+   "version": "10.7.20.86",
+   "file": "Mekanism-1.21.1-10.7.20.86.jar",
+   "url": "https://cdn.modrinth.com/data/Ce6I4WUE/versions/FySlQ9qE/Mekanism-1.21.1-10.7.20.86.jar",
+   "page": "https://modrinth.com/mod/mekanism/version/FySlQ9qE",
+   "size": 12206554,
+   "sha512": "713b88099d6bf6cf2c0c6d49a13583b0cb4519b43ccb2d7df448e14029ea3e1e06731402e3e3cc7b383c8566fbee8b4bfaae2b8cb0c59c458f414f191a8cb143"
+  },
+  {
+   "name": "Mekanism Generators",
+   "version": "10.7.20.86",
+   "file": "MekanismGenerators-1.21.1-10.7.20.86.jar",
+   "url": "https://cdn.modrinth.com/data/OFVYKsAk/versions/iOQs2QhH/MekanismGenerators-1.21.1-10.7.20.86.jar",
+   "page": "https://modrinth.com/mod/mekanism-generators/version/iOQs2QhH",
+   "size": 1151100,
+   "sha512": "884ca0754f680c665a1920860d47867df07724634a11fc96b79ac0344e1977a5e2b330821f9bacd3322006c588e27d3b73567d2121ce207425da000cff619d84"
+  },
+  {
+   "name": "KubeJS Mekanism",
+   "version": "2101.1.7-build.18",
+   "file": "kubejs-mekanism-neoforge-2101.1.7-build.18.jar",
+   "url": "https://cdn.modrinth.com/data/sY2Fy24K/versions/sbx1D4Jz/kubejs-mekanism-neoforge-2101.1.7-build.18.jar",
+   "page": "https://modrinth.com/mod/kubejs-mekanism/version/sbx1D4Jz",
+   "size": 58054,
+   "sha512": "c03228f4442db31eb7b9c485a9e2fa5e9b08f0d6faa97a8a0a905d8f8169e7efe8c04fbf82dcf3f8d5a8a46c280a54d8a608bf9897786fa8819d857af1a17e54"
+  },
+  {
+   "name": "Applied Energistics 2",
+   "version": "19.2.20",
+   "file": "appliedenergistics2-19.2.20.jar",
+   "url": "https://cdn.modrinth.com/data/XxWD5pD3/versions/7Ac6mXbf/appliedenergistics2-19.2.20.jar",
+   "page": "https://modrinth.com/mod/ae2/version/7Ac6mXbf",
+   "size": 8242323,
+   "sha512": "5caab83d4f4134d0161f22307aaf642c6ba89756490a2170986b236efca9ce2b2aa95a1ba82d483227702369bc3cac7aaa4e45fec885059f8b5da4f0d30205b9"
+  },
+  {
+   "name": "Applied Mekanistics",
+   "version": "1.6.3",
+   "file": "Applied-Mekanistics-1.6.3.jar",
+   "url": "https://cdn.modrinth.com/data/IiATswDj/versions/TpUCzFaW/Applied-Mekanistics-1.6.3.jar",
+   "page": "https://modrinth.com/mod/applied-mekanistics/version/TpUCzFaW",
+   "size": 149709,
+   "sha512": "1a693c3c05862805bd88cf1265fd4b9b98b2da4efe986c9ff26efa0e675df14373983ffdf7ededb26f07864b6702fabc299ac1a06fb8fa35de0b341b596dbf9b"
+  },
+  {
+   "name": "spark",
+   "version": "1.10.124",
+   "file": "spark-1.10.124-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/v5qtqRQi/spark-1.10.124-neoforge.jar",
+   "page": "https://modrinth.com/mod/spark/version/v5qtqRQi",
+   "size": 3642581,
+   "sha512": "f86ce34f2759c69df82578c397ff55b666c84626229a98f598458b960c21b38c95d6bfef4772af7f963c4f4868e5e2d9aef6b99c1d51bab55bf45e0e6e6b5ed4"
+  }
+ ],
+ "settings": [
+  {
+   "file": "config/Mekanism/general.toml",
+   "section": "",
+   "key": "allowChunkloading",
+   "value": "false"
+  },
+  {
+   "file": "config/Mekanism/general.toml",
+   "section": "sps",
+   "key": "inputPerAntimatter",
+   "value": "10"
+  },
+  {
+   "file": "config/Mekanism/generators.toml",
+   "section": "fission_reactor.meltdowns",
+   "key": "enabled",
+   "value": "false"
+  },
+  {
+   "file": "config/apotheosis/apotheosis.cfg",
+   "section": "world_tiers",
+   "key": "B:\"Enable Manual World Tier Changes\"",
+   "value": "false"
+  },
+  {
+   "file": "config/chunkloaders-common.toml",
+   "section": "Limitations",
+   "key": "maxLoadedChunksPerPlayer",
+   "value": "25"
+  },
+  {
+   "file": "config/create-common.toml",
+   "section": "worldgen",
+   "key": "disableWorldGen",
+   "value": "true"
+  },
+  {
+   "file": "config/e4mc/e4mc.toml",
+   "section": "",
+   "key": "useWhiteList",
+   "value": "false"
+  },
+  {
+   "file": "config/e4mc/e4mc.toml",
+   "section": "",
+   "key": "hostEnabled",
+   "value": "false"
+  },
+  {
+   "file": "config/e4mc/e4mc.toml",
+   "section": "",
+   "key": "dialtoneHostEnabled",
+   "value": "false"
+  },
+  {
+   "file": "config/fallingtree.json",
+   "section": "trees",
+   "key": "\"maxSize\"",
+   "value": "10"
+  },
+  {
+   "file": "config/greatsage-common.toml",
+   "section": "general",
+   "key": "announcedCeremonies",
+   "value": "[]"
+  },
+  {
+   "file": "config/greatsage-common.toml",
+   "section": "general",
+   "key": "shieldedCeremonies",
+   "value": "[]"
+  },
+  {
+   "file": "config/greatsage-common.toml",
+   "section": "general",
+   "key": "reincarnationErrorChance",
+   "value": "0.0"
+  },
+  {
+   "file": "config/greatsage-common.toml",
+   "section": "general",
+   "key": "enableTips",
+   "value": "false"
+  },
+  {
+   "file": "config/greatsage-common.toml",
+   "section": "general",
+   "key": "reincarnationAddonUniques",
+   "value": "\"NONE\""
+  },
+  {
+   "file": "config/greatsage-common.toml",
+   "section": "general",
+   "key": "growthAppraisal",
+   "value": "false"
+  },
+  {
+   "file": "config/oreexcavation-common.toml",
+   "section": "common",
+   "key": "Limit",
+   "value": "4"
+  },
+  {
+   "file": "config/tensura/ability/skill/resistance_config.toml",
+   "section": "",
+   "key": "hpDamageBypassResistance",
+   "value": "0.001"
+  },
+  {
+   "file": "config/tensura/ascension-common.toml",
+   "section": "Skills",
+   "key": "additionalUniqueSkills",
+   "value": "[]"
+  },
+  {
+   "file": "config/tensura/ascension-common.toml",
+   "section": "Dimensions.HyperbolicChamber",
+   "key": "epMultiplier",
+   "value": "1.0"
+  },
+  {
+   "file": "config/tensura/ascension-common.toml",
+   "section": "Awakening",
+   "key": "minMaxEp",
+   "value": "1.0E15"
+  },
+  {
+   "file": "config/tensura/ascension-common.toml",
+   "section": "Awakening",
+   "key": "awakenerBonus",
+   "value": "0.0"
+  },
+  {
+   "file": "config/tensura/ascension-common.toml",
+   "section": "Awakening",
+   "key": "witnessBonus",
+   "value": "0.0"
+  },
+  {
+   "file": "config/tensura/ascension-common.toml",
+   "section": "Awakening",
+   "key": "soulEchoMinEp",
+   "value": "1.0E15"
+  },
+  {
+   "file": "config/tensura/ascension-common.toml",
+   "section": "CelestialEvents",
+   "key": "enabled",
+   "value": "false"
+  },
+  {
+   "file": "config/tensura/ascension-common.toml",
+   "section": "Codex",
+   "key": "researchAuraFraction",
+   "value": "0.0"
+  },
+  {
+   "file": "config/tensura/ascension-common.toml",
+   "section": "Codex",
+   "key": "researchMinCost",
+   "value": "0.0"
+  },
+  {
+   "file": "config/tensura/ascension-common.toml",
+   "section": "Codex",
+   "key": "unlockMinutes",
+   "value": "0"
+  },
+  {
+   "file": "config/tensura/ascension-common.toml",
+   "section": "Talents",
+   "key": "enabled",
+   "value": "false"
+  },
+  {
+   "file": "config/tensura/ascension-common.toml",
+   "section": "Modifiers",
+   "key": "enabled",
+   "value": "false"
+  },
+  {
+   "file": "config/tensura/ascension-races.toml",
+   "section": "Races.Angel.angel",
+   "key": "enabled",
+   "value": "false"
+  },
+  {
+   "file": "config/tensura/ascension-races.toml",
+   "section": "Races.Frog.frog",
+   "key": "enabled",
+   "value": "false"
+  },
+  {
+   "file": "config/tensura/ascension-races.toml",
+   "section": "Races.Bloodfiend.fledgling_bloodfiend",
+   "key": "enabled",
+   "value": "false"
+  },
+  {
+   "file": "config/tensura/ascension-races.toml",
+   "section": "Races.Djinn.whisper_djinn",
+   "key": "enabled",
+   "value": "false"
+  },
+  {
+   "file": "config/tensura/ascension-races.toml",
+   "section": "Races.Gazer.gazer",
+   "key": "enabled",
+   "value": "false"
+  },
+  {
+   "file": "config/tensura/ascension-races.toml",
+   "section": "Races.Wukong.monkey",
+   "key": "enabled",
+   "value": "false"
+  },
+  {
+   "file": "config/tensura/ascension-races.toml",
+   "section": "Races.Undead.zombie",
+   "key": "enabled",
+   "value": "false"
+  },
+  {
+   "file": "config/tensura/ascension-skills.toml",
+   "section": "Skills.punishingBird",
+   "key": "enabled",
+   "value": "false"
+  },
+  {
+   "file": "config/tensura/ascension-skills.toml",
+   "section": "Skills.punishingBird",
+   "key": "reincarnationPool",
+   "value": "false"
+  },
+  {
+   "file": "config/tensura/ascension-skills.toml",
+   "section": "Skills.judgementBird",
+   "key": "enabled",
+   "value": "false"
+  },
+  {
+   "file": "config/tensura/ascension-skills.toml",
+   "section": "Skills.judgementBird",
+   "key": "reincarnationPool",
+   "value": "false"
+  },
+  {
+   "file": "config/tensura/ascension-skills.toml",
+   "section": "Skills.bigBird",
+   "key": "enabled",
+   "value": "false"
+  },
+  {
+   "file": "config/tensura/ascension-skills.toml",
+   "section": "Skills.bigBird",
+   "key": "reincarnationPool",
+   "value": "false"
+  },
+  {
+   "file": "config/tensura/ascension-skills.toml",
+   "section": "Skills.theSystem",
+   "key": "enabled",
+   "value": "false"
+  },
+  {
+   "file": "config/tensura/ascension-skills.toml",
+   "section": "Skills.theSystem",
+   "key": "reincarnationPool",
+   "value": "false"
+  },
+  {
+   "file": "config/tensura/client/hud_config.toml",
+   "section": "",
+   "key": "tensuraHud",
+   "value": "false"
+  },
+  {
+   "file": "config/tensura/client/hud_config.toml",
+   "section": "",
+   "key": "vanillaHud",
+   "value": "true"
+  },
+  {
+   "file": "config/tensura/energy_config.toml",
+   "section": "",
+   "key": "baseAuraGain",
+   "value": "0.0"
+  },
+  {
+   "file": "config/tensura/energy_config.toml",
+   "section": "",
+   "key": "maxAuraGain",
+   "value": "0.0"
+  },
+  {
+   "file": "config/tensura/energy_config.toml",
+   "section": "",
+   "key": "baseMagiculeGain",
+   "value": "0.0"
+  },
+  {
+   "file": "config/tensura/energy_config.toml",
+   "section": "",
+   "key": "maxMagiculeGain",
+   "value": "0.0"
+  },
+  {
+   "file": "config/tensura/energy_config.toml",
+   "section": "",
+   "key": "maximumEPSteal",
+   "value": "0.0"
+  },
+  {
+   "file": "config/tensura/entity/attribute_config.toml",
+   "section": "",
+   "key": "maxHP",
+   "value": "1000000.0"
+  },
+  {
+   "file": "config/tensura/entity/attribute_config.toml",
+   "section": "",
+   "key": "maxAttack",
+   "value": "1000000.0"
+  },
+  {
+   "file": "config/tensura/entity/attribute_config.toml",
+   "section": "",
+   "key": "maxArmor",
+   "value": "1000000.0"
+  },
+  {
+   "file": "config/tensura/entity/attribute_config.toml",
+   "section": "",
+   "key": "maxArmorToughness",
+   "value": "1000000.0"
+  },
+  {
+   "file": "config/tensura/entity/attribute_config.toml",
+   "section": "",
+   "key": "armorGain",
+   "value": "0.0"
+  },
+  {
+   "file": "config/tensura/entity/attribute_config.toml",
+   "section": "",
+   "key": "attackGain",
+   "value": "0.0"
+  },
+  {
+   "file": "config/tensura/entity/attribute_config.toml",
+   "section": "",
+   "key": "HPGain",
+   "value": "0.0"
+  },
+  {
+   "file": "config/tensura/entity/attribute_config.toml",
+   "section": "",
+   "key": "SHPGain",
+   "value": "0.0"
+  },
+  {
+   "file": "config/tensura/entity/player_config.toml",
+   "section": "ResetScroll",
+   "key": "resetScrolls",
+   "value": "[]"
+  },
+  {
+   "file": "config/tensura/entity/spawn_rate_config.toml",
+   "section": "SpecialVariant",
+   "key": "shizuChance",
+   "value": "0"
+  },
+  {
+   "file": "config/tensura/entity/spawn_rate_config.toml",
+   "section": "SpecialVariant",
+   "key": "hinataChance",
+   "value": "0"
+  },
+  {
+   "file": "config/tensura/entity/spawn_rate_config.toml",
+   "section": "SpecialVariant",
+   "key": "orcLordChance",
+   "value": "0"
+  },
+  {
+   "file": "config/tensura/race/race_config.toml",
+   "section": "",
+   "key": "majinPercentage",
+   "value": "0"
+  },
+  {
+   "file": "config/tensura/race/race_config.toml",
+   "section": "",
+   "key": "epToSoulRate",
+   "value": "0"
+  },
+  {
+   "file": "config/tensura/race/race_config.toml",
+   "section": "Spirit",
+   "key": "blessedPercentage",
+   "value": "0"
+  },
+  {
+   "file": "config/tensura/race/race_config.toml",
+   "section": "Hero",
+   "key": "heroSpiritNumber",
+   "value": "99"
+  },
+  {
+   "file": "config/tensura/race/race_config.toml",
+   "section": "Hero",
+   "key": "heroCommonSpiritNumber",
+   "value": "99"
+  },
+  {
+   "file": "config/tensura/race/race_config.toml",
+   "section": "Hero",
+   "key": "epMultiplierHero",
+   "value": "1.0"
+  },
+  {
+   "file": "config/tensura/race/race_config.toml",
+   "section": "DemonLord",
+   "key": "epMultiplierDemonLord",
+   "value": "1.0"
+  },
+  {
+   "file": "config/tensura/reincarnation_config.toml",
+   "section": "Races",
+   "key": "startingRaces",
+   "value": "[\"tornrecord:blank\"]"
+  },
+  {
+   "file": "config/tensura/reincarnation_config.toml",
+   "section": "Races",
+   "key": "randomRaces",
+   "value": "[\"tornrecord:blank\"]"
+  },
+  {
+   "file": "config/tensura/reincarnation_config.toml",
+   "section": "Races",
+   "key": "reincarnationRaces",
+   "value": "[\"tornrecord:blank\"]"
+  },
+  {
+   "file": "config/tensura/reincarnation_config.toml",
+   "section": "Races",
+   "key": "reincarnationRandomRaces",
+   "value": "[\"tornrecord:blank\"]"
+  },
+  {
+   "file": "config/tensura/reincarnation_config.toml",
+   "section": "Races",
+   "key": "reincarnationRacesMastered",
+   "value": "[\"tornrecord:blank\"]"
+  },
+  {
+   "file": "config/tensura/reincarnation_config.toml",
+   "section": "Races",
+   "key": "reincarnationRandomRacesMastered",
+   "value": "[\"tornrecord:blank\"]"
+  },
+  {
+   "file": "config/tensura/reincarnation_config.toml",
+   "section": "Skills",
+   "key": "startingSkills",
+   "value": "[]"
+  },
+  {
+   "file": "config/tensura/reincarnation_config.toml",
+   "section": "Skills",
+   "key": "skillNumber",
+   "value": "0"
+  },
+  {
+   "file": "config/tensura/reincarnation_config.toml",
+   "section": "Skills",
+   "key": "additionalUniqueChance",
+   "value": "0.0"
+  },
+  {
+   "file": "config/tensura/reincarnation_config.toml",
+   "section": "Skills",
+   "key": "secondSkills",
+   "value": "[]"
+  },
+  {
+   "file": "config/tensura/reincarnation_config.toml",
+   "section": "Skills",
+   "key": "learnableResistances",
+   "value": "[]"
+  },
+  {
+   "file": "config/tensura/reincarnation_config.toml",
+   "section": "Skills",
+   "key": "nonPlayerResistance",
+   "value": "false"
+  }
+ ],
+ "out": [
+  "config/ftbquests/quests/chapters/*.snbt",
+  "mods/AncientArtifacts-neoforge-*.jar",
+  "mods/BOMD-NeoForge-*.jar",
+  "mods/CerbonsAPI-NeoForge-*.jar",
+  "mods/Cognition-*.jar",
+  "mods/IceAndFireCE-*.jar",
+  "mods/L_Ender's Cataclysm *.jar",
+  "mods/Sky's Overworld Netherite *.jar",
+  "mods/SlimeThroneExtras-neoforge-*.jar",
+  "mods/Tensura_Horizons-*.jar",
+  "mods/aces_spell_utils-*.jar",
+  "mods/akosevilskilltree-*.jar",
+  "mods/apothicnightmares-*.jar",
+  "mods/artifacts-neoforge-*.jar",
+  "mods/block_factorys_bosses-*.jar",
+  "mods/cosmicentropy-neoforge-*.jar",
+  "mods/deeperdarker-neoforge-*.jar",
+  "mods/dragonfight-*.jar",
+  "mods/easy-villagers-neoforge-*.jar",
+  "mods/elitetensura-*.jar",
+  "mods/foxablazeaqzl_wiki-*.jar",
+  "mods/gearevolution-*.jar",
+  "mods/irons_apothic-*.jar",
+  "mods/irons_jewelry-*.jar",
+  "mods/irons_lib-*.jar",
+  "mods/irons_spellbooks-*.jar",
+  "mods/jupiter-*.jar",
+  "mods/lionfishapi-*.jar",
+  "mods/mo_enchantments-*.jar",
+  "mods/mob_grinding_utils-*.jar",
+  "mods/mortal_cultivation-*.jar",
+  "mods/mysticism-neoforge-*.jar",
+  "mods/nightmareutils-*.jar",
+  "mods/notenoughemeralds-*.jar",
+  "mods/potion_combiner-*.jar",
+  "mods/relics-*.jar",
+  "mods/solcarrot-*.jar",
+  "mods/tenaregen-*.jar",
+  "mods/tensura-plundering-*.jar",
+  "mods/tensura-trainer-neoforge-*.jar",
+  "mods/tensura_boss_structure-*.jar",
+  "mods/tensura_iaf-neoforge-*.jar",
+  "mods/tensura_iron_spells-neoforge-*.jar",
+  "mods/tensura_kumodesu-neoforge-*.jar",
+  "mods/tensura_magic_growth-*.jar",
+  "mods/tensura_minesura-*.jar",
+  "mods/tensura_neb-neoforge-*.jar",
+  "mods/tensura_plunder_compat-*.jar",
+  "mods/tensura_plundering-*.jar",
+  "mods/tensura_rule2race-*.jar",
+  "mods/tensura_skill_books-neoforge-*.jar",
+  "mods/tensura_trepu-*.jar",
+  "mods/tensuramoreoverlord-*.jar",
+  "mods/tensuramoreskills-*.jar",
+  "mods/tensuramoreutils-*.jar",
+  "mods/tornrecord-*.jar",
+  "mods/traddon-neoforge-*.jar",
+  "mods/trcustom-*.jar",
+  "mods/trnightmare-*.jar",
+  "mods/trorigins-neoforge-*.jar",
+  "mods/twilightforest-*.jar",
+  "mods/universalenchants-*.jar",
+  "mods/uranus-*.jar",
+  "mods/voiceoftheworld-*.jar"
+ ]
+}
