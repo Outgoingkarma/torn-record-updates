@@ -1,14 +1,27 @@
 {
  "format": 1,
  "button": 1,
- "version": 2,
+ "version": 3,
  "date": "2026-12-24",
  "package": {
-  "path": "versions/torn-record-2.zip",
-  "size": 5204739,
-  "sha256": "635f2002d88eebd68175b2a706e7b2008442c284ee50cd4ba17e159af793615c"
+  "path": "versions/torn-record-3.zip",
+  "size": 9683127,
+  "sha256": "cbaf2f1b6ec33937ed0eefc31ebecf84608360740a6130956ba8b7c1a7f5d8dd"
  },
  "history": [
+  {
+   "version": 3,
+   "date": "2026-12-24",
+   "news": [
+    "A new look for every page, the quest book, the machines and the display during play. It is calm at the start and becomes richer with each era.",
+    "Eras 1 and 2 were played through from the first minute to the first big night, and everything that got in the way was repaired.",
+    "The quest book opens step by step. New guides explain travel, tools, the market, materials and the nights.",
+    "Every form up to tier 4 has its own picture.",
+    "Each material tells where it comes from.",
+    "Creatures of one people no longer fight each other, and creepers only go for players.",
+    "The last attackers of a night glow, so nobody has to search in the dark."
+   ]
+  },
   {
    "version": 2,
    "date": "2026-12-24",
@@ -35,238 +48,263 @@
  "files": [
   {
    "path": "config/ftbquests/quests/chapter_groups.snbt",
-   "size": 196,
-   "sha256": "6f1b547dbc806bbb83ae516798f5b0c7922651cbed8d62d18db8043240625a1d"
+   "size": 230,
+   "sha256": "593150babbbc1027671fa042f357c9016f991582db6ba69de7ba1b106f694e00"
   },
   {
    "path": "config/ftbquests/quests/chapters/gear_apotheosis.snbt",
-   "size": 10860,
-   "sha256": "a083ff3c5aff8691938ddf1a6feb28b4aa202afcb3b9b00c8b3803b4d18beade"
+   "size": 18006,
+   "sha256": "7dfc039b47addb6da4b9d1b6a856c96cfa00fca236c6ec426882277a73f1d6a8"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_cultivation.snbt",
-   "size": 18619,
-   "sha256": "97b445db2c7aa769de59b5a86a1817d6b906564ce5fef3317e36a132ceb4aff4"
+   "size": 31198,
+   "sha256": "1961c528851807237ce4f30cf58fd434f6e667d35ecdb4d5ea5d5e73ccd40581"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_evolution.snbt",
-   "size": 12954,
-   "sha256": "57ac6c8b6653d41ffdb150f720e3a056a1a9a1a3fcccec7beaf31c97a4fdee5e"
+   "size": 21133,
+   "sha256": "142fa31afe47e32ebf4e7b10d24969376592c3892744a9e285937fde75b0eed0"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/guide_market.snbt",
+   "size": 9954,
+   "sha256": "4e7eb329cb2c001cccd9cf45c460a92f0e358e0b43ebb548fe8c0753dd874980"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/guide_materials.snbt",
+   "size": 31627,
+   "sha256": "8a5ded099af217c620c256b32798f90a25e972374539f4be7b220e57a98834ef"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_panel.snbt",
-   "size": 5127,
-   "sha256": "efdeace83e6f5382e9fbf5faf3e1bc3da5edb77c6241cea058050d9b21a43bb7"
+   "size": 10386,
+   "sha256": "ecae48879490777b5fe52f184f1246649ea7b085174910d683a05e25550f5370"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_power.snbt",
-   "size": 8181,
-   "sha256": "203372df73fa372353ea5373f58786f1953b49b967912685503157ad48970b29"
+   "size": 13246,
+   "sha256": "5b6f527edf012b376a6b3678710547e54ffe05c0213c9a608c43e7f1d5c4b988"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_start.snbt",
-   "size": 12166,
-   "sha256": "3b16e75efaa7453ec293cd789a36cbbaf0b90f0d443452453361983c7730a8bb"
+   "size": 19777,
+   "sha256": "68e395bf14ecd80eb48537459496b5ca3d75aa454846fb0c3276a1e249800872"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/guide_travel.snbt",
+   "size": 21301,
+   "sha256": "ba36f5b6ce9a596b9d4c988eedf0f26b07223416858f373fff91273508be4f9c"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/guide_waves.snbt",
+   "size": 19267,
+   "sha256": "3b1d34dbe44397ac7a4ce7a3599510f202c443bb729a01be2cf91cfb1a966254"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_words.snbt",
-   "size": 6221,
-   "sha256": "6c0410c35387c7bb90d0d14c227c2cf00bfb00145249110aab9a1d8a0b509f1a"
+   "size": 13657,
+   "sha256": "d2ab9ddc63cc1de2dc3b6a20367bb0b3eeee7a25eccf73572139d54181884e03"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/opens.snbt",
+   "size": 10841,
+   "sha256": "a27ec456c15503e55c6eec2a0ef4ce8f38d21a7e7555285bed3e280c377c2319"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_core.snbt",
-   "size": 45878,
-   "sha256": "ce7a67e401e0a9a85c35aee7f610bc00e9ad2f7d6ed72485ad9889bcf9bb474b"
+   "size": 119709,
+   "sha256": "bd4823fa6ceeb28a5faea300fa11ac6c57990c61b9b9405ae1e9e36322748fe7"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_dusk.snbt",
-   "size": 45874,
-   "sha256": "187ee266b5329e16c312848cc344b24280ee9a8e15e32ad060e440748081ce7a"
+   "size": 124824,
+   "sha256": "31e3d78cfea1d1b623316a09e4d5b3048b7ff610cf2de34ddc3b733313eb656c"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_fang.snbt",
-   "size": 45816,
-   "sha256": "30432e791baa281f4242020351ae63a1b83e6fe2eb4fea1cde240307c9199415"
+   "size": 121772,
+   "sha256": "e9f83ec068a15687f8b22fbb1c4bd9cae5c32bf6f2e8116b7a3c263c73b1f880"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_hidden.snbt",
-   "size": 6792,
-   "sha256": "7a74627ff55bfcaa5777810d765c75b3b0ef79645f265c9f86c74234ec98bc6f"
+   "size": 10881,
+   "sha256": "d974398444b15cc98fe301fbe086fa419fd18848b5a162a525a23ad2aad26e9b"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_scale.snbt",
-   "size": 45830,
-   "sha256": "354c8ca6ebc6f93a578d53ce6271818f2cf2473e1a6796656f6f9a8636731884"
+   "size": 120185,
+   "sha256": "60f62d163e9aa758bb187c93b819af6b92432a1de9f9091187495960aaf245d4"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_veil.snbt",
-   "size": 56090,
-   "sha256": "ab233ec9b781d1902f0f3e91bf0e9653d6270c0cf6df7067991699627503f24c"
+   "size": 148341,
+   "sha256": "f963da1bb7a8f50b4ce6015a4133bb317f29a03784b5e3ba54da8b97d3e68241"
   },
   {
    "path": "config/ftbquests/quests/chapters/professions.snbt",
-   "size": 11682,
-   "sha256": "fe270f22adf5fd037670ad5e2155d0149e11e9ee00efdcb9578b7c5463244d88"
+   "size": 30491,
+   "sha256": "2640042c76c6be970dd50a3ebfe7de9a782df4996f804574e070b6808ee265a6"
   },
   {
    "path": "config/ftbquests/quests/chapters/skills_active.snbt",
-   "size": 87108,
-   "sha256": "e2d63e5d4ef5ed4f576546657ab79694822416a6986a710c7571cd73f423c02b"
+   "size": 97372,
+   "sha256": "ce62d7e752938b32c9fe650d9fe306bd14fd82a4a07dd3f79ab3f5f3f7f9ce2c"
   },
   {
    "path": "config/ftbquests/quests/chapters/skills_passive.snbt",
-   "size": 40813,
-   "sha256": "58c5ac090a8f5e828f1941e4b696f3515d1d65acbb96861a2fa10ede95a80af0"
+   "size": 45659,
+   "sha256": "08770746071a84ff24e1e6e8bcd3a17d97d523911227e12fde12975f89da504f"
   },
   {
    "path": "config/ftbquests/quests/chapters/storage_ae2_5.snbt",
-   "size": 14672,
-   "sha256": "37b1888d6327760e3f0e26f11db2c5339537de3ba22dc3d07e004e3693ba026d"
+   "size": 22404,
+   "sha256": "2bd3d25e24a0b3eec79a7eb08097714c6a9cea0ff0e558045f6e585b639c5a2c"
   },
   {
    "path": "config/ftbquests/quests/chapters/storage_ae2_6.snbt",
-   "size": 12263,
-   "sha256": "c7105fe0f40ddf0dd7dbaab476b53728762fbc880f912f6f87f450c1f43914ce"
+   "size": 19048,
+   "sha256": "5690e2881df72fcd1060640166fd53fcb39bbf54188ba31127500e6b9070da3d"
   },
   {
    "path": "config/ftbquests/quests/chapters/storage_early.snbt",
-   "size": 14428,
-   "sha256": "217abad71dcc63481e0461fa827b36b52999aef41e6f180d03e090d64c93181d"
+   "size": 22001,
+   "sha256": "9c3520ff0b7b6efaf1889309e0f427ca27644e7ff30a713831a54917e48e9b02"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_01.snbt",
-   "size": 19142,
-   "sha256": "38bc5ddebd4d4267cb566a4930789e4439806174a28d699fff01aba87f8b2b40"
+   "size": 29641,
+   "sha256": "07c23913a2d4eafabfdbeac49cb3ab2419fc8298c851c43deb4497fe63bcba35"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_02.snbt",
-   "size": 15383,
-   "sha256": "b313d0696b45f5975ce5ecf85009d85b66cd2cb51c7fce8d693d1532da3302a3"
+   "size": 24728,
+   "sha256": "d3b8544acd4bcb5f473cbbac3007bc188cce926a4ffb4f31eed4076df4e3674e"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_03.snbt",
-   "size": 9619,
-   "sha256": "e765918cc4afef371626d41ca815c8467ab1cd856ed2339256b97b88ddf67111"
+   "size": 28981,
+   "sha256": "488134bf9ce8caf57fadef612f90f6044057ec27d85ef08af4ef731ac40ee384"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_04.snbt",
-   "size": 9444,
-   "sha256": "5ea3cebba16bd4a18d459ee861f6e8cf0f0aa2e31d394ae2f28aa0cb70d50c44"
+   "size": 27168,
+   "sha256": "aec7d03d20a03abe5af8f3a0700eaaef117cb6eadc2f3960c58a0b11d4c1d7d9"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_05.snbt",
-   "size": 6172,
-   "sha256": "7e05591c5357655cf8a8c3c0a71b0b6f765b632fb7c2a4df333db6fb6f9f3dee"
+   "size": 28161,
+   "sha256": "ad87c98a81485e20b67fe9c00500c6aedbacccc1f62cc2a72ba7fe63049e631e"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_06.snbt",
-   "size": 6954,
-   "sha256": "9fd5add5bb3c319c3f3115f99e2bfab5e15718cc454e9eac0133cb0fd26f1fa9"
+   "size": 14055,
+   "sha256": "7efd3d6f91dc5fcfb6566247e41eb16de0522540838bc659d955571f142e337a"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_07.snbt",
-   "size": 9695,
-   "sha256": "3bf2e83c6c9f00bc90d8093fd4102e370d5e64e38d2b474424763e13416445a7"
+   "size": 31337,
+   "sha256": "e1b0e79200dda46637788d4506d3e688864ec97ae03df45c91836f28af321bce"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_08.snbt",
-   "size": 6959,
-   "sha256": "f33bf37bd2623a9e5be90999ed88be2c94311fc521d25dbf54955cabb6356222"
+   "size": 29368,
+   "sha256": "cb62d725d00bdfdb6ad9eb397c3e066acb4b57fc9e44515f662501bd2d07efd2"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_09.snbt",
-   "size": 5305,
-   "sha256": "8d7e4698438041912b4be816c396978eb03be245d7cdf6c858e96b8e3a99eed7"
+   "size": 25518,
+   "sha256": "c9512a6551499c523ec3d3a509f7f6dc6e24d11b6fd78712d28c6d3517033764"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_after.snbt",
-   "size": 10221,
-   "sha256": "c0b7d65550de10305cfaee5d8ded8affda9d9ffffdd1531437ebf30c70b7de56"
+   "size": 18250,
+   "sha256": "9d8e29d8485b733aaef2c8949cc1956ddedfd1f6128fe58c44e9b5218b22cdc3"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_engine.snbt",
-   "size": 9836,
-   "sha256": "7681ebdbe34854f5576e4aedc571fab4fccbe58099922ca50fed8e370580589f"
+   "size": 15952,
+   "sha256": "3ad06b1d20f5ceb25a95d12dcf8a6d0a9b3a279ffc8816714d35555bc43e5a5f"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_forbidden.snbt",
-   "size": 13185,
-   "sha256": "63497bece3859d4d8e76f72c82eb9b2cf305229e4f972c1c7a8c3aadd8d623c2"
+   "size": 26519,
+   "sha256": "d7cd3c3b20c25ab5bf6562093216f3d9c18051e2e3957caa9444a89c52317004"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_night.snbt",
-   "size": 12846,
-   "sha256": "3554a7acd45ea11b06b9627403d149a2d42f7fef607174b92fb29cadb99abe4b"
+   "size": 20900,
+   "sha256": "50264fe5b9aafe29a6394d3e659f81d06d179332af6ac3f51b4bcd4a60c3cbc5"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_salt.snbt",
-   "size": 11068,
-   "sha256": "8f76799c3e9bebd5618d2ecc14e13981c0abbb2fa142883e8528355ff1975ecd"
+   "size": 17589,
+   "sha256": "2370600d5dfdb04369c6e2538e05ba729e58b6f68a8d3ae838709e98a9fe754f"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_winter.snbt",
-   "size": 11939,
-   "sha256": "ea5407c674fdbe7e06cb8f885dfb919eb3c2072dcc39c091da48b8a7f5ef35b0"
+   "size": 19354,
+   "sha256": "f47262d9b6a00af685121b226267012ab789b6687aed98e7981b066e605936f8"
   },
   {
    "path": "config/ftbquests/quests/chapters/talents.snbt",
-   "size": 78143,
-   "sha256": "14f6dad898b90fdc85c8fd3b09c5ee5887716f96389f5d4cb2bc6a7386b87f17"
+   "size": 87552,
+   "sha256": "60ea566b37339b94944e7f4d8c0299b5d7725736c717700d5d20b4510d86bbcb"
   },
   {
    "path": "config/ftbquests/quests/chapters/tech_1_create.snbt",
-   "size": 17344,
-   "sha256": "ba8b3ef5ad0af2e592f0a9ef6a83043a3b00c62afc686719b76ee0bb065f3500"
+   "size": 27389,
+   "sha256": "249728bf8f89196c3353541e4d9f270d7ca6cd1f67289c2d84210af63b3931b4"
   },
   {
    "path": "config/ftbquests/quests/chapters/tech_2_first_machines.snbt",
-   "size": 15239,
-   "sha256": "7a9c653845f6fbf5cd88af28de90881119f1f5f3078ba6123653eb5b2a85938d"
+   "size": 24196,
+   "sha256": "b34d1cd5f2c637608cf2fe5fc49705c7badef29b452f207a589d4e2bf02bd7ad"
   },
   {
    "path": "config/ftbquests/quests/chapters/tech_3_steel.snbt",
-   "size": 13037,
-   "sha256": "9cb3cf5534682abc57850f000c2e12d0213fa36e9a62d033bb1edf855c9cf6e8"
+   "size": 20889,
+   "sha256": "aaed6db59d56eeabe6ee11022b4a64afc606bb00c41d73a816fc1df1b460e181"
   },
   {
    "path": "config/ftbquests/quests/chapters/tech_4_factories.snbt",
-   "size": 13664,
-   "sha256": "1222f61a8997d0f9533d6c69ac67c5bf3a401c5bf3ff7bd99b07b91dcb710fba"
+   "size": 22560,
+   "sha256": "5133738be0d53eb24e588331cc1a6a57c7b0d17018c58272a7963f70b9653816"
   },
   {
    "path": "config/ftbquests/quests/chapters/tech_5_turbines.snbt",
-   "size": 16440,
-   "sha256": "498a9b0ffbf1528a5f17edb5573051173e37ac09a0e5f2027fcc25527fa66dad"
+   "size": 25931,
+   "sha256": "687e9dd9c7b56947c7cf823c3962a1480d78ce2533495fa0f083499046f2a0da"
   },
   {
    "path": "config/ftbquests/quests/chapters/tech_6_fission.snbt",
-   "size": 16087,
-   "sha256": "aca75103b6ecdfb8722ac3d0763bf1c22632e3f39435bcc281d5fee3dad1ee4b"
+   "size": 26568,
+   "sha256": "c921977d017677b76e55f65804446e637511ab801acc7eb0d649cb083ec41bbd"
   },
   {
    "path": "config/ftbquests/quests/chapters/tech_7_fusion.snbt",
-   "size": 14102,
-   "sha256": "d0a6a7347ad1ed2305267511255482c7d87832c52e476ab494ac48ca9cb02930"
+   "size": 23658,
+   "sha256": "9aec3141884e1b7e29c4144783c393d19bc97ac296863055a852d3cbd461ac2b"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_beasts.snbt",
-   "size": 3365,
-   "sha256": "1234f43e8aa0e394971b840a926010eade323a6040e89b87ead5ad730f6cfbda"
+   "size": 5696,
+   "sha256": "98c18093115738a80b975f56ae9fa0a1b43b3f6e90cff0b291cc40ed9a2d2ba0"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_beasts_7.snbt",
-   "size": 3620,
-   "sha256": "945fd56e40ef392fc015011a4354f24af5b540645a43c3f6d9fd44fd83219689"
+   "size": 5959,
+   "sha256": "d4d9b08deaed05f3a08780ac7cbeb6196dff312dac4b2ae45cc3ada38d64b332"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_foxes.snbt",
-   "size": 8216,
-   "sha256": "49ebe3ee2e2a58c4187a4289201843f6326fa97b4d2c3c30e6275f81598561cb"
+   "size": 14840,
+   "sha256": "0866e8e1e59fbc2810d43d59e68c8d070bec9e01c173fb4f96ffbb96c6de6379"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_threat.snbt",
-   "size": 9446,
-   "sha256": "dba429ccc1f66ce4bd121dbc2af0fb922adabdf83ce81472b9c3d5066151e31f"
+   "size": 20291,
+   "sha256": "6d5437fa623a6b6516639528a8e06ceeae234e67a93fded0af37f82f9f6182ef"
   },
   {
    "path": "config/ftbquests/quests/data.snbt",
@@ -275,8 +313,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1005810,
-   "sha256": "c5a8ef585ae2b8f8974312560067e5b9e973f806ce745f129408bad1bdfafeb0"
+   "size": 1218744,
+   "sha256": "7062cc6d7a5141175dae802237ee99b6a697a3696bd5bd6628ef65ca597c9fef"
   },
   {
    "path": "kubejs/client_scripts/torn_jei.js",
@@ -317,6 +355,11 @@
    "path": "kubejs/data/apotheosis/loot_modifiers/affix_loot_injection.json",
    "size": 432,
    "sha256": "777878802c35ac7755435a483fa84d9173162cab161233b7ffa61a2e1c0c771e"
+  },
+  {
+   "path": "kubejs/data/darktimer/function/darktimer.mcfunction",
+   "size": 452,
+   "sha256": "64e70c21fec6da8d810bd0dc23251846d9a8270ae0c5d2d8695a749d9db83b32"
   },
   {
    "path": "kubejs/data/tensura_guild/dwarf_tasks/dwarf_miner_magic_ore_shards.json",
@@ -450,8 +493,8 @@
   },
   {
    "path": "kubejs/server_scripts/torn_items.js",
-   "size": 17066,
-   "sha256": "f54b367107e939b1708d4f77694100a279e491cfeaabb62ddd2232fb23e492fe"
+   "size": 18226,
+   "sha256": "085f091c97cafe116ad979e43c10cab833f29a817aa81b376aa11aaec0082ae6"
   },
   {
    "path": "kubejs/server_scripts/torn_locks.js",
@@ -480,8 +523,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 13019733,
-   "sha256": "ac5e45196aac9577e672f8b9a269fa9796bd0f737bc7acb74006024904359106"
+   "size": 18382853,
+   "sha256": "65e5b66efbe1d5e261622f9def093858a92550f079d84eb792851f9ee4df8186"
   }
  ],
  "mods": [
