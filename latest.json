@@ -1,14 +1,28 @@
 {
  "format": 1,
  "button": 1,
- "version": 6,
+ "version": 7,
  "date": "2026-12-25",
  "package": {
-  "path": "versions/torn-record-6.zip",
-  "size": 12438456,
-  "sha256": "668082ec28af57ed1a5705f14beb40fb652bda502c0540326b65ab692004feae"
+  "path": "versions/torn-record-7.zip",
+  "size": 12551427,
+  "sha256": "33b1cf1bd242db8301ae116e68aef547e987ba1f6b4353d92374204847218961"
  },
  "history": [
+  {
+   "version": 7,
+   "date": "2026-12-25",
+   "news": [
+    "This is the small patch 6.1, guides and repairs.",
+    "The game no longer stops for one or two seconds when an airship appears in new land.",
+    "Side evolutions no longer hurt or slow your friends.",
+    "Rustbite, Bellwether, Headlamp and Sicklewind do what their texts say.",
+    "Three new field guides in the quest book: 39 quests about creatures of eras 2 to 4 and the moment in which each of them is weak.",
+    "New quests about things nobody explained yet, for example the fight sheet and rumours.",
+    "A story place that one of you has found stays known to the others when the finder is not there.",
+    "About 300 new small pictures for chapters, talents and keys."
+   ]
+  },
   {
    "version": 6,
    "date": "2026-12-25",
@@ -95,7 +109,7 @@
   {
    "path": "config/ftbquests/quests/chapters/gear_apotheosis.snbt",
    "size": 24657,
-   "sha256": "aea4ebffdd2739820062c4ac3f61ec5209b4aae6d76549d6b1b051c2cae1e9b8"
+   "sha256": "aa077d4c232d26d6094dcbed7718b28b5ce18451c76d9a0ca27c0152a4ee1566"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_cultivation.snbt",
@@ -104,8 +118,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_evolution.snbt",
-   "size": 25465,
-   "sha256": "0d2fef4afbbaa9751a8563200fec89d8addbdf8e15cdc74ccec5573f22a86702"
+   "size": 27340,
+   "sha256": "5af1b15b3fe1e4ac1b69b6b2b6a5a4198fccd9ecc0b0a0e66915ba604ccd0b81"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_market.snbt",
@@ -119,8 +133,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_panel.snbt",
-   "size": 11189,
-   "sha256": "b68aa17c915457b6274388a70cf5e97e08cd95bac42f36d4ac5ebb7be39b6365"
+   "size": 12103,
+   "sha256": "803406ffb8c6447570fe3062f34297171fde1f45e8f22cff594b1dcadbed2aca"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_power.snbt",
@@ -185,7 +199,7 @@
   {
    "path": "config/ftbquests/quests/chapters/professions.snbt",
    "size": 32586,
-   "sha256": "b20774eb79db56f29dd4778c4752392f8a48dcfd2dc8480927aefa915786edf7"
+   "sha256": "2e192d6d7b26ddf4c45c12d592e92db2715b9b061ae465aef7130982a7369784"
   },
   {
    "path": "config/ftbquests/quests/chapters/skills_active.snbt",
@@ -219,8 +233,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/story_02.snbt",
-   "size": 24728,
-   "sha256": "d3b8544acd4bcb5f473cbbac3007bc188cce926a4ffb4f31eed4076df4e3674e"
+   "size": 25411,
+   "sha256": "fc56e727e34cc239b51cf37f40f1560b2616e93735eb40e98efa68f40e256672"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_03.snbt",
@@ -289,8 +303,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/talents.snbt",
-   "size": 87236,
-   "sha256": "1f7cfe1c141538ffe3605c85a37a456ce9de5d626df4749e3bc824af26a342b4"
+   "size": 97136,
+   "sha256": "2b9caf6e343ed01c69b4a46cb7d4eaf0d75b2eb6d2349202352bf6369a61016d"
   },
   {
    "path": "config/ftbquests/quests/chapters/tech_1_create.snbt",
@@ -330,22 +344,22 @@
   {
    "path": "config/ftbquests/quests/chapters/world_beasts.snbt",
    "size": 6663,
-   "sha256": "10bb22694c108d624be2b7fd9508ce9e45b5bb3a43b79d7253749480bb4d1efa"
+   "sha256": "afbffef4a4e54670da8f83d2da7eed71e7754be9472f09b44b8f4f8727370327"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_beasts_2.snbt",
    "size": 5301,
-   "sha256": "05f68b803be50f9ea56b681d5800ab26af5e6bb0415c11af7104e70b91f2b62b"
+   "sha256": "101b644586f83a807167761142d8fb5c01c03b4b738e3b543ef14112bd9a4ac5"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_beasts_7.snbt",
    "size": 5959,
-   "sha256": "8c92252f489e2a3fe5d54493e4181f66de4fbc1bd90596b03930081b33d94ae8"
+   "sha256": "be4aa1af2911263a9f5f907c3c1cf3e84383469283f762032dd6f8c73f236a91"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_big_ones.snbt",
    "size": 9951,
-   "sha256": "7ab3a00430f8967ec39004126ef6c572b2409e8bfe12c8f352e4f6210394f931"
+   "sha256": "062c52f7885214b0358d81b31cd487c9c525dd3fb981b4fe8fd6d33193f0f148"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_foxes.snbt",
@@ -353,9 +367,24 @@
    "sha256": "c5429ea94c47fb92017ad3a63c9afd432dc1282cdee80dfd4e37267cf1f87897"
   },
   {
+   "path": "config/ftbquests/quests/chapters/world_guide_2.snbt",
+   "size": 17403,
+   "sha256": "69e9cd42c850e029eea0c25f5a838362ba8f656faab24443849356c488c70a2b"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/world_guide_3.snbt",
+   "size": 14125,
+   "sha256": "c29355521fba52491018a3e0a57a62129ce2fd0376fc89eae86e625a679ec28c"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/world_guide_4.snbt",
+   "size": 15556,
+   "sha256": "d93355da5cde457b5d9055bd8f38b91113c0475382e2a2d67422ad27f85815c1"
+  },
+  {
    "path": "config/ftbquests/quests/chapters/world_offcuts.snbt",
    "size": 13034,
-   "sha256": "aba99f22d37cde5b02916c8c655ace87fec266167f8428a7161e2a32a0f75681"
+   "sha256": "8c4506172daefe8ccfc8fd6e914556d981389ab5ac4b62c9b926b723a996bacd"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_places.snbt",
@@ -374,8 +403,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1468370,
-   "sha256": "400d244a9bb8a0b488eb5fff6958da46fa8158f2b7a24b6aa5004f31e9a1060a"
+   "size": 1515724,
+   "sha256": "1ebaebc02de6602b84111563b1fbda21730946b594a585a62a7269ea3eb11c5b"
   },
   {
    "path": "kubejs/client_scripts/torn_jei.js",
@@ -609,8 +638,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 24134158,
-   "sha256": "23f267cc10c2995c1bdab5acc88fec546ee8133a6b11fc8ea2d9a45e2248554d"
+   "size": 24257639,
+   "sha256": "e54651ec6e02ad6a2fb649d0abaa98897f21352be56e2ae93c8afbb40039371f"
   }
  ],
  "mods": [
