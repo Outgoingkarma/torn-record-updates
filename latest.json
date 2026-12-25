@@ -1,14 +1,27 @@
 {
  "format": 1,
  "button": 1,
- "version": 12,
- "date": "2026-12-25",
+ "version": 13,
+ "date": "2026-12-26",
  "package": {
-  "path": "versions/torn-record-12.zip",
-  "size": 15136046,
-  "sha256": "2e3aa6058d8b993935bc2df1f73de51d267b749168517c8c663eef81a1b84d09"
+  "path": "versions/torn-record-13.zip",
+  "size": 15628164,
+  "sha256": "3e127df885615c9234eb2be143e07a2fc3ef1e6455973358d5c5491b008a4940"
  },
  "history": [
+  {
+   "version": 13,
+   "date": "2026-12-26",
+   "news": [
+    "New places for the eras 5 to 7. They appear only in land where nobody has been yet.",
+    "A last story in era 7.",
+    "Tier 15 for mixed evolutions and for the path without evolution.",
+    "New ten-star and Divine evolutions, and five new Sagas.",
+    "Travellers of the night stay out of water.",
+    "Delete in the search field of the chests no longer throws things away.",
+    "Sorting a big row of chests while a hopper fills it is smooth."
+   ]
+  },
   {
    "version": 12,
    "date": "2026-12-25",
@@ -234,8 +247,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/opens.snbt",
-   "size": 12558,
-   "sha256": "f327ee810fe92aa926438819f4c206d07ced91eba903a1bf1e474efa8337173d"
+   "size": 13023,
+   "sha256": "96543d1d790a7809a910c576221f74e5a77f55650cd7c6d5646df247b522bd26"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_core.snbt",
@@ -254,8 +267,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_hidden.snbt",
-   "size": 140554,
-   "sha256": "a82914cf12aabd3def7ec770a76160205ec7a51282cf216ec971c7b526264170"
+   "size": 152499,
+   "sha256": "67cd15b68fef57e7b37fb1719ee250e9acbfbdbac40296f62e3213d526e3871e"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_scale.snbt",
@@ -274,13 +287,13 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/skills_active.snbt",
-   "size": 130448,
-   "sha256": "2e7f4721df67fcb3bf14a5b5a71c7972f29532993d79caf1abc53b6c53bad900"
+   "size": 134237,
+   "sha256": "cc6602462552c73fe48378a86937b3e64aed5d25ac97464b9312a0b0f2c280fb"
   },
   {
    "path": "config/ftbquests/quests/chapters/skills_passive.snbt",
-   "size": 46613,
-   "sha256": "5f27837dcc7ddd955f7906b26b1ecbdb7e162299e90e70c11d5965cb8ae6e049"
+   "size": 47539,
+   "sha256": "15644af2434164e9f0421089dd159e589558de004e6ee2ed253360b802e8bb9d"
   },
   {
    "path": "config/ftbquests/quests/chapters/storage_ae2_5.snbt",
@@ -340,12 +353,12 @@
   {
    "path": "config/ftbquests/quests/chapters/story_09.snbt",
    "size": 25518,
-   "sha256": "365882553925139755649232fb31fff8513c4877a8eee1fad94fb3334f009e90"
+   "sha256": "5666886c005f27637e1c78d2182ddb69ea430d879a780fb3e07e2e20a2ffc8ad"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_after.snbt",
    "size": 19563,
-   "sha256": "38cb9c4f505f2048f8d9b46cba17fbec0366dab56acac44c05080b7af64f17c5"
+   "sha256": "8ae150025c5b8a494f9ae87bd95e27fa645efbe0614dbdef2f9e59383bb91ef1"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_engine.snbt",
@@ -361,6 +374,11 @@
    "path": "config/ftbquests/quests/chapters/story_lanterns.snbt",
    "size": 23948,
    "sha256": "fdcca8e944cdee7f362acafa6f4672de7a9479f6085e38621a6a738531a474b1"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/story_moment.snbt",
+   "size": 23147,
+   "sha256": "1fa33f333d2b02d19655a9f9a8e926d05874756a6b3ce820d145fe5e724be30c"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_night.snbt",
@@ -469,8 +487,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/world_places.snbt",
-   "size": 13644,
-   "sha256": "d11e448d88ba9aefe926e37124f23b5d7b8c7fb3c4178684ba0b467df2a06197"
+   "size": 18916,
+   "sha256": "5a9f308b1bc5671f23bb6eac7f476281a921eb34f6f4d7094908e66bbd30a8c7"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_threat.snbt",
@@ -484,8 +502,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1790984,
-   "sha256": "30e48b483afdd92bfaad649d9a6b5eba176201d77bc10934ec6afbb329078fcc"
+   "size": 1840409,
+   "sha256": "8ec6c9b25896f965c4e8c5c19e5a2a37feb8402a610dfa413160c575e7a1a1c7"
   },
   {
    "path": "kubejs/client_scripts/torn_jei.js",
@@ -724,8 +742,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 30213089,
-   "sha256": "d884af2c7605d0afa06ee1a1f2d91808e5581b58473b9304537ec36d1ad77bf4"
+   "size": 31425368,
+   "sha256": "7b640ed327b785ee04be6ec3531ced8e372fe726b32f362c411e91930a461ed8"
   }
  ],
  "mods": [
