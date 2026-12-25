@@ -1,14 +1,28 @@
 {
  "format": 1,
  "button": 1,
- "version": 4,
+ "version": 5,
  "date": "2026-12-25",
  "package": {
-  "path": "versions/torn-record-4.zip",
-  "size": 10879281,
-  "sha256": "e79aecfecc96da64d708b796ac677255903faaba240760633f7d2efcda45daa8"
+  "path": "versions/torn-record-5.zip",
+  "size": 11778047,
+  "sha256": "4d7390491a3662704cef2fc2211509f4da2fdf3e9693f0636db75adcd2e9e186"
  },
  "history": [
+  {
+   "version": 5,
+   "date": "2026-12-25",
+   "news": [
+    "A syringe and a blood bag that you wear: blood is taken in the fight and stored by itself.",
+    "Blood research looks at all paths that you can see, and every blood helps a little.",
+    "A table after big fights shows damage, healing and blocking, with extra rewards for the best.",
+    "Damage numbers beside creatures, and a page \"You\" with all your values.",
+    "89 new talents, many of them with several ranks.",
+    "Weapons, tools and armour grow while you use them.",
+    "The Clerk buys crystals and other drops of Tensura, and some evolutions ask for them.",
+    "Repairs from your first evening."
+   ]
+  },
   {
    "version": 4,
    "date": "2026-12-25",
@@ -67,8 +81,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/gear_apotheosis.snbt",
-   "size": 20285,
-   "sha256": "3c15fb2201ae1696f45495baf13abda499f565a9cec66505c8baadf22969dcee"
+   "size": 24657,
+   "sha256": "f39663fdc7d9b9c497af5b89133fb54dfc8c5322f5698dee931dc41441f7e6b8"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_cultivation.snbt",
@@ -77,8 +91,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_evolution.snbt",
-   "size": 22645,
-   "sha256": "fb225e7a462cbaeefd58ba0441a8fa151a371d939949829cd53f3dfc0968b08f"
+   "size": 25465,
+   "sha256": "0d2fef4afbbaa9751a8563200fec89d8addbdf8e15cdc74ccec5573f22a86702"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_market.snbt",
@@ -92,8 +106,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_panel.snbt",
-   "size": 10386,
-   "sha256": "ecae48879490777b5fe52f184f1246649ea7b085174910d683a05e25550f5370"
+   "size": 11189,
+   "sha256": "b68aa17c915457b6274388a70cf5e97e08cd95bac42f36d4ac5ebb7be39b6365"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_power.snbt",
@@ -142,8 +156,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_hidden.snbt",
-   "size": 10898,
-   "sha256": "861964363f0bae3acc532f42cf052f03f8961c2a4b5546a8516dfd4cf22163e7"
+   "size": 64538,
+   "sha256": "27ad6a0d250ec752d565a76a539fb7ed4f7c9469ec39462b166696261687bf91"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_scale.snbt",
@@ -157,8 +171,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/professions.snbt",
-   "size": 30491,
-   "sha256": "2ae14a59a4b756d36d157405b29b3d2135e06eb7008996e4c6c0dccee6b9d7d5"
+   "size": 32590,
+   "sha256": "be257ce4f20b53246b656a165640c42f8457c0674efe4381c4309d5894b3b1a2"
   },
   {
    "path": "config/ftbquests/quests/chapters/skills_active.snbt",
@@ -187,8 +201,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/story_01.snbt",
-   "size": 29641,
-   "sha256": "07c23913a2d4eafabfdbeac49cb3ab2419fc8298c851c43deb4497fe63bcba35"
+   "size": 29618,
+   "sha256": "4bde33572e96af58fc6bdde57c5a5c30a7f4049e96136a0ec0c6656fb0914648"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_02.snbt",
@@ -217,8 +231,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/story_07.snbt",
-   "size": 31479,
-   "sha256": "574c3e79423c3c1ac7521c1fa23750b700998c04aa00c13a44acc6847ed2595d"
+   "size": 32430,
+   "sha256": "23f3535529980865bd08b0b73391e7ee366df468753d1ece681034cf048a3163"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_08.snbt",
@@ -262,8 +276,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/talents.snbt",
-   "size": 87552,
-   "sha256": "60ea566b37339b94944e7f4d8c0299b5d7725736c717700d5d20b4510d86bbcb"
+   "size": 87274,
+   "sha256": "cda72cd21b53b22d39a2b1664c4bc14ab58de250b5a248e6cb839a759b4ff004"
   },
   {
    "path": "config/ftbquests/quests/chapters/tech_1_create.snbt",
@@ -337,8 +351,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1296987,
-   "sha256": "f65ef47c42003575b8c63ab59d28ba0503eebd27db513e65093c672469296439"
+   "size": 1411245,
+   "sha256": "d20250fd82d25d9163c0884588db70af23af90b6acc43bc8472ba8c2676f41b0"
   },
   {
    "path": "kubejs/client_scripts/torn_jei.js",
@@ -382,8 +396,23 @@
   },
   {
    "path": "kubejs/data/darktimer/function/darktimer.mcfunction",
-   "size": 452,
-   "sha256": "64e70c21fec6da8d810bd0dc23251846d9a8270ae0c5d2d8695a749d9db83b32"
+   "size": 330,
+   "sha256": "3dbde39413f38eaeb0b29d9cdc7d161f3caa0bf516f4d5744a7807b9d3295aeb"
+  },
+  {
+   "path": "kubejs/data/darktimer/function/darktimerwarn1.mcfunction",
+   "size": 187,
+   "sha256": "587113c1064f759f99f8557f67b81715129849e899fc0d497be479e29df3b69e"
+  },
+  {
+   "path": "kubejs/data/darktimer/function/darktimerwarn10.mcfunction",
+   "size": 125,
+   "sha256": "8e362deb2510d0bce69e670d271a42567947729eaa98dfd9d8ba0e8f9b64c98b"
+  },
+  {
+   "path": "kubejs/data/darktimer/function/darktimerwarn10s.mcfunction",
+   "size": 102,
+   "sha256": "2047a279bd4c87d4cf23ee86803e4f5586d751f6f487f1dc0a2131ab731a42e2"
   },
   {
    "path": "kubejs/data/tensura/neoforge/biome_modifier/direwolf_spawn.json",
@@ -527,8 +556,8 @@
   },
   {
    "path": "kubejs/server_scripts/torn_items.js",
-   "size": 19677,
-   "sha256": "1aabf3adda26731a9528db70c366b11b2231277b09c76b71ae5ac3534d679dd1"
+   "size": 20877,
+   "sha256": "5f1b56d5025cfbc87908497501d28004e71f8bcab64d4535fc27a18ccfe4629b"
   },
   {
    "path": "kubejs/server_scripts/torn_locks.js",
@@ -557,8 +586,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 20858645,
-   "sha256": "8d0c0f2d4d1672f3a3b7c21eca784d6279b9d06478da1132a686190563f0194e"
+   "size": 22524601,
+   "sha256": "2ab9f6488cb86f3b3bd7165012c7cdff7ae93d946f31939116237763c7fb30e1"
   }
  ],
  "mods": [
