@@ -1,14 +1,28 @@
 {
  "format": 1,
  "button": 1,
- "version": 8,
+ "version": 9,
  "date": "2026-12-25",
  "package": {
-  "path": "versions/torn-record-8.zip",
-  "size": 14164522,
-  "sha256": "dec0c61724ce70da5b0e289ecdeb29a385bf947276763bf9ed04efc47abf70cb"
+  "path": "versions/torn-record-9.zip",
+  "size": 14931369,
+  "sha256": "4fc8c2dee6fa9f39b9ca3ee653f47285f4a9429a3250b6e56b6ad413be0b4f47"
  },
  "history": [
+  {
+   "version": 9,
+   "date": "2026-12-25",
+   "news": [
+    "Write /home in the chat and you stand beside your bed.",
+    "Iron golems now fight Tensura monsters, gain levels and can evolve.",
+    "There are eight new shields, and your old shield can grow into better ones.",
+    "All shields last much longer.",
+    "Each growing step of your gear is now much stronger.",
+    "Chest upgrades stack, and one terminal opens all chests that stand together.",
+    "The Blood Bag no longer takes back vials that you take out.",
+    "New places, spells and evolutions wait in later eras."
+   ]
+  },
   {
    "version": 8,
    "date": "2026-12-25",
@@ -122,8 +136,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/gear_apotheosis.snbt",
-   "size": 29158,
-   "sha256": "382fd29e106d8f557f3cecc33d328418bf7c1468ce88b978f38b924cfff21ad3"
+   "size": 33219,
+   "sha256": "845119d03a758e395e24f0b792b1c2f82decbb7b5395e1ea3233a03123bc24e1"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_cultivation.snbt",
@@ -182,8 +196,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/opens.snbt",
-   "size": 12536,
-   "sha256": "4d52b7428b7aca205bf283e01599caf8dee04e748ac31fcf086d9aeef9bde751"
+   "size": 12558,
+   "sha256": "f327ee810fe92aa926438819f4c206d07ced91eba903a1bf1e474efa8337173d"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_core.snbt",
@@ -202,8 +216,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_hidden.snbt",
-   "size": 95728,
-   "sha256": "f6ec96b95bc682dc06f9edd724e921612278af6491fa5431f51f0708a41690b6"
+   "size": 134276,
+   "sha256": "d5241058499a805db3c00358a63d7c9e253880924651e929b717cc14c17a1fbc"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_scale.snbt",
@@ -222,8 +236,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/skills_active.snbt",
-   "size": 123817,
-   "sha256": "581df7fc945274c736efb11e10e94cef4052ecea306c0ac621b57dccab8e9e6c"
+   "size": 130448,
+   "sha256": "2e7f4721df67fcb3bf14a5b5a71c7972f29532993d79caf1abc53b6c53bad900"
   },
   {
    "path": "config/ftbquests/quests/chapters/skills_passive.snbt",
@@ -242,8 +256,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/storage_early.snbt",
-   "size": 21915,
-   "sha256": "704872ad7e0086acf6f4f40c136c0fc9f7d077ab4ed8d3310aae2eda5eb6ce03"
+   "size": 21977,
+   "sha256": "3aeb21ea69c98b018d57385085265abddc7472d50a29b9ab039f3d881b4f8713"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_01.snbt",
@@ -417,13 +431,13 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/world_places.snbt",
-   "size": 12353,
-   "sha256": "beb4d8dc1bf961f31afdcb0e204f71052cbade5e3f70cc5c4cd068a58a2b2d77"
+   "size": 13644,
+   "sha256": "d11e448d88ba9aefe926e37124f23b5d7b8c7fb3c4178684ba0b467df2a06197"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_threat.snbt",
-   "size": 33142,
-   "sha256": "ccbdd57f1d7dd95bab83600f193d2aff11337e53b9cbccfc5d7ce563d5b06f2c"
+   "size": 35327,
+   "sha256": "5a4c320c37e780b48064b197e7bfcbc51746adfdb404ed6e922e3ce257e8dbf5"
   },
   {
    "path": "config/ftbquests/quests/data.snbt",
@@ -432,8 +446,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1695536,
-   "sha256": "d99e4ca0c43739b24e4a771b58e951c06e3e245e4ee0edb4cdc5a9bea723574e"
+   "size": 1782290,
+   "sha256": "9a5d0a13a8590e32bc186b638be7f35caccb01ee7128203539a9b194561cf857"
   },
   {
    "path": "kubejs/client_scripts/torn_jei.js",
@@ -637,8 +651,8 @@
   },
   {
    "path": "kubejs/server_scripts/torn_items.js",
-   "size": 25435,
-   "sha256": "eaec8dd35c07081ec92b376b5c52e7555254db5ca15ac6cb673c7ff5ba248024"
+   "size": 27748,
+   "sha256": "a5644f1f02dfa41ee93a4c3987fbfe9bae800ae18bec7ac305d2c4f8cd9871bc"
   },
   {
    "path": "kubejs/server_scripts/torn_locks.js",
@@ -661,14 +675,19 @@
    "sha256": "585dbe5c8d56b03eb85382aef34ade9efaaad3084b0a303aad92963c24f9928e"
   },
   {
+   "path": "kubejs/startup_scripts/torn_stacks.js",
+   "size": 292,
+   "sha256": "7f87a8a211d57220cd31afe3469a567693ca319a66b60a9bee2320127512d313"
+  },
+  {
    "path": "kubejs/torn/lists.json",
    "size": 12792,
-   "sha256": "bdb922fb5cf825002e01dd6e5c7f52efb8f9f2d080a59d1002c9f63d43b353e4"
+   "sha256": "b594ff88a23d2a3fb9af482930fe727fc902f36f40a5d8b27867e9cf5da237f1"
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 28038658,
-   "sha256": "f7c6d996908ff001c674c5ed619763efb0b1b7616a397276e5d5cad9a80a26a9"
+   "size": 29574274,
+   "sha256": "6394e52099a0d8b52f054a0a37514b863361aa26d95256c797a84887343f68da"
   }
  ],
  "mods": [
