@@ -1,14 +1,26 @@
 {
  "format": 1,
  "button": 1,
- "version": 10,
+ "version": 11,
  "date": "2026-12-25",
  "package": {
-  "path": "versions/torn-record-10.zip",
-  "size": 14943470,
-  "sha256": "f1bcbc43b968cf78eb981bfef7156c44c48ce543b5723a379c989cb5777ff132"
+  "path": "versions/torn-record-11.zip",
+  "size": 14994050,
+  "sha256": "568ed64f2f30782236de45e69d1f99bcd1ae0416aa7890db96be737ddcdf79c8"
  },
  "history": [
+  {
+   "version": 11,
+   "date": "2026-12-25",
+   "news": [
+    "Gear grows slowly again, as before version 10, and it now takes seven steps to reach the next metal.",
+    "Your gear keeps its metal, enchantments, strength and progress.",
+    "Chests of the same kind that stand side by side open as one window.",
+    "Hidden paths now belong to the player who finds them, and everybody who took part in a boss fight still gets what it opens.",
+    "You can tell your team a hint with a button on the page Rumours.",
+    "You can hold the key of 19 older spells, and ten of them charge up from 30% mastery on."
+   ]
+  },
   {
    "version": 10,
    "date": "2026-12-25",
@@ -228,8 +240,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_hidden.snbt",
-   "size": 134276,
-   "sha256": "d5241058499a805db3c00358a63d7c9e253880924651e929b717cc14c17a1fbc"
+   "size": 140554,
+   "sha256": "a82914cf12aabd3def7ec770a76160205ec7a51282cf216ec971c7b526264170"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_scale.snbt",
@@ -458,8 +470,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1782715,
-   "sha256": "24129b8d44c9b1e714d7f10c542518ff9b5044bce3b34bf725c176465cc00ed5"
+   "size": 1788167,
+   "sha256": "74a50c550fa0501aff09402fff3a1351d0c4bbfa2d1a27dca9690e7177b0c979"
   },
   {
    "path": "kubejs/client_scripts/torn_jei.js",
@@ -698,8 +710,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 29598831,
-   "sha256": "d483e65bff7439f592d1f8abbe98d11eb0f1e41e454a9e3a5d4f7f76c6d8a54d"
+   "size": 29728607,
+   "sha256": "bec4eb689def3f69d58e9bcfd75928228cfddf141dbc11623a7abee60367a259"
   }
  ],
  "mods": [
