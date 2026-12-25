@@ -1,14 +1,26 @@
 {
  "format": 1,
  "button": 1,
- "version": 9,
+ "version": 10,
  "date": "2026-12-25",
  "package": {
-  "path": "versions/torn-record-9.zip",
-  "size": 14931369,
-  "sha256": "4fc8c2dee6fa9f39b9ca3ee653f47285f4a9429a3250b6e56b6ad413be0b4f47"
+  "path": "versions/torn-record-10.zip",
+  "size": 14943470,
+  "sha256": "f1bcbc43b968cf78eb981bfef7156c44c48ce543b5723a379c989cb5777ff132"
  },
  "history": [
+  {
+   "version": 10,
+   "date": "2026-12-25",
+   "news": [
+    "Gear at its last step now becomes the next metal by itself and for free.",
+    "Gear grows about seven times faster.",
+    "Rarity no longer holds growing back.",
+    "Gear is never weaker after the change, and keeps its name, enchantments, gems and bonuses.",
+    "Bows and other special things can grow again in every new era.",
+    "A fully grown thing can get a trait at the Inkforge from era 2 on."
+   ]
+  },
   {
    "version": 9,
    "date": "2026-12-25",
@@ -136,8 +148,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/gear_apotheosis.snbt",
-   "size": 33219,
-   "sha256": "845119d03a758e395e24f0b792b1c2f82decbb7b5395e1ea3233a03123bc24e1"
+   "size": 33497,
+   "sha256": "ef604df1da4f0033210c35efa40c2bb8c7382988e9e97a0e5021c1028b6567b4"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_cultivation.snbt",
@@ -446,8 +458,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1782290,
-   "sha256": "9a5d0a13a8590e32bc186b638be7f35caccb01ee7128203539a9b194561cf857"
+   "size": 1782715,
+   "sha256": "24129b8d44c9b1e714d7f10c542518ff9b5044bce3b34bf725c176465cc00ed5"
   },
   {
    "path": "kubejs/client_scripts/torn_jei.js",
@@ -686,8 +698,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 29574274,
-   "sha256": "6394e52099a0d8b52f054a0a37514b863361aa26d95256c797a84887343f68da"
+   "size": 29598831,
+   "sha256": "d483e65bff7439f592d1f8abbe98d11eb0f1e41e454a9e3a5d4f7f76c6d8a54d"
   }
  ],
  "mods": [
