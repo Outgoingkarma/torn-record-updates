@@ -1,14 +1,29 @@
 {
  "format": 1,
  "button": 1,
- "version": 16,
+ "version": 17,
  "date": "2026-12-26",
  "package": {
-  "path": "versions/torn-record-16.zip",
-  "size": 22322562,
-  "sha256": "8c02627511dc29b8f87c5c83b4ea24063519ad4321b916adf0a04eca0323a537"
+  "path": "versions/torn-record-17.zip",
+  "size": 22696108,
+  "sha256": "9ff3484ade6edc2d29e9a9f18844acc053e4776b9c5bc6b0d0c25c546dbba4bc"
  },
  "history": [
+  {
+   "version": 17,
+   "date": "2026-12-26",
+   "news": [
+    "FIRST, the host: make a backup of the world before you open it (choose the world, Edit, Make Backup). After playing with this version there is no safe way back to an older one.",
+    "You can pay for an evolution bit by bit: a button on its page puts in what you carry, and you can take it back.",
+    "All stars were counted again. Last evolutions now have 5 to 10 stars, and black stars are stronger than as many normal ones. Some evolutions that already had 4 or 5 stars are weaker now, a few by about a fifth.",
+    "The first evolution of every path has one star and costs about the same.",
+    "A riddle about a hidden path now shows how much of it you have done.",
+    "A chestplate of high rarity can have a new bonus: you fly for a while, and on the highest rarity without end. Gear of the highest rarity can hold up to 8 gems.",
+    "Creatures have clearer weak and strong sides: a skill of the kind they are weak to does 25% more damage, one of the kind they resist 25% less.",
+    "The Orb of Domination can be crafted.",
+    "Evolving shows a little more than before, and two creatures look much better."
+   ]
+  },
   {
    "version": 16,
    "date": "2026-12-26",
@@ -226,8 +241,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/gear_apotheosis.snbt",
-   "size": 36005,
-   "sha256": "4a516076aa1bf7f29c14e8795d8999b26f8496b54718160f7db81a5acf789881"
+   "size": 40846,
+   "sha256": "b5733b0e100f2ac18595983fcdcee1664f12624f6e695f5e356806ab98cbc436"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_cultivation.snbt",
@@ -291,18 +306,18 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_core.snbt",
-   "size": 119703,
-   "sha256": "76a85ec6992dc03533719c9656e5dca997a128c5753dd050814c1e19456cdb19"
+   "size": 119704,
+   "sha256": "aae5d49b05a01954b9fb5f0c1d07f91dd9661c1678e1ce83633106798e823139"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_dusk.snbt",
-   "size": 124422,
-   "sha256": "87bd3f5fa2165d23104f30a5c0e9a427dbd33e1ec8fa2c39751cedc7475aad31"
+   "size": 124423,
+   "sha256": "af9ef9d1c66fed32cd3dee76204d086fe9811f8881e6c82c8615cd72ee149a6e"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_fang.snbt",
    "size": 121805,
-   "sha256": "66dc95d136dab1e5f2cfb7cd5f76e618ecd675a51addab038bcf094f9d46782f"
+   "sha256": "9dd96d3e76838ce5a44949a953129563c1c808ddb2a764cc02fd5ebea7a72e9c"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_hidden.snbt",
@@ -311,13 +326,13 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_scale.snbt",
-   "size": 120194,
-   "sha256": "bca873786a4671de40a3c76627f60f7385e2cc6bf8d7e2e75914a8a48c49df31"
+   "size": 120186,
+   "sha256": "b11472b9ac2bab17a2c5c4bae61abd1c24d2abd9faa541130b35be2532d256b9"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_veil.snbt",
-   "size": 148182,
-   "sha256": "d265e61908b63350ca08c9af70bbd531cc0cc8f9e8e4b199fc302c216ec82f0a"
+   "size": 147956,
+   "sha256": "5b3da4b32fdd841d45ef31f5f6dfebf7da967278de4e74c8e89c225f3b06391c"
   },
   {
    "path": "config/ftbquests/quests/chapters/professions.snbt",
@@ -541,8 +556,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1867954,
-   "sha256": "6f7d9e4a573f9ca4b939f7221be2ff1f351c196badc31e6fff0d8f35ccd14af9"
+   "size": 1874962,
+   "sha256": "793ce2fe7fb34334e0ca5136cbbbf75ea1d5dedd01429bd4723cea5866df87a7"
   },
   {
    "path": "kubejs/client_scripts/torn_jei.js",
@@ -746,8 +761,8 @@
   },
   {
    "path": "kubejs/server_scripts/torn_items.js",
-   "size": 31454,
-   "sha256": "42553100c38b7d4c8e649be588abbaacf077560c1a7c2a24b645b02a6512da31"
+   "size": 31952,
+   "sha256": "79a9c9e2f4a195439a8a7522efac13ea924110721c3e370bc162aebb6cfc817c"
   },
   {
    "path": "kubejs/server_scripts/torn_locks.js",
@@ -781,8 +796,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 51157198,
-   "sha256": "d14a9187afa13ef2c7bdaf8faba65aea3cb6e0f732e9ec56f5780c9cce180ce4"
+   "size": 52538492,
+   "sha256": "fe1be723e14bfda8a38c2b4b46ce92dbca26c19ad4c008b11ae731d1f32d7f3d"
   }
  ],
  "mods": [
