@@ -1,14 +1,37 @@
 {
  "format": 1,
  "button": 1,
- "version": 17,
+ "version": 20,
  "date": "2026-12-26",
  "package": {
-  "path": "versions/torn-record-17.zip",
-  "size": 22696108,
-  "sha256": "9ff3484ade6edc2d29e9a9f18844acc053e4776b9c5bc6b0d0c25c546dbba4bc"
+  "path": "versions/torn-record-20.zip",
+  "size": 23243489,
+  "sha256": "c779d9127072947fdfcd659aa92d8687ebaedd7cf5cdd5a9c133140f77f2db70"
  },
  "history": [
+  {
+   "version": 20,
+   "date": "2026-12-26",
+   "news": [
+    "FIRST, the host: make a backup of the world before you open it (choose the world, Edit, Make Backup). Once somebody evolves in this version, there is no safe way back to an older one.",
+    "Every evolution that you leave behind gives you much more now: at least a quarter of its good numbers for the whole life, and at least half from the last one.",
+    "Creatures from about era 4 on and bosses from era 2 on got stronger to fit, but by less than what you gain.",
+    "Pets have a page of their own in the Record. It shows how far each one has come, where it is and what it can be told.",
+    "Pets learn faster, more kinds of them can grow, and some let you choose what they become. Creatures of Tensura that obey you grow too.",
+    "A pet that falls is downed first, like you. Hold the use key beside it to help it up. Your blows, arrows and skills do not hurt pets of your team any more.",
+    "Enchanting tables have a new button for wishes: put in books, choose the enchantment you want and try your luck. It cannot go wrong forever.",
+    "Chests have two new buttons: put away everything that also lies in the chest, or take everything out that you also carry.",
+    "The Clerk asks for less and pays better, most for things that are hard to get.",
+    "Hundreds of things had no recipe or did not show it. Now they do.",
+    "Armour, weapons, tools and shields are fully repaired when they evolve into the next material.",
+    "There are two places for Hands and two for the Belt now. Most worn things also go on with a right click.",
+    "Wounds are easy to see and hear now, and the screen counts how many are open. They stay possible for the whole fight.",
+    "Tasks before an evolution that could not be done are repaired, and the text says clearly what counts.",
+    "World Tiers come by themselves with your World Rank. Nobody has to look for an invader.",
+    "More than three hundred texts and the whole guide were corrected. They say with numbers what things really do.",
+    "There is more to find beside the paths now. Whoever leaves the known road loses nothing of the old one."
+   ]
+  },
   {
    "version": 17,
    "date": "2026-12-26",
@@ -261,8 +284,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_market.snbt",
-   "size": 15965,
-   "sha256": "5ca19181cf8a7ff390ff86cc53b79c0f55bfcd95c1ccbb5d73a6d7d70e32aec7"
+   "size": 16740,
+   "sha256": "31a8afefd6d2561fa964650c0b713ed5c234cebadfe6e3141b9618bbe09e6c26"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_materials.snbt",
@@ -286,8 +309,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_travel.snbt",
-   "size": 23994,
-   "sha256": "c6b823f1f90b0c93135c7b436de8365eea63afd87c67de1620a046691decefac"
+   "size": 28718,
+   "sha256": "f61525df200d4a84ced070443b93fc06bd3ac524641d44ffc97db01904612a98"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_waves.snbt",
@@ -297,7 +320,7 @@
   {
    "path": "config/ftbquests/quests/chapters/guide_words.snbt",
    "size": 13657,
-   "sha256": "d2ab9ddc63cc1de2dc3b6a20367bb0b3eeee7a25eccf73572139d54181884e03"
+   "sha256": "879ed934543f2eb2494e12caf8f759c6773adbf5ce18ba8e6c9028f63fae4390"
   },
   {
    "path": "config/ftbquests/quests/chapters/opens.snbt",
@@ -306,23 +329,23 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_core.snbt",
-   "size": 119704,
-   "sha256": "aae5d49b05a01954b9fb5f0c1d07f91dd9661c1678e1ce83633106798e823139"
+   "size": 120599,
+   "sha256": "94b19fd5083016ac5623f88a8ca476b5e97416cdcb41db5a09cf7abf3cc342f6"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_dusk.snbt",
-   "size": 124423,
-   "sha256": "af9ef9d1c66fed32cd3dee76204d086fe9811f8881e6c82c8615cd72ee149a6e"
+   "size": 125334,
+   "sha256": "4969b25abe7901a21f2cdb0424d6ccbc23ff4663916d839c6361e70eedc4907c"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_fang.snbt",
-   "size": 121805,
-   "sha256": "9dd96d3e76838ce5a44949a953129563c1c808ddb2a764cc02fd5ebea7a72e9c"
+   "size": 122713,
+   "sha256": "391957e9c184d1450e75caae538f65a8103dff7ebdbfe74eafa35110efc25afc"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_hidden.snbt",
-   "size": 152517,
-   "sha256": "3f2dbc8b048883b71317ad3fa44a63464190148ef6938b983c9faf31701c9f1c"
+   "size": 168322,
+   "sha256": "2daa3fc7f5583f8e960bbad926f831bf449faad6cf8bc9cd81870726aa839385"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_scale.snbt",
@@ -331,8 +354,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_veil.snbt",
-   "size": 147956,
-   "sha256": "5b3da4b32fdd841d45ef31f5f6dfebf7da967278de4e74c8e89c225f3b06391c"
+   "size": 148863,
+   "sha256": "1042463a7d95076812e0307debf6b3046d9b3b9704eda1c2971648f015b548c1"
   },
   {
    "path": "config/ftbquests/quests/chapters/professions.snbt",
@@ -471,8 +494,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/tech_3_steel.snbt",
-   "size": 23206,
-   "sha256": "fefcce77f8fac04988570fd40af1de051bccf1817e3992f8866865b2fe65805e"
+   "size": 24052,
+   "sha256": "bfb1d3857028e391fc200eafe7dbc696caf70576aef167dac37a0c2cfcc32747"
   },
   {
    "path": "config/ftbquests/quests/chapters/tech_4_factories.snbt",
@@ -481,8 +504,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/tech_5_turbines.snbt",
-   "size": 25932,
-   "sha256": "e7d161ba5a2d33be4ebe415769926c31624a47a174912bf35aec86b38393e1ea"
+   "size": 26954,
+   "sha256": "31317d0fa7293cf3c214288d16255649f5985448602a8280749eb2d7e7e73783"
   },
   {
    "path": "config/ftbquests/quests/chapters/tech_6_fission.snbt",
@@ -516,8 +539,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/world_foxes.snbt",
-   "size": 20662,
-   "sha256": "3658a6f64380d96a18f5950162e8f9f110005b03f1fe933bc03b6126ba5e2a1d"
+   "size": 20659,
+   "sha256": "898a05d28004e6e4a22b05b752a0ebe6ae2b95b90000c977f7a590cf50dbe115"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_guide_2.snbt",
@@ -556,13 +579,18 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1874962,
-   "sha256": "793ce2fe7fb34334e0ca5136cbbbf75ea1d5dedd01429bd4723cea5866df87a7"
+   "size": 1945116,
+   "sha256": "3bcd31a7e986b456f0355f60909dd17cdefc029309ef479558b29b2e1da006c9"
+  },
+  {
+   "path": "kubejs/assets/apotheosis/lang/en_us.json",
+   "size": 1029,
+   "sha256": "edaf176acf07c99ef4248eaa4976efc260230bdac64b02e98ac48c4492c07a4a"
   },
   {
    "path": "kubejs/client_scripts/torn_jei.js",
-   "size": 418,
-   "sha256": "1979897bc7bd8778c881ecc1a01f8dc96fbb11fa64b9472308acf2f35d018863"
+   "size": 553,
+   "sha256": "19fbd2ed93a08b4cb5abb67b0c8f398f481f99bfa0d7450701927baf2505c5f1"
   },
   {
    "path": "kubejs/data/apotheosis/apothic_elites/overworld/craig.json",
@@ -598,6 +626,11 @@
    "path": "kubejs/data/apotheosis/loot_modifiers/affix_loot_injection.json",
    "size": 432,
    "sha256": "777878802c35ac7755435a483fa84d9173162cab161233b7ffa61a2e1c0c771e"
+  },
+  {
+   "path": "kubejs/data/c/tags/item/ingots/silver.json",
+   "size": 64,
+   "sha256": "9c512cfbf99ccc58d5ee1a8d82bfae6dc6f75603f081e79f7f845c094f6ea03b"
   },
   {
    "path": "kubejs/data/darktimer/function/darktimer.mcfunction",
@@ -750,6 +783,11 @@
    "sha256": "45d1aba2f2f185cfb7337f8972f3240fbb1b908ebf140c7d38f50c95a64767a7"
   },
   {
+   "path": "kubejs/data/tornrecord/advancement/has_wings.json",
+   "size": 13657,
+   "sha256": "0545d42747fb665a63c4e7154ccd5902a2d74303450083f8ce590f69ad055faa"
+  },
+  {
    "path": "kubejs/data/tornrecord/neoforge/biome_modifier/direwolves.json",
    "size": 163,
    "sha256": "08ba7d315dc682f30082f0d307e6ce2afb29f40fc1b935268f82b22abf2193e8"
@@ -761,8 +799,8 @@
   },
   {
    "path": "kubejs/server_scripts/torn_items.js",
-   "size": 31952,
-   "sha256": "79a9c9e2f4a195439a8a7522efac13ea924110721c3e370bc162aebb6cfc817c"
+   "size": 32886,
+   "sha256": "910a04babd067454c6f0b4b6901da6e1897e3fb3a6c458bb1f650b954aecd784"
   },
   {
    "path": "kubejs/server_scripts/torn_locks.js",
@@ -781,8 +819,8 @@
   },
   {
    "path": "kubejs/startup_scripts/torn_lists.js",
-   "size": 2600,
-   "sha256": "585dbe5c8d56b03eb85382aef34ade9efaaad3084b0a303aad92963c24f9928e"
+   "size": 3089,
+   "sha256": "c4bada9438e0dbb0d36d73c37b4a9925777c44f70e446c9efce21430d00ba0c6"
   },
   {
    "path": "kubejs/startup_scripts/torn_stacks.js",
@@ -791,13 +829,13 @@
   },
   {
    "path": "kubejs/torn/lists.json",
-   "size": 13901,
-   "sha256": "187a8e3dd2fedc94fad73e17ed691664b2d8368de94e31f14e67defad2b8c102"
+   "size": 16701,
+   "sha256": "197a63c9c26470b17d3a08ec397d97c793d77a995e6754cad8e1de6c9ee9e656"
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 52538492,
-   "sha256": "fe1be723e14bfda8a38c2b4b46ce92dbca26c19ad4c008b11ae731d1f32d7f3d"
+   "size": 54092869,
+   "sha256": "4063e8f8a35c400f581c54b0bd501ac4305809f67dfcbe11f43dc8c19643bdb4"
   }
  ],
  "mods": [
