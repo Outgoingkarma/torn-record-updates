@@ -1,14 +1,26 @@
 {
  "format": 1,
  "button": 1,
- "version": 20,
+ "version": 21,
  "date": "2026-12-26",
  "package": {
-  "path": "versions/torn-record-20.zip",
-  "size": 23243489,
-  "sha256": "c779d9127072947fdfcd659aa92d8687ebaedd7cf5cdd5a9c133140f77f2db70"
+  "path": "versions/torn-record-21.zip",
+  "size": 23364114,
+  "sha256": "5fa4a44953d72033a2b0e98507f659cb6cbed6dfc93107b76d868699d3aa782e"
  },
  "history": [
+  {
+   "version": 21,
+   "date": "2026-12-26",
+   "news": [
+    "Pets can hunt now. Press Hunt on the page Pets, and your pet looks for enemies near you by itself. It leaves alone what is too strong for it, and it comes back to rest when it is hurt.",
+    "Pets have talents: three branches with five talents each. Every step and every 5 levels give a point.",
+    "You can make armour for your pets, in five steps from steel to pure magisteel. Put it on in the page Pets, and you see it on their body.",
+    "Stroke your pet, throw a stick for it, give it a name, and find out which food it likes best.",
+    "The quest book has a new chapter about pets.",
+    "Food from your hand heals a hurt wolf or fox again."
+   ]
+  },
   {
    "version": 20,
    "date": "2026-12-26",
@@ -265,7 +277,7 @@
   {
    "path": "config/ftbquests/quests/chapters/gear_apotheosis.snbt",
    "size": 40846,
-   "sha256": "b5733b0e100f2ac18595983fcdcee1664f12624f6e695f5e356806ab98cbc436"
+   "sha256": "0f7cd38ffd3adc264022749a13c414a85516dbdf33a0a97365a85b55966d672b"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_cultivation.snbt",
@@ -284,8 +296,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_market.snbt",
-   "size": 16740,
-   "sha256": "31a8afefd6d2561fa964650c0b713ed5c234cebadfe6e3141b9618bbe09e6c26"
+   "size": 16741,
+   "sha256": "cffcaad76fd59fd193cbe243d53b2f5cefd8788403105372d68e1d4d86e08576"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_materials.snbt",
@@ -296,6 +308,11 @@
    "path": "config/ftbquests/quests/chapters/guide_panel.snbt",
    "size": 12103,
    "sha256": "803406ffb8c6447570fe3062f34297171fde1f45e8f22cff594b1dcadbed2aca"
+  },
+  {
+   "path": "config/ftbquests/quests/chapters/guide_pets.snbt",
+   "size": 13956,
+   "sha256": "0ec0dc00bdc3047a90d88b4b3ea384d0f301e51584695d83c8bcfa024faf6a61"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_power.snbt",
@@ -315,7 +332,7 @@
   {
    "path": "config/ftbquests/quests/chapters/guide_waves.snbt",
    "size": 25837,
-   "sha256": "7bbe75b01d0244b4bbfce46798e94086e3323b8a7e724e961bdcec6b5d40a08e"
+   "sha256": "0da0754430f1ed05b8f9eff107818099eebfb1ff103f543eebeb1ef7771176c4"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_words.snbt",
@@ -324,8 +341,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/opens.snbt",
-   "size": 13023,
-   "sha256": "96543d1d790a7809a910c576221f74e5a77f55650cd7c6d5646df247b522bd26"
+   "size": 13473,
+   "sha256": "c99ee077ab8b2654998ce0541623fdd1016679592eb2e572f8d018c8f98514bb"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_core.snbt",
@@ -360,7 +377,7 @@
   {
    "path": "config/ftbquests/quests/chapters/professions.snbt",
    "size": 32586,
-   "sha256": "97e65112bb092c5e304131435d9e1c7caad4fc288e77db2d6ceee2f433d74d74"
+   "sha256": "3666147385eb46c500cea51644213a8a9ef707f73390f7591346517b10b6b3f3"
   },
   {
    "path": "config/ftbquests/quests/chapters/skills_active.snbt",
@@ -520,57 +537,57 @@
   {
    "path": "config/ftbquests/quests/chapters/world_beasts.snbt",
    "size": 6663,
-   "sha256": "bf59fc78557185884c7cf477e5775a98fdd90665e5d2d1118fb8d1baf968b8af"
+   "sha256": "0096b676445df72f5c7f402174e0a8be43fc914907df97753e3f380e1529e9b7"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_beasts_2.snbt",
    "size": 5301,
-   "sha256": "ce416cf0d9664e2034ca457ced5f383e212a363803de07feec4845ca8d9dd19e"
+   "sha256": "dff14ee8fd18c7d22cd94c1f634fd5b63f6ef2299def3749ab354c4ef4c839f2"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_beasts_7.snbt",
    "size": 5959,
-   "sha256": "35be924a8f642a50fdb50a10cbe3486f782f7b1269ac388bac536c85ac962dcc"
+   "sha256": "1023edcfb4484adcbbfa634185bc8ca6e94174910d7c08d81629ad4cf7ef1387"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_big_ones.snbt",
    "size": 13428,
-   "sha256": "6e2bc0370ecd84f099df754eb0f50f75c145276af9fce9c3c7b571188cd80d7e"
+   "sha256": "4d866d872ef34ee2f47c2b189fe63016e6fdbdadbf73ace0e4968467288197ad"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_foxes.snbt",
    "size": 20659,
-   "sha256": "898a05d28004e6e4a22b05b752a0ebe6ae2b95b90000c977f7a590cf50dbe115"
+   "sha256": "afd973a5cb46efbcc783b19ec005cb1cfa38f01f66511027e056e9b44dd33da6"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_guide_2.snbt",
    "size": 17403,
-   "sha256": "41596ab3567bd893eb920ebf3a0593cceb703f65ef6657cb8926c7d2a91fb265"
+   "sha256": "5688e84278505ce494d5952426218de5d7ef1c1069842c10947f93e90e0e896d"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_guide_3.snbt",
    "size": 14125,
-   "sha256": "6550308c6ce5aa3fac823718853ce8612d8e2b153168be5b3af312340a14e724"
+   "sha256": "8f70f63a555d3ac3532e3327394339529855c1d4ca1d43dc23ee6a9e74bb51d4"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_guide_4.snbt",
    "size": 15556,
-   "sha256": "dc55a37058b523187867aa43800f5ee1cb9344ecbaeb0ca7dbf01b4a200d0fbe"
+   "sha256": "893e1d38ee4483c4521b9fb607129a1d51de84224e42d67f3b81e65249aafe46"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_offcuts.snbt",
    "size": 16457,
-   "sha256": "bcd22ba066dabb49adc812f1615a3fb5525e1b683427aec8bcad8bd47701aac2"
+   "sha256": "ecb66126ef7815e58c0f3db3f869c4920da176688f7aac016895a520864b3604"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_places.snbt",
    "size": 18916,
-   "sha256": "5a9f308b1bc5671f23bb6eac7f476281a921eb34f6f4d7094908e66bbd30a8c7"
+   "sha256": "9d1b2299efc146ac6db4cbe45142a7d080440d31ca1a72b694f260d19ec7ebbf"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_threat.snbt",
    "size": 37762,
-   "sha256": "4b59f754319d649e36968ea3475dca68bf6b9c423180998d474d643f3374ee63"
+   "sha256": "3fe1fd0e279256d6ccf9440675ddc5e0215d3bacaa18039fa46c7937e09c2b53"
   },
   {
    "path": "config/ftbquests/quests/data.snbt",
@@ -579,8 +596,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1945116,
-   "sha256": "3bcd31a7e986b456f0355f60909dd17cdefc029309ef479558b29b2e1da006c9"
+   "size": 1954357,
+   "sha256": "180886001e64e8f7e4232ec0b6db77e359a0595bb4a4d88cd709f3b14759dbb4"
   },
   {
    "path": "kubejs/assets/apotheosis/lang/en_us.json",
@@ -799,8 +816,8 @@
   },
   {
    "path": "kubejs/server_scripts/torn_items.js",
-   "size": 32886,
-   "sha256": "910a04babd067454c6f0b4b6901da6e1897e3fb3a6c458bb1f650b954aecd784"
+   "size": 33685,
+   "sha256": "1f070d37e0d7f6e27508d7057ff6af354d194a88e0445162bcc6257bd51857c5"
   },
   {
    "path": "kubejs/server_scripts/torn_locks.js",
@@ -834,8 +851,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 54092869,
-   "sha256": "4063e8f8a35c400f581c54b0bd501ac4305809f67dfcbe11f43dc8c19643bdb4"
+   "size": 54403751,
+   "sha256": "98638b4a662a7a6ad9ba5c80355aa19a040501af8989c0c9db8cfa70cb5c5617"
   }
  ],
  "mods": [
