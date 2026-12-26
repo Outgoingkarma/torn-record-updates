@@ -1,14 +1,28 @@
 {
  "format": 1,
  "button": 1,
- "version": 15,
+ "version": 16,
  "date": "2026-12-26",
  "package": {
-  "path": "versions/torn-record-15.zip",
-  "size": 22300611,
-  "sha256": "a99faf2d28db5ed2e5ceb693754717bfd821279324e4317b2278fb6b832e471b"
+  "path": "versions/torn-record-16.zip",
+  "size": 22322562,
+  "sha256": "8c02627511dc29b8f87c5c83b4ea24063519ad4321b916adf0a04eca0323a537"
  },
  "history": [
+  {
+   "version": 16,
+   "date": "2026-12-26",
+   "news": [
+    "Stars are counted anew for every evolution. Normal ones go from 1 to 5, black ones from 1 to 10, and each star more is a bigger step than the one before.",
+    "The more stars, the dearer. Black ones cost much more than normal ones, so think twice whether it is worth it.",
+    "What lies in a backpack or a shulker box that you carry counts for the price too.",
+    "Hidden paths grow in stars as you climb them.",
+    "What earlier evolutions leave in you is smaller now. The form you wear counts more.",
+    "Levels of creatures are about half as high, but each one counts more. The danger of the world raises them less, and they learn a little slower from kills.",
+    "Creatures above the usual level of your era give more: experience, Insight and a better chance for gear.",
+    "The bosses of the story have a little more health."
+   ]
+  },
   {
    "version": 15,
    "date": "2026-12-26",
@@ -277,33 +291,33 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_core.snbt",
-   "size": 119711,
-   "sha256": "7257900eeed27b2144d4b1ac94db7dcf0d95120cf8444f65fa61706ddedc528b"
+   "size": 119703,
+   "sha256": "76a85ec6992dc03533719c9656e5dca997a128c5753dd050814c1e19456cdb19"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_dusk.snbt",
-   "size": 124861,
-   "sha256": "e46851c41de92092aa379d067b41e0b0a4a3e07edef0d7200ed1d88e4509d447"
+   "size": 124422,
+   "sha256": "87bd3f5fa2165d23104f30a5c0e9a427dbd33e1ec8fa2c39751cedc7475aad31"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_fang.snbt",
-   "size": 121797,
-   "sha256": "3a57fc2020c7822daf2bcbce348c69480e85fe0a80ba9a19f97d52d5b30db5d5"
+   "size": 121805,
+   "sha256": "66dc95d136dab1e5f2cfb7cd5f76e618ecd675a51addab038bcf094f9d46782f"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_hidden.snbt",
-   "size": 152499,
-   "sha256": "67cd15b68fef57e7b37fb1719ee250e9acbfbdbac40296f62e3213d526e3871e"
+   "size": 152517,
+   "sha256": "3f2dbc8b048883b71317ad3fa44a63464190148ef6938b983c9faf31701c9f1c"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_scale.snbt",
    "size": 120194,
-   "sha256": "74ccf542336f36dffbc2442d341b3dffb737e2eabaaf93be3a65d755f87e3e93"
+   "sha256": "bca873786a4671de40a3c76627f60f7385e2cc6bf8d7e2e75914a8a48c49df31"
   },
   {
    "path": "config/ftbquests/quests/chapters/paths_veil.snbt",
-   "size": 148392,
-   "sha256": "b5d5be0d414750d6f0954a5e0a523dd92f486f3069f61d678ed29e19668fecbe"
+   "size": 148182,
+   "sha256": "d265e61908b63350ca08c9af70bbd531cc0cc8f9e8e4b199fc302c216ec82f0a"
   },
   {
    "path": "config/ftbquests/quests/chapters/professions.snbt",
@@ -527,8 +541,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1866125,
-   "sha256": "7cd6e04616d8102b75ac96be65993b028511e54a447db4ffeaef2fccab3c9949"
+   "size": 1867954,
+   "sha256": "6f7d9e4a573f9ca4b939f7221be2ff1f351c196badc31e6fff0d8f35ccd14af9"
   },
   {
    "path": "kubejs/client_scripts/torn_jei.js",
@@ -767,8 +781,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 51121684,
-   "sha256": "b8e049209e19da9383fd564d7825dc68da78cde60dc6deb4072c39d7d86bb8e2"
+   "size": 51157198,
+   "sha256": "d14a9187afa13ef2c7bdaf8faba65aea3cb6e0f732e9ec56f5780c9cce180ce4"
   }
  ],
  "mods": [
