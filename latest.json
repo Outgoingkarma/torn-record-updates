@@ -1,14 +1,28 @@
 {
  "format": 1,
  "button": 1,
- "version": 13,
+ "version": 14,
  "date": "2026-12-26",
  "package": {
-  "path": "versions/torn-record-13.zip",
-  "size": 15628164,
-  "sha256": "3e127df885615c9234eb2be143e07a2fc3ef1e6455973358d5c5491b008a4940"
+  "path": "versions/torn-record-14.zip",
+  "size": 21897781,
+  "sha256": "0335a05bda433057abd0dbe2d9a5e04bfbbd4b8317e3ed3c6200b41e731546f3"
  },
  "history": [
+  {
+   "version": 14,
+   "date": "2026-12-26",
+   "news": [
+    "Gear grows from plain damage and blocked hits now. Hold the mouse over it: it shows how far it is, what the next step gives and what it becomes.",
+    "More metals on the way, and every metal has its own shield. A shield stops hits up to a limit, and each one can do something small of its own.",
+    "Chests: big chests join side by side, with search, sorting and places for upgrades at the left edge.",
+    "Market: the refresh button is at the top and really changes the offers, and everybody gets some offers of their own.",
+    "Evolutions: all were measured again in fights, and the pages show the new numbers and how strong a path is at its end. Earlier evolutions leave you a part of their bonuses, and evolving feels a little different.",
+    "Anvils stay cheap. Blood of the same mob always stacks, and some vials are rarer than others.",
+    "Bosses are a bit stronger, and some nights are not as quiet as before. Look closely at the animals, too.",
+    "There is more to do at your Inkwell, see the page Cultivation. Your health is shown at the upper left now."
+   ]
+  },
   {
    "version": 13,
    "date": "2026-12-26",
@@ -190,8 +204,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_cultivation.snbt",
-   "size": 31189,
-   "sha256": "d35d744944882f3322c6320c3c5a6d16ce52a510ad6fa044e57141c4e3fe77eb"
+   "size": 31657,
+   "sha256": "d231c817e5525bbebd11afde2f75a93e7099a8328faf18fe1478fa0c986d5446"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_evolution.snbt",
@@ -225,8 +239,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_start.snbt",
-   "size": 22533,
-   "sha256": "eea1288d053ddc4336c9deec640b6a1cb9e996ac96d5cb0487665c06aa300642"
+   "size": 22544,
+   "sha256": "036a6db83afe478f156b4374f2ebd0dceedb4e507c22e9b449564694f53def1d"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_travel.snbt",
@@ -490,8 +504,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/world_threat.snbt",
-   "size": 35327,
-   "sha256": "5a4c320c37e780b48064b197e7bfcbc51746adfdb404ed6e922e3ce257e8dbf5"
+   "size": 37762,
+   "sha256": "4b59f754319d649e36968ea3475dca68bf6b9c423180998d474d643f3374ee63"
   },
   {
    "path": "config/ftbquests/quests/data.snbt",
@@ -500,8 +514,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1840409,
-   "sha256": "8ec6c9b25896f965c4e8c5c19e5a2a37feb8402a610dfa413160c575e7a1a1c7"
+   "size": 1849556,
+   "sha256": "8a538503b72397cd869580397a9496e07b9879b8a45f86ff5f3472e4fb02dc54"
   },
   {
    "path": "kubejs/client_scripts/torn_jei.js",
@@ -705,8 +719,8 @@
   },
   {
    "path": "kubejs/server_scripts/torn_items.js",
-   "size": 30221,
-   "sha256": "a30595a0b75f0573b1b81658471ef6c4719d3b71ddceea67569f4df7e3e02f61"
+   "size": 31164,
+   "sha256": "6eeb72b200d1d772b1466ee4dfbf4714f7ca50c1a6c9df1de1a30a3c5aea961d"
   },
   {
    "path": "kubejs/server_scripts/torn_locks.js",
@@ -735,13 +749,13 @@
   },
   {
    "path": "kubejs/torn/lists.json",
-   "size": 12792,
-   "sha256": "b594ff88a23d2a3fb9af482930fe727fc902f36f40a5d8b27867e9cf5da237f1"
+   "size": 13575,
+   "sha256": "cb2fc94c5e5523b827181e7c0e99f89b43782ecf1ec852cc9cdc378a11acc579"
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 31425368,
-   "sha256": "7b640ed327b785ee04be6ec3531ced8e372fe726b32f362c411e91930a461ed8"
+   "size": 50094171,
+   "sha256": "ca143047521310facf5a83429ca20366ce65ce372d87333ca16a4cc4b1086219"
   }
  ],
  "mods": [
@@ -780,6 +794,15 @@
    "page": "https://modrinth.com/mod/mekanism-generators/version/iOQs2QhH",
    "size": 1151100,
    "sha512": "884ca0754f680c665a1920860d47867df07724634a11fc96b79ac0344e1977a5e2b330821f9bacd3322006c588e27d3b73567d2121ce207425da000cff619d84"
+  },
+  {
+   "name": "Mekanism Tools",
+   "version": "10.7.20.86",
+   "file": "MekanismTools-1.21.1-10.7.20.86.jar",
+   "url": "https://cdn.modrinth.com/data/tqQpq1lt/versions/ew3G6fMv/MekanismTools-1.21.1-10.7.20.86.jar",
+   "page": "https://modrinth.com/mod/mekanism-tools/version/ew3G6fMv",
+   "size": 567399,
+   "sha512": "9305b9be7bebbe2305484e4b11d3c6f559becccb4e2ff32f1bff0a9f6386c9d102e518f13d81ab533c39ef41b93baa7210d4c0a5566133e6b47c8b28d77bdcc1"
   },
   {
    "name": "KubeJS Mekanism",
@@ -881,6 +904,414 @@
    "section": "fission_reactor.meltdowns",
    "key": "enabled",
    "value": "false"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.bronze",
+   "key": "bronzeEfficiency",
+   "value": "8.0"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.bronze",
+   "key": "bronzeAttackDamage",
+   "value": "2.25"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.bronze",
+   "key": "bronzeAxeDamage",
+   "value": "5.75"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.bronze",
+   "key": "bronzePaxelDamage",
+   "value": "6.75"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.bronze",
+   "key": "bronzePaxelEfficiency",
+   "value": "8.0"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.bronze",
+   "key": "bronzeToughness",
+   "value": "0.5"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.bronze",
+   "key": "bronzeHelmetArmor",
+   "value": "2"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.osmium",
+   "key": "osmiumToolDurability",
+   "value": "600"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.osmium",
+   "key": "osmiumEfficiency",
+   "value": "8.0"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.osmium",
+   "key": "osmiumAttackDamage",
+   "value": "2.5"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.osmium",
+   "key": "osmiumAxeDamage",
+   "value": "5.5"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.osmium",
+   "key": "osmiumAxeAtkSpeed",
+   "value": "-3.0"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.osmium",
+   "key": "osmiumPaxelDamage",
+   "value": "6.5"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.osmium",
+   "key": "osmiumPaxelEfficiency",
+   "value": "8.0"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.osmium",
+   "key": "osmiumPaxelDurability",
+   "value": "1200"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.osmium",
+   "key": "osmiumToughness",
+   "value": "1.0"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.osmium",
+   "key": "osmiumKnockbackResistance",
+   "value": "0.0"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.osmium",
+   "key": "osmiumHelmetArmor",
+   "value": "3"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.osmium",
+   "key": "osmiumChestplateArmor",
+   "value": "7"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.osmium",
+   "key": "osmiumBootArmor",
+   "value": "2"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.osmium",
+   "key": "osmiumHelmetDurability",
+   "value": "264"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.osmium",
+   "key": "osmiumChestplateDurability",
+   "value": "384"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.osmium",
+   "key": "osmiumLeggingDurability",
+   "value": "360"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.osmium",
+   "key": "osmiumBootDurability",
+   "value": "312"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.steel",
+   "key": "steelToolDurability",
+   "value": "1000"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.steel",
+   "key": "steelAttackDamage",
+   "value": "2.75"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.steel",
+   "key": "steelAxeDamage",
+   "value": "5.25"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.steel",
+   "key": "steelPaxelDamage",
+   "value": "6.25"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.steel",
+   "key": "steelPaxelDurability",
+   "value": "2000"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.steel",
+   "key": "steelToughness",
+   "value": "1.5"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.steel",
+   "key": "steelChestplateArmor",
+   "value": "7"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.steel",
+   "key": "steelHelmetDurability",
+   "value": "308"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.steel",
+   "key": "steelChestplateDurability",
+   "value": "448"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.steel",
+   "key": "steelLeggingDurability",
+   "value": "420"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.steel",
+   "key": "steelBootDurability",
+   "value": "364"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_glowstone",
+   "key": "refined_glowstoneToolDurability",
+   "value": "2200"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_glowstone",
+   "key": "refined_glowstoneEfficiency",
+   "value": "9.75"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_glowstone",
+   "key": "refined_glowstoneAttackDamage",
+   "value": "5.0"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_glowstone",
+   "key": "refined_glowstoneAxeDamage",
+   "value": "5.0"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_glowstone",
+   "key": "refined_glowstonePaxelDamage",
+   "value": "6.0"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_glowstone",
+   "key": "refined_glowstonePaxelEfficiency",
+   "value": "9.75"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_glowstone",
+   "key": "refined_glowstonePaxelDurability",
+   "value": "4400"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_glowstone",
+   "key": "refined_glowstoneToughness",
+   "value": "3.0"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_glowstone",
+   "key": "refined_glowstoneKnockbackResistance",
+   "value": "0.1"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_glowstone",
+   "key": "refined_glowstoneHelmetDurability",
+   "value": "418"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_glowstone",
+   "key": "refined_glowstoneChestplateDurability",
+   "value": "608"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_glowstone",
+   "key": "refined_glowstoneLeggingDurability",
+   "value": "570"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_glowstone",
+   "key": "refined_glowstoneBootDurability",
+   "value": "494"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_obsidian",
+   "key": "refined_obsidianToolDurability",
+   "value": "2400"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_obsidian",
+   "key": "refined_obsidianEfficiency",
+   "value": "9.75"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_obsidian",
+   "key": "refined_obsidianAttackDamage",
+   "value": "6.5"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_obsidian",
+   "key": "refined_obsidianAxeDamage",
+   "value": "5.0"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_obsidian",
+   "key": "refined_obsidianPaxelDamage",
+   "value": "6.0"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_obsidian",
+   "key": "refined_obsidianPaxelEfficiency",
+   "value": "9.75"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_obsidian",
+   "key": "refined_obsidianPaxelDurability",
+   "value": "4800"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_obsidian",
+   "key": "refined_obsidianToughness",
+   "value": "3.0"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_obsidian",
+   "key": "refined_obsidianKnockbackResistance",
+   "value": "0.1"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_obsidian",
+   "key": "refined_obsidianHelmetArmor",
+   "value": "3"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_obsidian",
+   "key": "refined_obsidianChestplateArmor",
+   "value": "8"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_obsidian",
+   "key": "refined_obsidianLeggingArmor",
+   "value": "6"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_obsidian",
+   "key": "refined_obsidianBootArmor",
+   "value": "3"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_obsidian",
+   "key": "refined_obsidianHelmetDurability",
+   "value": "440"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_obsidian",
+   "key": "refined_obsidianChestplateDurability",
+   "value": "640"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_obsidian",
+   "key": "refined_obsidianLeggingDurability",
+   "value": "600"
+  },
+  {
+   "file": "config/Mekanism/tools-materials-startup.toml",
+   "section": "materials.refined_obsidian",
+   "key": "refined_obsidianBootDurability",
+   "value": "520"
+  },
+  {
+   "file": "config/Mekanism/tools.toml",
+   "section": "mobGearSpawnRate",
+   "key": "general",
+   "value": "0.0"
+  },
+  {
+   "file": "config/Mekanism/tools.toml",
+   "section": "mobGearSpawnRate",
+   "key": "weapon",
+   "value": "0.0"
+  },
+  {
+   "file": "config/Mekanism/tools.toml",
+   "section": "mobGearSpawnRate",
+   "key": "weaponHard",
+   "value": "0.0"
   },
   {
    "file": "config/apotheosis/apotheosis.cfg",
