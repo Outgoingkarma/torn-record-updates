@@ -1,14 +1,27 @@
 {
  "format": 1,
  "button": 1,
- "version": 14,
+ "version": 15,
  "date": "2026-12-26",
  "package": {
-  "path": "versions/torn-record-14.zip",
-  "size": 21897781,
-  "sha256": "0335a05bda433057abd0dbe2d9a5e04bfbbd4b8317e3ed3c6200b41e731546f3"
+  "path": "versions/torn-record-15.zip",
+  "size": 22300611,
+  "sha256": "a99faf2d28db5ed2e5ceb693754717bfd821279324e4317b2278fb6b832e471b"
  },
  "history": [
+  {
+   "version": 15,
+   "date": "2026-12-26",
+   "news": [
+    "Skills: at level 5 and again at level 10 a skill can take an accent, a small change that you choose yourself. You can sign a page, and pin a deed so that you always see how far it is.",
+    "Gems: rare gear has room for more of them, up to 8 on the highest rarity, and there are new small ones.",
+    "Waves: after a won wave you choose one of three crates. If a wave beats you, the next ones are a little weaker. Expect a surprise now and then.",
+    "Between the waves more can happen than before. Some of it is good, some of it wants something from you.",
+    "Evolving feels more like your own form now, and there is more to a second life.",
+    "Waystones stand near the places of the story. Vesper sells copies of the paired page.",
+    "Repairs: joined chests with two players at once, long names in windows, signs that nobody could read. Copper blocks no longer melt into more copper than they cost."
+   ]
+  },
   {
    "version": 14,
    "date": "2026-12-26",
@@ -199,8 +212,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/gear_apotheosis.snbt",
-   "size": 33497,
-   "sha256": "ef604df1da4f0033210c35efa40c2bb8c7382988e9e97a0e5021c1028b6567b4"
+   "size": 36005,
+   "sha256": "4a516076aa1bf7f29c14e8795d8999b26f8496b54718160f7db81a5acf789881"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_cultivation.snbt",
@@ -219,8 +232,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_market.snbt",
-   "size": 12345,
-   "sha256": "3d59835381b7c4852405c1132b6c1f713adf1a2632e69434486ae75dd4792c99"
+   "size": 15965,
+   "sha256": "5ca19181cf8a7ff390ff86cc53b79c0f55bfcd95c1ccbb5d73a6d7d70e32aec7"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_materials.snbt",
@@ -474,8 +487,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/world_foxes.snbt",
-   "size": 14840,
-   "sha256": "80a0fc0d79ed03d18c0df974d4052355eaae24df0eaeb78424d2e8e139470aff"
+   "size": 20662,
+   "sha256": "3658a6f64380d96a18f5950162e8f9f110005b03f1fe933bc03b6126ba5e2a1d"
   },
   {
    "path": "config/ftbquests/quests/chapters/world_guide_2.snbt",
@@ -514,8 +527,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1849556,
-   "sha256": "8a538503b72397cd869580397a9496e07b9879b8a45f86ff5f3472e4fb02dc54"
+   "size": 1866125,
+   "sha256": "7cd6e04616d8102b75ac96be65993b028511e54a447db4ffeaef2fccab3c9949"
   },
   {
    "path": "kubejs/client_scripts/torn_jei.js",
@@ -719,8 +732,8 @@
   },
   {
    "path": "kubejs/server_scripts/torn_items.js",
-   "size": 31164,
-   "sha256": "6eeb72b200d1d772b1466ee4dfbf4714f7ca50c1a6c9df1de1a30a3c5aea961d"
+   "size": 31454,
+   "sha256": "42553100c38b7d4c8e649be588abbaacf077560c1a7c2a24b645b02a6512da31"
   },
   {
    "path": "kubejs/server_scripts/torn_locks.js",
@@ -749,13 +762,13 @@
   },
   {
    "path": "kubejs/torn/lists.json",
-   "size": 13575,
-   "sha256": "cb2fc94c5e5523b827181e7c0e99f89b43782ecf1ec852cc9cdc378a11acc579"
+   "size": 13901,
+   "sha256": "187a8e3dd2fedc94fad73e17ed691664b2d8368de94e31f14e67defad2b8c102"
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 50094171,
-   "sha256": "ca143047521310facf5a83429ca20366ce65ce372d87333ca16a4cc4b1086219"
+   "size": 51121684,
+   "sha256": "b8e049209e19da9383fd564d7825dc68da78cde60dc6deb4072c39d7d86bb8e2"
   }
  ],
  "mods": [
