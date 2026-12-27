@@ -1,14 +1,27 @@
 {
  "format": 1,
  "button": 1,
- "version": 24,
+ "version": 25,
  "date": "2026-12-27",
  "package": {
-  "path": "versions/torn-record-24.zip",
-  "size": 25068643,
-  "sha256": "843bbd0d76749a5341880e970cbca45c7df03ebd24f4e7f445535714112394d5"
+  "path": "versions/torn-record-25.zip",
+  "size": 25078914,
+  "sha256": "f2a4440bfd36065ebdc2c6bfc570cf852260f30c5fbcea7c7a221e0040556877"
  },
  "history": [
+  {
+   "version": 25,
+   "date": "2026-12-27",
+   "news": [
+    "The main bosses of every era are much stronger: 40 to 55 percent more health, harder hits and shorter pauses between attacks. Every boss can still be beaten alone.",
+    "Bosses now grow with the World Difficulty. Every level above the start of the era gives them 3 percent more health and 2.5 percent harder hits. The page Danger shows how much that is right now.",
+    "The World Difficulty climbs faster: 3 levels each morning instead of 2, and a won wave night counts more.",
+    "The World Difficulty has no limit in an era any more. When it has reached the strength of your era, it goes on climbing slowly, for as long as you play. If it becomes too hard, choose a lower World Rank: that takes the slow climb away again.",
+    "Every gate that you clear raises the World Difficulty a little, a harder pearl more than an easy one. A gate that you lose changes nothing.",
+    "Pets need fewer small steps for each evolution: 6 to 16 instead of 8 to 20. Your pets keep every step and bonus they have.",
+    "After the last evolution a pet goes on taking small steps, without an end and with the full bonus. Each one needs a little more experience than the one before. Golems do that too."
+   ]
+  },
   {
    "version": 24,
    "date": "2026-12-27",
@@ -278,19 +291,6 @@
     "New helpers: health and armour in numbers, the name of what you look at, zoom with left Alt, and a button that sorts bags and chests.",
     "Names and rare creatures no longer disappear, /meet has no waiting time, and shields count for quests again.",
     "The page Cultivation has a new picture, and going back to a lower tier can no longer kill you."
-   ]
-  },
-  {
-   "version": 3,
-   "date": "2026-12-24",
-   "news": [
-    "A new look for every page, the quest book, the machines and the display during play. It is calm at the start and becomes richer with each era.",
-    "Eras 1 and 2 were played through from the first minute to the first big night, and everything that got in the way was repaired.",
-    "The quest book opens step by step. New guides explain travel, tools, the market, materials and the nights.",
-    "Every form up to tier 4 has its own picture.",
-    "Each material tells where it comes from.",
-    "Creatures of one people no longer fight each other, and creepers only go for players.",
-    "The last attackers of a night glow, so nobody has to search in the dark."
    ]
   }
  ],
@@ -622,8 +622,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1958406,
-   "sha256": "8623b4e39b14f552dfa97c9e26996e9280b32f89709f4cff1320537ef40a83de"
+   "size": 1959138,
+   "sha256": "d21ffd78309a68dbf998cdeccbebdb8202535b1663fc03ff9c47e410ebc061ec"
   },
   {
    "path": "kubejs/assets/apotheosis/lang/en_us.json",
@@ -877,8 +877,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 59051326,
-   "sha256": "399f66fa203c66170a37f53242d53a6462f5bd64b0b4e9c509fbec08dbf96e4d"
+   "size": 59075893,
+   "sha256": "cb5a1f41d40824aaef9cfb2d16c2d6bbbd46735b688cc08c7143219ad85dc1f6"
   }
  ],
  "mods": [
