@@ -1,14 +1,31 @@
 {
  "format": 1,
  "button": 1,
- "version": 23,
+ "version": 24,
  "date": "2026-12-27",
  "package": {
-  "path": "versions/torn-record-23.zip",
-  "size": 23697138,
-  "sha256": "7abbc4ba3909f212fb0a8899796a54de120ba220b81e5ba4381c0284e374788e"
+  "path": "versions/torn-record-24.zip",
+  "size": 25068643,
+  "sha256": "843bbd0d76749a5341880e970cbca45c7df03ebd24f4e7f445535714112394d5"
  },
  "history": [
+  {
+   "version": 24,
+   "date": "2026-12-27",
+   "news": [
+    "Golems teleport to you at once when you click Follow, from any distance and out of any land. While they follow, they teleport after you when you get too far away.",
+    "97 new talents for pets. A wolf had 24 to learn, now it has 56. Each kind of pet has many of its own.",
+    "The next three talents of each branch are open, so you can choose. Pets get a talent point for every 2 levels (it was 3).",
+    "The talent page has a new look, with one branch at a time and room for all of them.",
+    "Pets can fight and kill Names, also on a hunt when they are strong enough. You get the full reward, and the pet learns a lot from it.",
+    "Twice as many small steps before each evolution, with 12 new kinds of bonuses. Golems take small steps too. No pet loses anything.",
+    "New bodies for the last two evolutions of the Direwolves, on both ways.",
+    "New bodies for the last evolution of the wolves, on all three ways.",
+    "Seven new bodies for the Evil Centipede, one for each step where it changes, on both ways.",
+    "Five spell pictures of pets are drawn anew.",
+    "Repaired: a golem on a hunt could stand in front of its prey and do nothing."
+   ]
+  },
   {
    "version": 23,
    "date": "2026-12-27",
@@ -274,21 +291,6 @@
     "Each material tells where it comes from.",
     "Creatures of one people no longer fight each other, and creepers only go for players.",
     "The last attackers of a night glow, so nobody has to search in the dark."
-   ]
-  },
-  {
-   "version": 2,
-   "date": "2026-12-24",
-   "news": [
-    "The first start of an old world takes one to three minutes longer, because new places are built.",
-    "The quest book explains everything now: words, buttons, cultivation, skills and talents. Evolutions are six maps with branches.",
-    "The Evolution page shows how much a path asks for and how strong it gets in the end.",
-    "Some paths are hidden better than others, and strong bosses wait for the players who find them.",
-    "New creatures in the last two eras, special nights, and a courier who visits you.",
-    "Cultivation goes on through all eras, with new places and new ways.",
-    "/meet brings you to your friend. A new button hides your Presence, so weak monsters stop running away.",
-    "Machines of a later era need the heart of the boss before it. An elytra carries you from era 5 on.",
-    "Less work for the PC that hosts, and many bugs are fixed."
    ]
   }
  ],
@@ -620,8 +622,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1957927,
-   "sha256": "c1ab5c8c561da007b8da3e86e249dae400373eff091fbf2f326225ccb4c62366"
+   "size": 1958406,
+   "sha256": "8623b4e39b14f552dfa97c9e26996e9280b32f89709f4cff1320537ef40a83de"
   },
   {
    "path": "kubejs/assets/apotheosis/lang/en_us.json",
@@ -875,8 +877,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 55143796,
-   "sha256": "ecf2cac2d55ee756187fe1035a9c688e60dd85206c045d476f38c042b0fb86b3"
+   "size": 59051326,
+   "sha256": "399f66fa203c66170a37f53242d53a6462f5bd64b0b4e9c509fbec08dbf96e4d"
   }
  ],
  "mods": [
