@@ -1,14 +1,33 @@
 {
  "format": 1,
  "button": 1,
- "version": 22,
+ "version": 23,
  "date": "2026-12-27",
  "package": {
-  "path": "versions/torn-record-22.zip",
-  "size": 23423819,
-  "sha256": "982408321f9ae3ff271bb03036983e15c3e7e00a78eff30b9125f936c2493382"
+  "path": "versions/torn-record-23.zip",
+  "size": 23697138,
+  "sha256": "7abbc4ba3909f212fb0a8899796a54de120ba220b81e5ba4381c0284e374788e"
  },
  "history": [
+  {
+   "version": 23,
+   "date": "2026-12-27",
+   "news": [
+    "Your pets have no highest level any more, and they learn faster: from kills (a strong enemy gives more), from food and from play.",
+    "Before each evolution a pet takes 4 to 10 small steps, and each step gives a bonus.",
+    "New evolutions: Direwolves and other pets of Tensura grow up to 7 times, cats and horses choose between two ways at the end, and each way of the wolf has one more.",
+    "Many new talents. Some belong to one kind of pet only, and most can be made better several times.",
+    "Pets can be rare: common, uncommon, rare, epic or mythic. You can see it before you tame them.",
+    "Each pet has a bag and brings home what it finds on the hunt.",
+    "A button Teleport on the page Pets brings a pet to you from any distance and out of any land.",
+    "A golem that you build is your pet: it has a page, orders, talents and a level.",
+    "Spells of pets and of growing monsters are drawn now.",
+    "Pets have some surprises for you. Find them.",
+    "Wave nights come every 3 to 6 days (it was 5 to 10). When you have beaten a group, the next one comes after 12 seconds (it was up to 120). The mobs in them are 10 percent stronger.",
+    "Every gate pearl opens now, whatever your World Rank is. The mobs of a gate are at least as strong as the rank it is made for.",
+    "Repaired: a pet that came from very far away could be invisible."
+   ]
+  },
   {
    "version": 22,
    "date": "2026-12-27",
@@ -271,13 +290,6 @@
     "Machines of a later era need the heart of the boss before it. An elytra carries you from era 5 on.",
     "Less work for the PC that hosts, and many bugs are fixed."
    ]
-  },
-  {
-   "version": 1,
-   "date": "2026-12-24",
-   "news": [
-    "The first version with the update button. The game itself is the same as before."
-   ]
   }
  ],
  "files": [
@@ -323,8 +335,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_pets.snbt",
-   "size": 13956,
-   "sha256": "0ec0dc00bdc3047a90d88b4b3ea384d0f301e51584695d83c8bcfa024faf6a61"
+   "size": 14648,
+   "sha256": "65f56d93d0e1b085ef3daadaffff12fcff78100f16442fcdf48b6dc06290737d"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_power.snbt",
@@ -608,13 +620,13 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1954556,
-   "sha256": "63c11943148f9733cbefcf57bdcd425d6953d5490e26fbd147dafb46dc323883"
+   "size": 1957927,
+   "sha256": "c1ab5c8c561da007b8da3e86e249dae400373eff091fbf2f326225ccb4c62366"
   },
   {
    "path": "kubejs/assets/apotheosis/lang/en_us.json",
-   "size": 1029,
-   "sha256": "edaf176acf07c99ef4248eaa4976efc260230bdac64b02e98ac48c4492c07a4a"
+   "size": 1133,
+   "sha256": "af45eb6e3659f47f3c7454b7faf5892c373f37f4821608a0bf4866b12080d68f"
   },
   {
    "path": "kubejs/client_scripts/torn_jei.js",
@@ -863,8 +875,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 54546733,
-   "sha256": "c81ff93ffe753488469de1b9be087fecfb24e7e5d7840f7e5e4439280a182a6b"
+   "size": 55143796,
+   "sha256": "ecf2cac2d55ee756187fe1035a9c688e60dd85206c045d476f38c042b0fb86b3"
   }
  ],
  "mods": [
