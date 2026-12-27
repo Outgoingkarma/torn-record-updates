@@ -1,14 +1,27 @@
 {
  "format": 1,
  "button": 1,
- "version": 25,
- "date": "2026-12-27",
+ "version": 26,
+ "date": "2026-12-28",
  "package": {
-  "path": "versions/torn-record-25.zip",
-  "size": 25078914,
-  "sha256": "f2a4440bfd36065ebdc2c6bfc570cf852260f30c5fbcea7c7a221e0040556877"
+  "path": "versions/torn-record-26.zip",
+  "size": 25121070,
+  "sha256": "2dfc4c26c5fdb60172a0a8b757c594537903d65c50d9d0023c0ab4336dc78792"
  },
  "history": [
+  {
+   "version": 26,
+   "date": "2026-12-28",
+   "news": [
+    "Orcs in armour that are called in a wave can be hurt now.",
+    "Pets keep fighting when you fall. Foxes and golems are stronger, and young pets level up much faster.",
+    "Pets page: click an old evolution to wear its look again, and raise the rarity of a pet with materials from the salvaging table and a few others.",
+    "Shop: goods never run out, there are twice as many on the shelf with more evolution materials, and he pays 40% more.",
+    "Cultivation gives 50% more points.",
+    "Growing monsters hit less hard, above all behind a shield.",
+    "The label over a creature shows its real health, also above 1000."
+   ]
+  },
   {
    "version": 25,
    "date": "2026-12-27",
@@ -277,20 +290,6 @@
     "Weapons, tools and armour grow while you use them.",
     "The Clerk buys crystals and other drops of Tensura, and some evolutions ask for them.",
     "Repairs from your first evening."
-   ]
-  },
-  {
-   "version": 4,
-   "date": "2026-12-25",
-   "news": [
-    "The Market has many more goods, and every day the Clerk puts other things on his shelf.",
-    "Wardens answer groups and strong gear, and vaults in their halls open after the victory. This counts for Wardens you have beaten before too.",
-    "Skill levels are worth about twice as much, and every kill gives a little Insight.",
-    "New kinds of food can give you more health for good.",
-    "Places tell you what they are for, and the page World can mark each of them on your map.",
-    "New helpers: health and armour in numbers, the name of what you look at, zoom with left Alt, and a button that sorts bags and chests.",
-    "Names and rare creatures no longer disappear, /meet has no waiting time, and shields count for quests again.",
-    "The page Cultivation has a new picture, and going back to a lower tier can no longer kill you."
    ]
   }
  ],
@@ -877,8 +876,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 59075893,
-   "sha256": "cb5a1f41d40824aaef9cfb2d16c2d6bbbd46735b688cc08c7143219ad85dc1f6"
+   "size": 59181218,
+   "sha256": "c4497908db35145fb71c1e81a4bb92649d78e4d9bfede2d3b3cce1aebcb1101f"
   }
  ],
  "mods": [
