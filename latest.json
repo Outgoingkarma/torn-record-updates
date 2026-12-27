@@ -1,14 +1,26 @@
 {
  "format": 1,
  "button": 1,
- "version": 21,
- "date": "2026-12-26",
+ "version": 22,
+ "date": "2026-12-27",
  "package": {
-  "path": "versions/torn-record-21.zip",
-  "size": 23364114,
-  "sha256": "5fa4a44953d72033a2b0e98507f659cb6cbed6dfc93107b76d868699d3aa782e"
+  "path": "versions/torn-record-22.zip",
+  "size": 23423819,
+  "sha256": "982408321f9ae3ff271bb03036983e15c3e7e00a78eff30b9125f936c2493382"
  },
  "history": [
+  {
+   "version": 22,
+   "date": "2026-12-27",
+   "news": [
+    "Chests that stand together look like one: one frame, one long lid, one lock. Also chests with upgrades and chests on top of each other.",
+    "A pet in the mode Hunt goes out by itself and searches for prey. It comes back when it is badly hurt, heals, and goes out again.",
+    "Growing monsters hunt and grow first. They come for you only when you are the nearest prey, or when you hit them.",
+    "Pet armour is new: thin plates that fit the body of each pet.",
+    "The talents of a pet have a page of their own with room.",
+    "Many small repairs."
+   ]
+  },
   {
    "version": 21,
    "date": "2026-12-26",
@@ -596,8 +608,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1954357,
-   "sha256": "180886001e64e8f7e4232ec0b6db77e359a0595bb4a4d88cd709f3b14759dbb4"
+   "size": 1954556,
+   "sha256": "63c11943148f9733cbefcf57bdcd425d6953d5490e26fbd147dafb46dc323883"
   },
   {
    "path": "kubejs/assets/apotheosis/lang/en_us.json",
@@ -851,8 +863,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 54403751,
-   "sha256": "98638b4a662a7a6ad9ba5c80355aa19a040501af8989c0c9db8cfa70cb5c5617"
+   "size": 54546733,
+   "sha256": "c81ff93ffe753488469de1b9be087fecfb24e7e5d7840f7e5e4439280a182a6b"
   }
  ],
  "mods": [
