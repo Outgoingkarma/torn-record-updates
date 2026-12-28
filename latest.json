@@ -1,14 +1,24 @@
 {
  "format": 1,
  "button": 1,
- "version": 35,
+ "version": 36,
  "date": "2026-12-29",
  "package": {
-  "path": "versions/torn-record-35.zip",
-  "size": 27646170,
-  "sha256": "1933c7c0cda204393e17f6a49ffe2d58296dd4726020c5834ffbcba94aed967e"
+  "path": "versions/torn-record-36.zip",
+  "size": 27648262,
+  "sha256": "c1d1e3e88bd41741897bcab9d90e9e5c66cba258f18c5a6f985d39c38003eb8e"
  },
  "history": [
+  {
+   "version": 36,
+   "date": "2026-12-29",
+   "news": [
+    "The story goes on without the Thorn Matron: \"Who Waters Them\" and \"Shoot Something Out of the Sky\" are optional now. What you have already done counts when you join.",
+    "Iron Golems now learn from the enemies that you kill beside them, like your other pets.",
+    "A golem that you own learns from its own kills by its own level. Before, weak enemies taught nothing to the golem of a strong player.",
+    "Give your golem iron ingots: it learns from six of them each day, and they still repair it."
+   ]
+  },
   {
    "version": 35,
    "date": "2026-12-29",
@@ -273,17 +283,6 @@
     "Bosses are a bit stronger, and some nights are not as quiet as before. Look closely at the animals, too.",
     "There is more to do at your Inkwell, see the page Cultivation. Your health is shown at the upper left now."
    ]
-  },
-  {
-   "version": 13,
-   "date": "2026-12-26",
-   "news": [
-    "New places in the later eras. They appear only in land where nobody has been yet.",
-    "The story goes on near its end, and there is more to find for those who evolve.",
-    "Delete in the search field of the chests no longer throws things away.",
-    "Sorting a big row of chests while a hopper fills it is smooth.",
-    "Small repairs at night."
-   ]
   }
  ],
  "files": [
@@ -439,8 +438,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/story_04.snbt",
-   "size": 27037,
-   "sha256": "d47adfbbc25dd380bf887299e40959069ccfe4c384dffabef84b3dbdbd9d7d52"
+   "size": 27051,
+   "sha256": "bdd958e72114f37948bcc589f82e6fa3bea4a1f478d2dea076040541a9a60445"
   },
   {
    "path": "config/ftbquests/quests/chapters/story_05.snbt",
@@ -869,8 +868,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 67214429,
-   "sha256": "740b1b820d426835e7e4e91b44cabf29b669713b102fc42a939bc0d7ce6270d4"
+   "size": 67219207,
+   "sha256": "2b65ee7328e6c4391a3651cdb58a31d352ae0f585da0bd6f1ba05f7f3a1fb90e"
   }
  ],
  "mods": [
