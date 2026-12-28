@@ -1,14 +1,24 @@
 {
  "format": 1,
  "button": 1,
- "version": 34,
+ "version": 35,
  "date": "2026-12-29",
  "package": {
-  "path": "versions/torn-record-34.zip",
-  "size": 27638841,
-  "sha256": "3928f49b3c96d5d8469fe107bf341ff8a8b8179769a2e36547862fa497b4d8df"
+  "path": "versions/torn-record-35.zip",
+  "size": 27646170,
+  "sha256": "1933c7c0cda204393e17f6a49ffe2d58296dd4726020c5834ffbcba94aed967e"
  },
  "history": [
+  {
+   "version": 35,
+   "date": "2026-12-29",
+   "news": [
+    "Pets that died before the last update can come back too, for every player: page Pets, Bring back.",
+    "They keep their name, level, evolution, rarity and talents, then lose the usual 10 levels and one evolution. Small steps after the last evolution are lost, too.",
+    "Golems that had already evolved come back only with their Golem Heart.",
+    "Pictures in the pet list no longer cover the names."
+   ]
+  },
   {
    "version": 34,
    "date": "2026-12-29",
@@ -273,20 +283,6 @@
     "Delete in the search field of the chests no longer throws things away.",
     "Sorting a big row of chests while a hopper fills it is smooth.",
     "Small repairs at night."
-   ]
-  },
-  {
-   "version": 12,
-   "date": "2026-12-25",
-   "news": [
-    "Chests of one kind side by side now also look like one long chest, and they open together.",
-    "Chest upgrades turn normal chests into iron ones and keep everything inside.",
-    "After death you keep 45% of your experience points.",
-    "Market: a refresh button, 100 Nibs, 3 times per market day. Everybody has their own shelf, and it offers more of what your next evolutions need.",
-    "9 evolution materials of one rank make 1 of the next (leathers, crystals and more).",
-    "Plain shields of every metal. They grow like weapons and become the next metal. All shield recipes show up in JEI.",
-    "The see-through floor under the blood centrifuge and the other machines is repaired.",
-    "Repairs: no more vanishing or doubled items in rare cases, clearer Skills page, corrected quest texts."
    ]
   }
  ],
@@ -873,8 +869,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 67196509,
-   "sha256": "62ba5aeb2a17973e553932a2bd4dd29bd67053cff0e97b8fc8c540718e50a4e3"
+   "size": 67214429,
+   "sha256": "740b1b820d426835e7e4e91b44cabf29b669713b102fc42a939bc0d7ce6270d4"
   }
  ],
  "mods": [
