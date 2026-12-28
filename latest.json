@@ -1,14 +1,27 @@
 {
  "format": 1,
  "button": 1,
- "version": 27,
+ "version": 28,
  "date": "2026-12-28",
  "package": {
-  "path": "versions/torn-record-27.zip",
-  "size": 25125962,
-  "sha256": "96708d199a993dce10533f602cb40b65593da9be6567210bde199fdcc0c6370b"
+  "path": "versions/torn-record-28.zip",
+  "size": 25195963,
+  "sha256": "482af620ce739f87d45608814a8e8bc79205c2db4cf88240f3864a2cbbadeada"
  },
  "history": [
+  {
+   "version": 28,
+   "date": "2026-12-28",
+   "news": [
+    "The Ink Tree: a new page with 72 talents that you buy with experience. Each one costs more than the one before.",
+    "Pets have 76 new talents and a new branch, the Journey, that helps you outside of fights. Some talents only show up after your pet has evolved.",
+    "Pets get about a quarter more talent points from levels, and yours have them at once.",
+    "A button in the bag of a pet puts everything into the nearest chests.",
+    "The market always has something that one of your pets needs for its next rarity.",
+    "Cultivation is 25% faster, you carry more raw Ink, and it settles faster.",
+    "Monsters have 20% less health and damage, pets 25% less. Mutants and growing monsters are much stronger, and more so with each evolution."
+   ]
+  },
   {
    "version": 27,
    "date": "2026-12-28",
@@ -275,19 +288,6 @@
     "New quests about things nobody explained yet, for example the fight sheet and rumours.",
     "A story place that one of you has found stays known to the others when the finder is not there.",
     "About 300 new small pictures for chapters, talents and keys."
-   ]
-  },
-  {
-   "version": 6,
-   "date": "2026-12-25",
-   "news": [
-    "The old chests of the world pay again: gems, gear and finds of your era. A mod had switched them off since the beginning.",
-    "Six new creatures for eras 1 to 3 and twelve new hidden evolutions.",
-    "Four small places to find in new land, and a door to The Offcuts, an evening game for one to four players from era 2 on.",
-    "The market can send a gift to a friend by name.",
-    "Better quest rewards in eras 2 to 4, and texts repaired for groups of three.",
-    "Less work for the PC of the host at night.",
-    "Repaired: in a rare case a creature could no longer be killed."
    ]
   }
  ],
@@ -874,8 +874,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 59194492,
-   "sha256": "9fbe4b06b1eb2aa2bd1e8af289737b4821171c86d711f1c60868d1e53ccf008a"
+   "size": 59355822,
+   "sha256": "dbfb6580024639f34efc3bbf1ec9b76f4905120147384203655c959cbc6fdbbd"
   }
  ],
  "mods": [
