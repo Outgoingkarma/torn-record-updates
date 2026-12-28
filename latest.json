@@ -1,14 +1,29 @@
 {
  "format": 1,
  "button": 1,
- "version": 28,
+ "version": 30,
  "date": "2026-12-28",
  "package": {
-  "path": "versions/torn-record-28.zip",
-  "size": 25195963,
-  "sha256": "482af620ce739f87d45608814a8e8bc79205c2db4cf88240f3864a2cbbadeada"
+  "path": "versions/torn-record-30.zip",
+  "size": 25976411,
+  "sha256": "35f358a092e8961a19e3b227ce06a39d77a83aa7c7e085bb6d2fef37a26364d3"
  },
  "history": [
+  {
+   "version": 30,
+   "date": "2026-12-28",
+   "news": [
+    "FIRST, the host: make a backup of the world before you open it (choose the world, Edit, Make Backup).",
+    "Pets can reincarnate from their page: back to level 10 and the first form, with 10% more health, bite and experience each time, 10 more levels, and a short film of its own. It needs the last evolution and a level at most 5 below the highest one. Without reincarnation the highest level is 50, and pets above it keep theirs.",
+    "28 new pet talents that only some kinds can learn, and 2 talent points for each full row of steps, also for rows already finished.",
+    "Direwolf, Barghest, Hound Dog, Blade Tiger, Evil Centipede and Wolf can stay what they are and just get bigger, older and furrier.",
+    "Losing a night wave lowers World Difficulty by up to 2, and each death by 0.3, at most 1.5 a day for everybody together.",
+    "Pets that are above the world's level learn slower, and those extra levels count fully now.",
+    "Pets have about a quarter less health and damage than in version 28, monsters 5% less. Bosses stay. One hit can take more than 40% of your health now.",
+    "Night waves get much stronger with World Difficulty.",
+    "New pictures for fire breath, False Water, Wingbeat, hits, and the leap and charge of pets."
+   ]
+  },
   {
    "version": 28,
    "date": "2026-12-28",
@@ -274,20 +289,6 @@
     "Special nights with full and new moon, and Named monsters with more of a life of their own.",
     "A new story chapter in era 2, new big monsters and more hidden paths.",
     "Faster: the server needs less time for its creatures, and nine old helper mods are gone or newer."
-   ]
-  },
-  {
-   "version": 7,
-   "date": "2026-12-25",
-   "news": [
-    "This is the small patch 6.1, guides and repairs.",
-    "The game no longer stops for one or two seconds when an airship appears in new land.",
-    "Side evolutions no longer hurt or slow your friends.",
-    "Rustbite, Bellwether, Headlamp and Sicklewind do what their texts say.",
-    "Three new field guides in the quest book: 39 quests about creatures of eras 2 to 4 and the moment in which each of them is weak.",
-    "New quests about things nobody explained yet, for example the fight sheet and rumours.",
-    "A story place that one of you has found stays known to the others when the finder is not there.",
-    "About 300 new small pictures for chapters, talents and keys."
    ]
   }
  ],
@@ -874,8 +875,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 59355822,
-   "sha256": "dbfb6580024639f34efc3bbf1ec9b76f4905120147384203655c959cbc6fdbbd"
+   "size": 61260825,
+   "sha256": "6f620c06a5c764a106ffaf91978c4a1531cdf56e6989bc2f8261f52b5cf6d16b"
   }
  ],
  "mods": [
