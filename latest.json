@@ -1,14 +1,26 @@
 {
  "format": 1,
  "button": 1,
- "version": 32,
+ "version": 33,
  "date": "2026-12-28",
  "package": {
-  "path": "versions/torn-record-32.zip",
-  "size": 27522272,
-  "sha256": "b69ec494852e7c1ef25974e7a30c0db8574ed3e2c98e3603d2c1d9301e6ce5a9"
+  "path": "versions/torn-record-33.zip",
+  "size": 27527501,
+  "sha256": "b70a66267f8a3e2332c6d722f353491670f9e5c772b973c341bf14ac9ab6607c"
  },
  "history": [
+  {
+   "version": 33,
+   "date": "2026-12-28",
+   "news": [
+    "Pets on Hunt attack every enemy now, also creepers, endermen and mobs stronger than they are.",
+    "They fight to the end and heal beside you afterwards, twice as fast.",
+    "New pet talent in Journey: Runs for Its Life, at 15 percent health the pet runs to you.",
+    "They go for the enemies that they see first.",
+    "They no longer stand beside a mob that they can't bite.",
+    "A pet that is stuck between trees comes to you and hunts on."
+   ]
+  },
   {
    "version": 32,
    "date": "2026-12-28",
@@ -273,18 +285,6 @@
     "Hidden paths now belong to the player who finds them, and everybody who took part in a boss fight still gets what it opens.",
     "You can tell your team a hint with a button on the page Rumours.",
     "You can hold the key of 19 older spells, and ten of them charge up from 30% mastery on."
-   ]
-  },
-  {
-   "version": 10,
-   "date": "2026-12-25",
-   "news": [
-    "Gear at its last step now becomes the next metal by itself and for free.",
-    "Gear grows about seven times faster.",
-    "Rarity no longer holds growing back.",
-    "Gear is never weaker after the change, and keeps its name, enchantments, gems and bonuses.",
-    "Bows and other special things can grow again in every new era.",
-    "A fully grown thing can get a trait at the Inkforge from era 2 on."
    ]
   }
  ],
@@ -871,8 +871,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 66939031,
-   "sha256": "385da9d20a4926c129a56ab0ff31227483e1d2ac2308ac8072289f66671e610d"
+   "size": 66948052,
+   "sha256": "acc44dacbcc03606d3742bca8a4302a150fb233eb3ac785cc5a2f6a3c2adf9c3"
   }
  ],
  "mods": [
