@@ -1,14 +1,26 @@
 {
  "format": 1,
  "button": 1,
- "version": 30,
+ "version": 31,
  "date": "2026-12-28",
  "package": {
-  "path": "versions/torn-record-30.zip",
-  "size": 25976411,
-  "sha256": "35f358a092e8961a19e3b227ce06a39d77a83aa7c7e085bb6d2fef37a26364d3"
+  "path": "versions/torn-record-31.zip",
+  "size": 27514651,
+  "sha256": "edd9fb86033ce0342adfe54c37dc1ed701e09396344d9c99cf84d60fba635d4e"
  },
  "history": [
+  {
+   "version": 31,
+   "date": "2026-12-28",
+   "news": [
+    "FIRST, the host: make a backup of the world before you open it (choose the world, Edit, Make Backup). Tamed beavers would be gone in an older version.",
+    "A new animal: the beaver. It lives in forests and taigas, by rivers and in swamps.",
+    "Tame it with saplings, apples or sugar cane. An empty hand tells it to sit or follow, sneak with an empty hand to open its page.",
+    "It has six evolutions. After the third one you choose its way.",
+    "It can wear pet armour, learn talents and reincarnate like your other pets.",
+    "Friends no longer hit each other by accident while one of them cultivates."
+   ]
+  },
   {
    "version": 30,
    "date": "2026-12-28",
@@ -275,20 +287,6 @@
     "Chest upgrades stack, and one terminal opens all chests that stand together.",
     "The Blood Bag no longer takes back vials that you take out.",
     "New places, spells and evolutions wait in later eras."
-   ]
-  },
-  {
-   "version": 8,
-   "date": "2026-12-25",
-   "news": [
-    "77 new talents, and 44 older ones can be learned several times and get stronger each time.",
-    "29 new spells. Some are charged or held with the key, and ten come from joining two finished skills.",
-    "Magic in things: a spell book, scrolls, wands, runes and a staff.",
-    "JEI now tells for every item of the mod how to get it and what it is for.",
-    "New things to wear, new small places in the land, and chests whose loot fits their place.",
-    "Special nights with full and new moon, and Named monsters with more of a life of their own.",
-    "A new story chapter in era 2, new big monsters and more hidden paths.",
-    "Faster: the server needs less time for its creatures, and nine old helper mods are gone or newer."
    ]
   }
  ],
@@ -875,8 +873,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 61260825,
-   "sha256": "6f620c06a5c764a106ffaf91978c4a1531cdf56e6989bc2f8261f52b5cf6d16b"
+   "size": 66926460,
+   "sha256": "fa7c1c2bfc9d280edbc9ec8571595e3e584e21ed2de909cd6cbf08bcd8b2b1f4"
   }
  ],
  "mods": [
