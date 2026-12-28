@@ -1,14 +1,28 @@
 {
  "format": 1,
  "button": 1,
- "version": 33,
- "date": "2026-12-28",
+ "version": 34,
+ "date": "2026-12-29",
  "package": {
-  "path": "versions/torn-record-33.zip",
-  "size": 27527501,
-  "sha256": "b70a66267f8a3e2332c6d722f353491670f9e5c772b973c341bf14ac9ab6607c"
+  "path": "versions/torn-record-34.zip",
+  "size": 27638841,
+  "sha256": "3928f49b3c96d5d8469fe107bf341ff8a8b8179769a2e36547862fa497b4d8df"
  },
  "history": [
+  {
+   "version": 34,
+   "date": "2026-12-29",
+   "news": [
+    "FIRST, the host: make a backup of the world before you open it (choose the world, Edit, Make Backup). An older version would lose dead pets, new golem forms and the new blood.",
+    "Dead pets can come back: page Pets, Bring back. It costs nibs, materials and blood of their rarity.",
+    "Only pets that die from now on can come back. They lose 10 levels and one evolution.",
+    "Pets are 15 percent stronger, foxes grow more with each evolution, rarity and reincarnation give more.",
+    "Your golems have more health and armour. Moss and Night golems have two new forms.",
+    "Blood has ten rarities now. Materials and blood can be split into five of the rarity below.",
+    "Pets that help in a fight share the experience, also tanks and healers.",
+    "Monsters of high level or rarity hit much less hard."
+   ]
+  },
   {
    "version": 33,
    "date": "2026-12-28",
@@ -273,18 +287,6 @@
     "Plain shields of every metal. They grow like weapons and become the next metal. All shield recipes show up in JEI.",
     "The see-through floor under the blood centrifuge and the other machines is repaired.",
     "Repairs: no more vanishing or doubled items in rare cases, clearer Skills page, corrected quest texts."
-   ]
-  },
-  {
-   "version": 11,
-   "date": "2026-12-25",
-   "news": [
-    "Gear grows slowly again, as before version 10, and it now takes seven steps to reach the next metal.",
-    "Your gear keeps its metal, enchantments, strength and progress.",
-    "Chests of the same kind that stand side by side open as one window.",
-    "Hidden paths now belong to the player who finds them, and everybody who took part in a boss fight still gets what it opens.",
-    "You can tell your team a hint with a button on the page Rumours.",
-    "You can hold the key of 19 older spells, and ten of them charge up from 30% mastery on."
    ]
   }
  ],
@@ -836,8 +838,8 @@
   },
   {
    "path": "kubejs/server_scripts/torn_items.js",
-   "size": 33685,
-   "sha256": "1f070d37e0d7f6e27508d7057ff6af354d194a88e0445162bcc6257bd51857c5"
+   "size": 34282,
+   "sha256": "4508f2cb80cc6be2a6bb790fe840f0124eab7d0a04407951414d33acfd939fa7"
   },
   {
    "path": "kubejs/server_scripts/torn_locks.js",
@@ -871,8 +873,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 66948052,
-   "sha256": "acc44dacbcc03606d3742bca8a4302a150fb233eb3ac785cc5a2f6a3c2adf9c3"
+   "size": 67196509,
+   "sha256": "62ba5aeb2a17973e553932a2bd4dd29bd67053cff0e97b8fc8c540718e50a4e3"
   }
  ],
  "mods": [
