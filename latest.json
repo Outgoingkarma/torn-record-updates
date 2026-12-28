@@ -1,14 +1,26 @@
 {
  "format": 1,
  "button": 1,
- "version": 26,
+ "version": 27,
  "date": "2026-12-28",
  "package": {
-  "path": "versions/torn-record-26.zip",
-  "size": 25121070,
-  "sha256": "2dfc4c26c5fdb60172a0a8b757c594537903d65c50d9d0023c0ab4336dc78792"
+  "path": "versions/torn-record-27.zip",
+  "size": 25125962,
+  "sha256": "96708d199a993dce10533f602cb40b65593da9be6567210bde199fdcc0c6370b"
  },
  "history": [
+  {
+   "version": 27,
+   "date": "2026-12-28",
+   "news": [
+    "Your earlier forms leave more: at least 75% of the last one, 50% of the one before it and 25% of all others. A form behind a hidden side step left nothing until now, that is fixed. The Evolution page shows what each of them gives.",
+    "Selling pays 75% to 200% more, most for hunted things and rare gear. The market shelf got dearer too.",
+    "Pets and growing monsters can reach every rarity of gear now, up to Unruled. The best monsters come in the late eras and are rare.",
+    "Raising the rarity of a pet costs three times as much.",
+    "Young pets catch up with the world much faster, and what you kill beside them counts nearly in full. Cats have more health.",
+    "The bag of a pet has 27 places from the start and up to 54. The new small step Deeper Bag gives up to 54 more."
+   ]
+  },
   {
    "version": 26,
    "date": "2026-12-28",
@@ -276,20 +288,6 @@
     "Better quest rewards in eras 2 to 4, and texts repaired for groups of three.",
     "Less work for the PC of the host at night.",
     "Repaired: in a rare case a creature could no longer be killed."
-   ]
-  },
-  {
-   "version": 5,
-   "date": "2026-12-25",
-   "news": [
-    "A syringe and a blood bag that you wear: blood is taken in the fight and stored by itself.",
-    "Blood research looks at all paths that you can see, and every blood helps a little.",
-    "A table after big fights shows damage, healing and blocking, with extra rewards for the best.",
-    "Damage numbers beside creatures, and a page \"You\" with all your values.",
-    "89 new talents, many of them with several ranks.",
-    "Weapons, tools and armour grow while you use them.",
-    "The Clerk buys crystals and other drops of Tensura, and some evolutions ask for them.",
-    "Repairs from your first evening."
    ]
   }
  ],
@@ -876,8 +874,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 59181218,
-   "sha256": "c4497908db35145fb71c1e81a4bb92649d78e4d9bfede2d3b3cce1aebcb1101f"
+   "size": 59194492,
+   "sha256": "9fbe4b06b1eb2aa2bd1e8af289737b4821171c86d711f1c60868d1e53ccf008a"
   }
  ],
  "mods": [
