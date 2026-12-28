@@ -1,14 +1,26 @@
 {
  "format": 1,
  "button": 1,
- "version": 31,
+ "version": 32,
  "date": "2026-12-28",
  "package": {
-  "path": "versions/torn-record-31.zip",
-  "size": 27514651,
-  "sha256": "edd9fb86033ce0342adfe54c37dc1ed701e09396344d9c99cf84d60fba635d4e"
+  "path": "versions/torn-record-32.zip",
+  "size": 27522272,
+  "sha256": "b69ec494852e7c1ef25974e7a30c0db8574ed3e2c98e3603d2c1d9301e6ce5a9"
  },
  "history": [
+  {
+   "version": 32,
+   "date": "2026-12-28",
+   "news": [
+    "Pets on Hunt attack monsters from Tensura near your home and between walls too.",
+    "They also hunt the calm ones, like giant bears, slimes and salamanders.",
+    "The reincarnation scene plays in houses and caves too.",
+    "Pets keep all small steps when they evolve, and the game now tells how many.",
+    "At its highest level a pet needs more and more for each new small step.",
+    "The screen no longer shakes while you cultivate."
+   ]
+  },
   {
    "version": 31,
    "date": "2026-12-28",
@@ -273,20 +285,6 @@
     "Gear is never weaker after the change, and keeps its name, enchantments, gems and bonuses.",
     "Bows and other special things can grow again in every new era.",
     "A fully grown thing can get a trait at the Inkforge from era 2 on."
-   ]
-  },
-  {
-   "version": 9,
-   "date": "2026-12-25",
-   "news": [
-    "Write /home in the chat and you stand beside your bed.",
-    "Iron golems now fight Tensura monsters, gain levels and can evolve.",
-    "There are eight new shields, and your old shield can grow into better ones.",
-    "All shields last much longer.",
-    "Each growing step of your gear is now much stronger.",
-    "Chest upgrades stack, and one terminal opens all chests that stand together.",
-    "The Blood Bag no longer takes back vials that you take out.",
-    "New places, spells and evolutions wait in later eras."
    ]
   }
  ],
@@ -873,8 +871,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 66926460,
-   "sha256": "fa7c1c2bfc9d280edbc9ec8571595e3e584e21ed2de909cd6cbf08bcd8b2b1f4"
+   "size": 66939031,
+   "sha256": "385da9d20a4926c129a56ab0ff31227483e1d2ac2308ac8072289f66671e610d"
   }
  ],
  "mods": [
