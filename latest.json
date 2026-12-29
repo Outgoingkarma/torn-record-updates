@@ -1,14 +1,26 @@
 {
  "format": 1,
  "button": 1,
- "version": 36,
+ "version": 37,
  "date": "2026-12-29",
  "package": {
-  "path": "versions/torn-record-36.zip",
-  "size": 27648262,
-  "sha256": "c1d1e3e88bd41741897bcab9d90e9e5c66cba258f18c5a6f985d39c38003eb8e"
+  "path": "versions/torn-record-37.zip",
+  "size": 27663726,
+  "sha256": "533fb6ad8714bc9bb966a3506044f3cf04fdb0de123deb4a4563a87aa2f32158"
  },
  "history": [
+  {
+   "version": 37,
+   "date": "2026-12-29",
+   "news": [
+    "Every chest and barrel that pets can use has a new button above its window: \"Pets: allowed\" or \"Pets: keep out\". One click and no pet puts anything into it any more, neither by the button in its bag nor by itself.",
+    "Chests that open together are closed together, and a closed chest stays closed when you upgrade it. All chests are open to pets until you change it.",
+    "New button on the page World under Danger: \"Calm the world\" takes 1 level of World Difficulty for Nibs. Each further level on the same day costs twice as much.",
+    "Foxes no longer get 20% more with each evolution, and a reincarnation gives 10% instead of 20%. Your pets keep their levels, steps and talents.",
+    "The bite of a pet grows slower above level 40.",
+    "Rarity gives Iron Golems much more: up to 135% more health and 60% harder blows for an Unruled one. Before it was 30%."
+   ]
+  },
   {
    "version": 36,
    "date": "2026-12-29",
@@ -268,20 +280,6 @@
     "Evolving feels more like your own form now, and there is more to a second life.",
     "Waystones stand near the places of the story. Vesper sells copies of the paired page.",
     "Repairs: joined chests with two players at once, long names in windows, signs that nobody could read. Copper blocks no longer melt into more copper than they cost."
-   ]
-  },
-  {
-   "version": 14,
-   "date": "2026-12-26",
-   "news": [
-    "Gear grows from plain damage and blocked hits now. Hold the mouse over it: it shows how far it is, what the next step gives and what it becomes.",
-    "More metals on the way, and every metal has its own shield. A shield stops hits up to a limit, and each one can do something small of its own.",
-    "Chests: big chests join side by side, with search, sorting and places for upgrades at the left edge.",
-    "Market: the refresh button is at the top and really changes the offers, and everybody gets some offers of their own.",
-    "Evolutions: all were measured again in fights, and the pages show the new numbers and how strong a path is at its end. Earlier evolutions leave you a part of their bonuses, and evolving feels a little different.",
-    "Anvils stay cheap. Blood of the same mob always stacks, and some vials are rarer than others.",
-    "Bosses are a bit stronger, and some nights are not as quiet as before. Look closely at the animals, too.",
-    "There is more to do at your Inkwell, see the page Cultivation. Your health is shown at the upper left now."
    ]
   }
  ],
@@ -868,8 +866,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 67219207,
-   "sha256": "2b65ee7328e6c4391a3651cdb58a31d352ae0f585da0bd6f1ba05f7f3a1fb90e"
+   "size": 67256453,
+   "sha256": "fc337d36d923fce89ed0fc82b3ff6033992ce28c35a90ea9509fa73f714f69f1"
   }
  ],
  "mods": [
