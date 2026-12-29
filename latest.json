@@ -1,14 +1,29 @@
 {
  "format": 1,
  "button": 1,
- "version": 39,
- "date": "2026-12-29",
+ "version": 40,
+ "date": "2026-12-30",
  "package": {
-  "path": "versions/torn-record-39.zip",
-  "size": 27939546,
-  "sha256": "e46583905eba87673de63a73762d0aeaf4426f379883dbe6a658f27013f56a32"
+  "path": "versions/torn-record-40.zip",
+  "size": 27948729,
+  "sha256": "c835f0a78676256204d461124a1287fc7b89d40c3ef7dc0a5128e862d8446548"
  },
  "history": [
+  {
+   "version": 40,
+   "date": "2026-12-30",
+   "news": [
+    "FIRST, the host: make a backup of the world before you open it (choose the world, Edit, Make Backup).",
+    "Strong wild creatures are dangerous again: one of a very high level no longer bites weaker than one of a low level.",
+    "Tamed pets, foxes and golems hit harder, most of all at the first levels.",
+    "Bringing a pet back takes blood of any creature with the right rarity, also out of your Blood Bags.",
+    "Pet armour can be enchanted at the table, the anvil and with books. Keen Fangs and Swift Paws are new and made for pets.",
+    "The Gate Pearl of the Apothic Pinnacle and the Mountaineer's Spawner Upgrade Rune can be crafted again.",
+    "You choose how many Nibs you send to a friend: click the name on the page Market and type the amount.",
+    "Names, mutants and other rare creatures far above your level fight much harder than before.",
+    "The tracker says close only when the creature really stands there, and tells when it is above or below you."
+   ]
+  },
   {
    "version": 39,
    "date": "2026-12-29",
@@ -268,21 +283,6 @@
     "World Tiers come by themselves with your World Rank. Nobody has to look for an invader.",
     "More than three hundred texts and the whole guide were corrected. They say with numbers what things really do.",
     "There is more to find beside the paths now. Whoever leaves the known road loses nothing of the old one."
-   ]
-  },
-  {
-   "version": 17,
-   "date": "2026-12-26",
-   "news": [
-    "FIRST, the host: make a backup of the world before you open it (choose the world, Edit, Make Backup). After playing with this version there is no safe way back to an older one.",
-    "You can pay for an evolution bit by bit: a button on its page puts in what you carry, and you can take it back.",
-    "All stars were counted again. Last evolutions now have 5 to 10 stars, and black stars are stronger than as many normal ones. Some evolutions that already had 4 or 5 stars are weaker now, a few by about a fifth.",
-    "The first evolution of every path has one star and costs about the same.",
-    "A riddle about a hidden path now shows how much of it you have done.",
-    "A chestplate of high rarity can have a new bonus: you fly for a while, and on the highest rarity without end. Gear of the highest rarity can hold up to 8 gems.",
-    "Creatures have clearer weak and strong sides: a skill of the kind they are weak to does 25% more damage, one of the kind they resist 25% less.",
-    "The Orb of Domination can be crafted.",
-    "Evolving shows a little more than before, and two creatures look much better."
    ]
   }
  ],
@@ -614,8 +614,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1959096,
-   "sha256": "54ce2979238a08e0a1f053d8be193ffcbfef18a0261dddadbe5254353762601e"
+   "size": 1959133,
+   "sha256": "f0a256bb326a641ddfb6054c528b106e48f085d87e2043f78337a750fe6d3d02"
   },
   {
    "path": "kubejs/assets/apotheosis/lang/en_us.json",
@@ -864,13 +864,13 @@
   },
   {
    "path": "kubejs/torn/lists.json",
-   "size": 16701,
-   "sha256": "197a63c9c26470b17d3a08ec397d97c793d77a995e6754cad8e1de6c9ee9e656"
+   "size": 17094,
+   "sha256": "ab190b566c119051bd221b036710d650ee6b1aaf1e00303a8b11fd6b7086b5ff"
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 67804697,
-   "sha256": "511eb0d143bafcec14c5bfc5014c44d9f11c6f8eb6afa0a4afd514a5b2402ade"
+   "size": 67825164,
+   "sha256": "6dba966974544670cf6f875541b10be09aa08d05f21a45ce60737f5b6e6ccaac"
   }
  ],
  "mods": [
