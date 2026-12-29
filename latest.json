@@ -1,14 +1,30 @@
 {
  "format": 1,
  "button": 1,
- "version": 38,
+ "version": 39,
  "date": "2026-12-29",
  "package": {
-  "path": "versions/torn-record-38.zip",
-  "size": 27762993,
-  "sha256": "9e551950d4528382287bec493f7c7b3eab7e6f2cddb48845e43ac720b6914c86"
+  "path": "versions/torn-record-39.zip",
+  "size": 27939546,
+  "sha256": "e46583905eba87673de63a73762d0aeaf4426f379883dbe6a658f27013f56a32"
  },
  "history": [
+  {
+   "version": 39,
+   "date": "2026-12-29",
+   "news": [
+    "FIRST, the host: make a backup of the world before you open it (choose the world, Edit, Make Backup). There is no full way back to an older version.",
+    "Every pet fox now chooses among three last evolutions: damage spells, support, or half of each.",
+    "Every last evolution of a pet fox walks beside you as a person when all is calm. The damage fox has a new black and crimson form.",
+    "Iron Golems are no longer held back by the era. After their last evolution they can reincarnate from level 45 on, like other pets.",
+    "Pets get a new spell with each rarity from Uncommon on.",
+    "Pets gain less damage with each level, and foxes bite a little harder.",
+    "52 pet talents that repeated others or did little are gone. Pets that knew them get the points back.",
+    "Chests that open together are sorted as one row, and a storage terminal sees the whole row.",
+    "Blood bags take a stack upgrade of Sophisticated Backpacks: put it into the small place at the top.",
+    "Night vision no longer goes out in the dark, and quests that ask you to look at something count again."
+   ]
+  },
   {
    "version": 38,
    "date": "2026-12-29",
@@ -267,20 +283,6 @@
     "Creatures have clearer weak and strong sides: a skill of the kind they are weak to does 25% more damage, one of the kind they resist 25% less.",
     "The Orb of Domination can be crafted.",
     "Evolving shows a little more than before, and two creatures look much better."
-   ]
-  },
-  {
-   "version": 16,
-   "date": "2026-12-26",
-   "news": [
-    "Stars are counted anew for every evolution. Normal ones go from 1 to 5, black ones from 1 to 10, and each star more is a bigger step than the one before.",
-    "The more stars, the dearer. Black ones cost much more than normal ones, so think twice whether it is worth it.",
-    "What lies in a backpack or a shulker box that you carry counts for the price too.",
-    "Hidden paths grow in stars as you climb them.",
-    "What earlier evolutions leave in you is smaller now. The form you wear counts more.",
-    "Levels of creatures are about half as high, but each one counts more. The danger of the world raises them less, and they learn a little slower from kills.",
-    "Creatures above the usual level of your era give more: experience, Insight and a better chance for gear.",
-    "The bosses of the story have a little more health."
    ]
   }
  ],
@@ -612,8 +614,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1959042,
-   "sha256": "a6f46288ca3838af615fc6ae776c4aa2f429519bee87219ffb853a5085224358"
+   "size": 1959096,
+   "sha256": "54ce2979238a08e0a1f053d8be193ffcbfef18a0261dddadbe5254353762601e"
   },
   {
    "path": "kubejs/assets/apotheosis/lang/en_us.json",
@@ -867,8 +869,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 67445461,
-   "sha256": "b03d6526fbb8747ca763812ab88d8bc5a46d9e8721dd972ed176795575b50284"
+   "size": 67804697,
+   "sha256": "511eb0d143bafcec14c5bfc5014c44d9f11c6f8eb6afa0a4afd514a5b2402ade"
   }
  ],
  "mods": [
