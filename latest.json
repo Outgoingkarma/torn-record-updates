@@ -1,14 +1,28 @@
 {
  "format": 1,
  "button": 1,
- "version": 37,
+ "version": 38,
  "date": "2026-12-29",
  "package": {
-  "path": "versions/torn-record-37.zip",
-  "size": 27663726,
-  "sha256": "533fb6ad8714bc9bb966a3506044f3cf04fdb0de123deb4a4563a87aa2f32158"
+  "path": "versions/torn-record-38.zip",
+  "size": 27762993,
+  "sha256": "9e551950d4528382287bec493f7c7b3eab7e6f2cddb48845e43ac720b6914c86"
  },
  "history": [
+  {
+   "version": 38,
+   "date": "2026-12-29",
+   "news": [
+    "New: Studies. Click the eye on the page Skills and spend Insight on eight things that last for all your lives: spell damage, healing, shorter waits, cheaper Ink, longer and wider spells, less damage taken and harder blows after a spell. Monsters from era 2 on teach more Insight each day.",
+    "Healing spells and shields now count from your real health, so they stay useful at every level. They are up to 50% stronger on somebody who is badly hurt, extra healing becomes a shield, and a healing spell gives 10% more damage for 5 seconds.",
+    "Armor now protects much better against strong blows, and half of it counts against spells.",
+    "A raised shield stops magic from the front. Poison, corrosion and the like still go through.",
+    "Pets hit much less at high levels: a bite that did 1400 at level 58 does about 520 now. Foxes bite 40% harder than before, and the Blossom Fox and Zenko leap again.",
+    "A pet rises in rarity by itself only with its last evolution and level 60. What has risen stays. Each level costs a bit more experience than the one before.",
+    "Storm and Ember Golems evolve twice more, at level 30 in era 4 and at level 40 in era 5. To raise one to Epic it now needs level 20 and to Mythic level 30, like the Moss and Night Golems.",
+    "The quest book tells the new numbers of healing and shields."
+   ]
+  },
   {
    "version": 37,
    "date": "2026-12-29",
@@ -267,19 +281,6 @@
     "Levels of creatures are about half as high, but each one counts more. The danger of the world raises them less, and they learn a little slower from kills.",
     "Creatures above the usual level of your era give more: experience, Insight and a better chance for gear.",
     "The bosses of the story have a little more health."
-   ]
-  },
-  {
-   "version": 15,
-   "date": "2026-12-26",
-   "news": [
-    "Skills: at level 5 and again at level 10 a skill can take an accent, a small change that you choose yourself. You can sign a page, and pin a deed so that you always see how far it is.",
-    "Gems: rare gear has room for more of them, up to 8 on the highest rarity, and there are new small ones.",
-    "Waves: after a won wave you choose one of three crates. If a wave beats you, the next ones are a little weaker. Expect a surprise now and then.",
-    "Between the waves more can happen than before. Some of it is good, some of it wants something from you.",
-    "Evolving feels more like your own form now, and there is more to a second life.",
-    "Waystones stand near the places of the story. Vesper sells copies of the paired page.",
-    "Repairs: joined chests with two players at once, long names in windows, signs that nobody could read. Copper blocks no longer melt into more copper than they cost."
    ]
   }
  ],
@@ -611,8 +612,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1959138,
-   "sha256": "d21ffd78309a68dbf998cdeccbebdb8202535b1663fc03ff9c47e410ebc061ec"
+   "size": 1959042,
+   "sha256": "a6f46288ca3838af615fc6ae776c4aa2f429519bee87219ffb853a5085224358"
   },
   {
    "path": "kubejs/assets/apotheosis/lang/en_us.json",
@@ -866,8 +867,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 67256453,
-   "sha256": "fc337d36d923fce89ed0fc82b3ff6033992ce28c35a90ea9509fa73f714f69f1"
+   "size": 67445461,
+   "sha256": "b03d6526fbb8747ca763812ab88d8bc5a46d9e8721dd972ed176795575b50284"
   }
  ],
  "mods": [
