@@ -1,14 +1,24 @@
 {
  "format": 1,
  "button": 1,
- "version": 43,
+ "version": 44,
  "date": "2026-12-30",
  "package": {
-  "path": "versions/torn-record-43.zip",
-  "size": 29215147,
-  "sha256": "9a31c5a13d4fad22f2c6aa709dfeb485389fd7b4e336f29f44d75ab8e656eddd"
+  "path": "versions/torn-record-44.zip",
+  "size": 29217899,
+  "sha256": "eed1ebe4e7a84b772d00bab8899be3b768e8d9935af6c55680d3fec9cee69484"
  },
  "history": [
+  {
+   "version": 44,
+   "date": "2026-12-30",
+   "news": [
+    "If you die with more than 47 million XP you keep 45% again, instead of losing all of it.",
+    "Double slabs and candles come back in full after a night wave.",
+    "A fire you light by day no longer goes out because of old wave damage far away.",
+    "The gear of a pet that you give away or set free goes straight back to you."
+   ]
+  },
   {
    "version": 43,
    "date": "2026-12-30",
@@ -255,25 +265,6 @@
     "Seven new bodies for the Evil Centipede, one for each step where it changes, on both ways.",
     "Five spell pictures of pets are drawn anew.",
     "Repaired: a golem on a hunt could stand in front of its prey and do nothing."
-   ]
-  },
-  {
-   "version": 23,
-   "date": "2026-12-27",
-   "news": [
-    "Your pets have no highest level any more, and they learn faster: from kills (a strong enemy gives more), from food and from play.",
-    "Before each evolution a pet takes 4 to 10 small steps, and each step gives a bonus.",
-    "New evolutions: Direwolves and other pets of Tensura grow up to 7 times, cats and horses choose between two ways at the end, and each way of the wolf has one more.",
-    "Many new talents. Some belong to one kind of pet only, and most can be made better several times.",
-    "Pets can be rare: common, uncommon, rare, epic or mythic. You can see it before you tame them.",
-    "Each pet has a bag and brings home what it finds on the hunt.",
-    "A button Teleport on the page Pets brings a pet to you from any distance and out of any land.",
-    "A golem that you build is your pet: it has a page, orders, talents and a level.",
-    "Spells of pets and of growing monsters are drawn now.",
-    "Pets have some surprises for you. Find them.",
-    "Wave nights come every 3 to 6 days (it was 5 to 10). When you have beaten a group, the next one comes after 12 seconds (it was up to 120). The mobs in them are 10 percent stronger.",
-    "Every gate pearl opens now, whatever your World Rank is. The mobs of a gate are at least as strong as the rank it is made for.",
-    "Repaired: a pet that came from very far away could be invisible."
    ]
   }
  ],
@@ -860,8 +851,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 69793332,
-   "sha256": "d7aafa7b8af3528d57e59cf3e357a5e8d334035d9f4c4db7d167b27bf9d7c949"
+   "size": 69797899,
+   "sha256": "5e353ac627702acf3e67f8d238957e14f61834f40b187795e144c8f17fa58e47"
   }
  ],
  "mods": [
