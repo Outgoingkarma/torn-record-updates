@@ -1,14 +1,23 @@
 {
  "format": 1,
  "button": 1,
- "version": 44,
+ "version": 45,
  "date": "2026-12-30",
  "package": {
-  "path": "versions/torn-record-44.zip",
-  "size": 29217899,
-  "sha256": "eed1ebe4e7a84b772d00bab8899be3b768e8d9935af6c55680d3fec9cee69484"
+  "path": "versions/torn-record-45.zip",
+  "size": 29219546,
+  "sha256": "170d6179ba9016e07fc7c5c709fa65ef6ce2507fbecbdd50bd74bd81bdb5ba98"
  },
  "history": [
+  {
+   "version": 45,
+   "date": "2026-12-30",
+   "news": [
+    "Named mobs, mutants and night waves are stronger now, to match your new spells and talents.",
+    "One hit from a high level named mob or mutant no longer takes all of your health.",
+    "Mobs with Bloodthirst heal at most once every 3 seconds, so you can wear them down."
+   ]
+  },
   {
    "version": 44,
    "date": "2026-12-30",
@@ -248,23 +257,6 @@
     "Every gate that you clear raises the World Difficulty a little, a harder pearl more than an easy one. A gate that you lose changes nothing.",
     "Pets need fewer small steps for each evolution: 6 to 16 instead of 8 to 20. Your pets keep every step and bonus they have.",
     "After the last evolution a pet goes on taking small steps, without an end and with the full bonus. Each one needs a little more experience than the one before. Golems do that too."
-   ]
-  },
-  {
-   "version": 24,
-   "date": "2026-12-27",
-   "news": [
-    "Golems teleport to you at once when you click Follow, from any distance and out of any land. While they follow, they teleport after you when you get too far away.",
-    "97 new talents for pets. A wolf had 24 to learn, now it has 56. Each kind of pet has many of its own.",
-    "The next three talents of each branch are open, so you can choose. Pets get a talent point for every 2 levels (it was 3).",
-    "The talent page has a new look, with one branch at a time and room for all of them.",
-    "Pets can fight and kill Names, also on a hunt when they are strong enough. You get the full reward, and the pet learns a lot from it.",
-    "Twice as many small steps before each evolution, with 12 new kinds of bonuses. Golems take small steps too. No pet loses anything.",
-    "New bodies for the last two evolutions of the Direwolves, on both ways.",
-    "New bodies for the last evolution of the wolves, on all three ways.",
-    "Seven new bodies for the Evil Centipede, one for each step where it changes, on both ways.",
-    "Five spell pictures of pets are drawn anew.",
-    "Repaired: a golem on a hunt could stand in front of its prey and do nothing."
    ]
   }
  ],
@@ -851,8 +843,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 69797899,
-   "sha256": "5e353ac627702acf3e67f8d238957e14f61834f40b187795e144c8f17fa58e47"
+   "size": 69801639,
+   "sha256": "ab7f8044999078eaced4a779d8a3e1c11bbd521f5be0f33ecfe91ae29c72d9cd"
   }
  ],
  "mods": [
