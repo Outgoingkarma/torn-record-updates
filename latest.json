@@ -1,14 +1,26 @@
 {
  "format": 1,
  "button": 1,
- "version": 40,
+ "version": 41,
  "date": "2026-12-30",
  "package": {
-  "path": "versions/torn-record-40.zip",
-  "size": 27948729,
-  "sha256": "c835f0a78676256204d461124a1287fc7b89d40c3ef7dc0a5128e862d8446548"
+  "path": "versions/torn-record-41.zip",
+  "size": 27958796,
+  "sha256": "63598a8238fbc20ccb172027ffc62ad7f8e2665722076e4c97f5918642ffe051"
  },
  "history": [
+  {
+   "version": 41,
+   "date": "2026-12-30",
+   "news": [
+    "Ten new gateways, one for each rarity material from Mysterious Scrap Metal to the Unruled Leaf. The item list shows the recipe of each Gate Pearl.",
+    "Creatures with stars pay much more: Insight, Nibs, gear, things and blood, and now also materials.",
+    "The Clerk buys about 50% more of most things before the price is only half.",
+    "The label of a pet or monster shows its real level.",
+    "Sugar cane grows on up to the top of the world. Break the lowest block and all of it falls.",
+    "The numbers in the quests about the market are right again."
+   ]
+  },
   {
    "version": 40,
    "date": "2026-12-30",
@@ -260,29 +272,6 @@
     "Stroke your pet, throw a stick for it, give it a name, and find out which food it likes best.",
     "The quest book has a new chapter about pets.",
     "Food from your hand heals a hurt wolf or fox again."
-   ]
-  },
-  {
-   "version": 20,
-   "date": "2026-12-26",
-   "news": [
-    "FIRST, the host: make a backup of the world before you open it (choose the world, Edit, Make Backup). Once somebody evolves in this version, there is no safe way back to an older one.",
-    "Every evolution that you leave behind gives you much more now: at least a quarter of its good numbers for the whole life, and at least half from the last one.",
-    "Creatures from about era 4 on and bosses from era 2 on got stronger to fit, but by less than what you gain.",
-    "Pets have a page of their own in the Record. It shows how far each one has come, where it is and what it can be told.",
-    "Pets learn faster, more kinds of them can grow, and some let you choose what they become. Creatures of Tensura that obey you grow too.",
-    "A pet that falls is downed first, like you. Hold the use key beside it to help it up. Your blows, arrows and skills do not hurt pets of your team any more.",
-    "Enchanting tables have a new button for wishes: put in books, choose the enchantment you want and try your luck. It cannot go wrong forever.",
-    "Chests have two new buttons: put away everything that also lies in the chest, or take everything out that you also carry.",
-    "The Clerk asks for less and pays better, most for things that are hard to get.",
-    "Hundreds of things had no recipe or did not show it. Now they do.",
-    "Armour, weapons, tools and shields are fully repaired when they evolve into the next material.",
-    "There are two places for Hands and two for the Belt now. Most worn things also go on with a right click.",
-    "Wounds are easy to see and hear now, and the screen counts how many are open. They stay possible for the whole fight.",
-    "Tasks before an evolution that could not be done are repaired, and the text says clearly what counts.",
-    "World Tiers come by themselves with your World Rank. Nobody has to look for an invader.",
-    "More than three hundred texts and the whole guide were corrected. They say with numbers what things really do.",
-    "There is more to find beside the paths now. Whoever leaves the known road loses nothing of the old one."
    ]
   }
  ],
@@ -614,8 +603,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1959133,
-   "sha256": "f0a256bb326a641ddfb6054c528b106e48f085d87e2043f78337a750fe6d3d02"
+   "size": 1959123,
+   "sha256": "44cc6c01fa577bf365fa6809578fb8730db9a29e1fba521ee8960ed7f21af142"
   },
   {
    "path": "kubejs/assets/apotheosis/lang/en_us.json",
@@ -869,8 +858,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 67825164,
-   "sha256": "6dba966974544670cf6f875541b10be09aa08d05f21a45ce60737f5b6e6ccaac"
+   "size": 67869411,
+   "sha256": "28762f79101d00bf50e32c387d7bec5cefc64c8c159b1801ee42be2e853b3e8a"
   }
  ],
  "mods": [
