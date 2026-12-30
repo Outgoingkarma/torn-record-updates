@@ -1,14 +1,25 @@
 {
  "format": 1,
  "button": 1,
- "version": 41,
+ "version": 42,
  "date": "2026-12-30",
  "package": {
-  "path": "versions/torn-record-41.zip",
-  "size": 27958796,
-  "sha256": "63598a8238fbc20ccb172027ffc62ad7f8e2665722076e4c97f5918642ffe051"
+  "path": "versions/torn-record-42.zip",
+  "size": 27963723,
+  "sha256": "a0b4897ba428f523e5be8f6b6e6a220571c2a277aa4d7cc6317166f4d8f6d1f2"
  },
  "history": [
+  {
+   "version": 42,
+   "date": "2026-12-30",
+   "news": [
+    "Calming the world costs 60% less Nibs.",
+    "The Hoard Scales take any number of goods, of as many kinds as you like.",
+    "The Hoard Scales can sell for 20 times as many Nibs on a market day, and they sell every kind at once.",
+    "Sneak and click the Hoard Scales with an empty hand to take out what fits in your bag. The rest stays inside.",
+    "Golems put everything they kill into their bag, not only while they hunt."
+   ]
+  },
   {
    "version": 41,
    "date": "2026-12-30",
@@ -260,18 +271,6 @@
     "Pet armour is new: thin plates that fit the body of each pet.",
     "The talents of a pet have a page of their own with room.",
     "Many small repairs."
-   ]
-  },
-  {
-   "version": 21,
-   "date": "2026-12-26",
-   "news": [
-    "Pets can hunt now. Press Hunt on the page Pets, and your pet looks for enemies near you by itself. It leaves alone what is too strong for it, and it comes back to rest when it is hurt.",
-    "Pets have talents: three branches with five talents each. Every step and every 5 levels give a point.",
-    "You can make armour for your pets, in five steps from steel to pure magisteel. Put it on in the page Pets, and you see it on their body.",
-    "Stroke your pet, throw a stick for it, give it a name, and find out which food it likes best.",
-    "The quest book has a new chapter about pets.",
-    "Food from your hand heals a hurt wolf or fox again."
    ]
   }
  ],
@@ -858,8 +857,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 67869411,
-   "sha256": "28762f79101d00bf50e32c387d7bec5cefc64c8c159b1801ee42be2e853b3e8a"
+   "size": 67880217,
+   "sha256": "8f7af2cdf1d8aff7d8de1dd4bd32a4794e2030d2fa729f9aea4c43535b1a904c"
   }
  ],
  "mods": [
