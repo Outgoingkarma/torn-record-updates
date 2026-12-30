@@ -1,14 +1,29 @@
 {
  "format": 1,
  "button": 1,
- "version": 42,
+ "version": 43,
  "date": "2026-12-30",
  "package": {
-  "path": "versions/torn-record-42.zip",
-  "size": 27963723,
-  "sha256": "a0b4897ba428f523e5be8f6b6e6a220571c2a277aa4d7cc6317166f4d8f6d1f2"
+  "path": "versions/torn-record-43.zip",
+  "size": 29215147,
+  "sha256": "9a31c5a13d4fad22f2c6aa709dfeb485389fd7b4e336f29f44d75ab8e656eddd"
  },
  "history": [
+  {
+   "version": 43,
+   "date": "2026-12-30",
+   "news": [
+    "FIRST, the host: make a backup of the world before you open it (choose the world, Edit, Make Backup). There is no way back to 42 without it.",
+    "The Ink Tree now has 5,400 talents, with plain bonuses like +1 health and +1 armour.",
+    "New Skills page: it shows how strong each spell is. Spells hit harder and mastery grows much faster.",
+    "No more hidden multipliers on your damage. Bosses and spells are balanced for that.",
+    "Story bosses are faster and stronger, and each pet that fights along makes them a bit tougher.",
+    "Pets have roles, more talents and gear with 26 enchantments. The page shows what their spells do. Basic pets are a bit weaker.",
+    "Everything a night wave breaks or burns comes back by itself, free of charge.",
+    "Shields stop much stronger hits, and a part of what is above their limit.",
+    "Many bugs are fixed, and one of the pets has a new tail."
+   ]
+  },
   {
    "version": 42,
    "date": "2026-12-30",
@@ -260,18 +275,6 @@
     "Every gate pearl opens now, whatever your World Rank is. The mobs of a gate are at least as strong as the rank it is made for.",
     "Repaired: a pet that came from very far away could be invisible."
    ]
-  },
-  {
-   "version": 22,
-   "date": "2026-12-27",
-   "news": [
-    "Chests that stand together look like one: one frame, one long lid, one lock. Also chests with upgrades and chests on top of each other.",
-    "A pet in the mode Hunt goes out by itself and searches for prey. It comes back when it is badly hurt, heals, and goes out again.",
-    "Growing monsters hunt and grow first. They come for you only when you are the nearest prey, or when you hit them.",
-    "Pet armour is new: thin plates that fit the body of each pet.",
-    "The talents of a pet have a page of their own with room.",
-    "Many small repairs."
-   ]
   }
  ],
  "files": [
@@ -317,8 +320,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_pets.snbt",
-   "size": 14648,
-   "sha256": "65f56d93d0e1b085ef3daadaffff12fcff78100f16442fcdf48b6dc06290737d"
+   "size": 15623,
+   "sha256": "518f16dd4d3be5d36ea894de1ea93c3834614ab1c5c7b08d467118217f1b0594"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_power.snbt",
@@ -602,8 +605,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1959123,
-   "sha256": "44cc6c01fa577bf365fa6809578fb8730db9a29e1fba521ee8960ed7f21af142"
+   "size": 1933857,
+   "sha256": "d39f294734b68cc001371ed8e0b3cf200ee2dbe52cf14aba2a3c01be55a56e4a"
   },
   {
    "path": "kubejs/assets/apotheosis/lang/en_us.json",
@@ -822,8 +825,8 @@
   },
   {
    "path": "kubejs/server_scripts/torn_items.js",
-   "size": 34282,
-   "sha256": "4508f2cb80cc6be2a6bb790fe840f0124eab7d0a04407951414d33acfd939fa7"
+   "size": 35104,
+   "sha256": "5c6e18b89b9a90c3d9adf8b41dd6bc4de4d70e9df1e3e0071d8ea334759784c4"
   },
   {
    "path": "kubejs/server_scripts/torn_locks.js",
@@ -857,8 +860,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 67880217,
-   "sha256": "8f7af2cdf1d8aff7d8de1dd4bd32a4794e2030d2fa729f9aea4c43535b1a904c"
+   "size": 69793332,
+   "sha256": "d7aafa7b8af3528d57e59cf3e357a5e8d334035d9f4c4db7d167b27bf9d7c949"
   }
  ],
  "mods": [
