@@ -1,14 +1,24 @@
 {
  "format": 1,
  "button": 1,
- "version": 45,
- "date": "2026-12-30",
+ "version": 46,
+ "date": "2026-12-31",
  "package": {
-  "path": "versions/torn-record-45.zip",
-  "size": 29219546,
-  "sha256": "170d6179ba9016e07fc7c5c709fa65ef6ce2507fbecbdd50bd74bd81bdb5ba98"
+  "path": "versions/torn-record-46.zip",
+  "size": 29222116,
+  "sha256": "ca2ccb414a3384ec401fa14b3d0d4fe9de92d7551f80813ad9e1e61d522ebbf7"
  },
  "history": [
+  {
+   "version": 46,
+   "date": "2026-12-31",
+   "news": [
+    "The Ink Tree page has a new button: pour in Insight you do not need and get experience for talents.",
+    "27 evolution forms that were weaker than their stars say are stronger now, none got weaker.",
+    "Key materials of a later era no longer turn up early in chests and drops, recipes are the same.",
+    "Old quest texts about pets, skills and mutants are correct again."
+   ]
+  },
   {
    "version": 45,
    "date": "2026-12-30",
@@ -244,19 +254,6 @@
     "Cultivation gives 50% more points.",
     "Growing monsters hit less hard, above all behind a shield.",
     "The label over a creature shows its real health, also above 1000."
-   ]
-  },
-  {
-   "version": 25,
-   "date": "2026-12-27",
-   "news": [
-    "The main bosses of every era are much stronger: 40 to 55 percent more health, harder hits and shorter pauses between attacks. Every boss can still be beaten alone.",
-    "Bosses now grow with the World Difficulty. Every level above the start of the era gives them 3 percent more health and 2.5 percent harder hits. The page Danger shows how much that is right now.",
-    "The World Difficulty climbs faster: 3 levels each morning instead of 2, and a won wave night counts more.",
-    "The World Difficulty has no limit in an era any more. When it has reached the strength of your era, it goes on climbing slowly, for as long as you play. If it becomes too hard, choose a lower World Rank: that takes the slow climb away again.",
-    "Every gate that you clear raises the World Difficulty a little, a harder pearl more than an easy one. A gate that you lose changes nothing.",
-    "Pets need fewer small steps for each evolution: 6 to 16 instead of 8 to 20. Your pets keep every step and bonus they have.",
-    "After the last evolution a pet goes on taking small steps, without an end and with the full bonus. Each one needs a little more experience than the one before. Golems do that too."
    ]
   }
  ],
@@ -588,8 +585,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1933857,
-   "sha256": "d39f294734b68cc001371ed8e0b3cf200ee2dbe52cf14aba2a3c01be55a56e4a"
+   "size": 1934562,
+   "sha256": "860979f9b0b30fbf5424584dae72f8979bc7538362585616ad685e3ab46c28c6"
   },
   {
    "path": "kubejs/assets/apotheosis/lang/en_us.json",
@@ -843,8 +840,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 69801639,
-   "sha256": "ab7f8044999078eaced4a779d8a3e1c11bbd521f5be0f33ecfe91ae29c72d9cd"
+   "size": 69807538,
+   "sha256": "7c12bf67f6dc89f7bd931f08521f77cb2ad94d46a3285048f57aba7e479eceeb"
   }
  ],
  "mods": [
