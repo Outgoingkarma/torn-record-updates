@@ -1,14 +1,29 @@
 {
  "format": 1,
  "button": 1,
- "version": 46,
+ "version": 47,
  "date": "2026-12-31",
  "package": {
-  "path": "versions/torn-record-46.zip",
-  "size": 29222116,
-  "sha256": "ca2ccb414a3384ec401fa14b3d0d4fe9de92d7551f80813ad9e1e61d522ebbf7"
+  "path": "versions/torn-record-47.zip",
+  "size": 29795201,
+  "sha256": "e38a6b9f49f162f467ead7124eb89f256b2f305007acbfb59523b6dc7ea461f9"
  },
  "history": [
+  {
+   "version": 47,
+   "date": "2026-12-31",
+   "news": [
+    "FIRST, the host: make a backup of the world before you open it (choose the world, Edit, Make Backup). Without it, pets can not get their old rarity back.",
+    "Pets: all are Uncommon again, once. The way up is longer and dearer, but every step gives more and every rarity brings a spell.",
+    "Pets master their spells by casting them. Reincarnation gives less than before.",
+    "The last evolutions of more pets walk beside you as people while all is calm.",
+    "Golems are stronger, wear all pet armour and have three more spells on each path.",
+    "Work is now part of the Ink Tree, with a softer start, stronger outer rings and whole paths learned with one click.",
+    "The page Skills marks skills that are better than one you carry and swaps them.",
+    "The Clerk's prices follow how rare a thing is, selling pays a little less, and the rarity gateways are harder.",
+    "The terminals of Tom's Storage and AE2 can sort by rarity."
+   ]
+  },
   {
    "version": 46,
    "date": "2026-12-31",
@@ -242,19 +257,6 @@
     "Young pets catch up with the world much faster, and what you kill beside them counts nearly in full. Cats have more health.",
     "The bag of a pet has 27 places from the start and up to 54. The new small step Deeper Bag gives up to 54 more."
    ]
-  },
-  {
-   "version": 26,
-   "date": "2026-12-28",
-   "news": [
-    "Orcs in armour that are called in a wave can be hurt now.",
-    "Pets keep fighting when you fall. Foxes and golems are stronger, and young pets level up much faster.",
-    "Pets page: click an old evolution to wear its look again, and raise the rarity of a pet with materials from the salvaging table and a few others.",
-    "Shop: goods never run out, there are twice as many on the shelf with more evolution materials, and he pays 40% more.",
-    "Cultivation gives 50% more points.",
-    "Growing monsters hit less hard, above all behind a shield.",
-    "The label over a creature shows its real health, also above 1000."
-   ]
   }
  ],
  "files": [
@@ -295,8 +297,8 @@
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_panel.snbt",
-   "size": 12103,
-   "sha256": "803406ffb8c6447570fe3062f34297171fde1f45e8f22cff594b1dcadbed2aca"
+   "size": 12104,
+   "sha256": "cc7c07252d65fbb9a041f108b85a4edec6820150f83942de713b0eb85324de2a"
   },
   {
    "path": "config/ftbquests/quests/chapters/guide_pets.snbt",
@@ -585,8 +587,8 @@
   },
   {
    "path": "config/ftbquests/quests/lang/en_us.snbt",
-   "size": 1934562,
-   "sha256": "860979f9b0b30fbf5424584dae72f8979bc7538362585616ad685e3ab46c28c6"
+   "size": 1935054,
+   "sha256": "0b22dcc7bfd93379b65930aaa1227d60f1fe64f3430981e854772d857bd9a8e5"
   },
   {
    "path": "kubejs/assets/apotheosis/lang/en_us.json",
@@ -840,8 +842,8 @@
   },
   {
    "path": "mods/tornrecord-1.21.1-0.1.0.jar",
-   "size": 69807538,
-   "sha256": "7c12bf67f6dc89f7bd931f08521f77cb2ad94d46a3285048f57aba7e479eceeb"
+   "size": 71056786,
+   "sha256": "dc62e3ecab50685f9a1241c3aad456f97ad46e41dcf1b052d9b36736a8611451"
   }
  ],
  "mods": [
